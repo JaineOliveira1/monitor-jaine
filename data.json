@@ -1,0 +1,7 @@
+{
+  "generated_at": null,
+  "generated_label": "Aguardando primeira atualização automática",
+  "news": {"turismo": [], "mata": [], "carbono": [], "votorantim": []},
+  "stocks": [],
+  "notice": "Execute o workflow do GitHub Actions para buscar os primeiros dados."
+}

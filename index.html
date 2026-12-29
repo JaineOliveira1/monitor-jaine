@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monitor de notícias para a Jaine</title>
+<meta name="claude:search" content="Monitor de notícias sobre turismo e ecoturismo no Brasil, Mata Atlântica e Vale do Ribeira, créditos de carbono e empresas do grupo Votorantim. Tem botão de atualização, atualização diária ao abrir e uma seção com variação de ações listadas.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7f4;--fg:#1d2a22;--muted:#5b6b60;--card:#ffffff;--line:#dfe5df;--accent:#2f6b45;--link:#1e5a8a;--chip:#e9f0ea}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121612;--fg:#e6ece6;--muted:#9aa89e;--card:#1b221c;--line:#2a332b;--accent:#7fc394;--link:#8cc4ef;--chip:#243027}}
+:root[data-theme="dark"]{--bg:#121612;--fg:#e6ece6;--muted:#9aa89e;--card:#1b221c;--line:#2a332b;--accent:#7fc394;--link:#8cc4ef;--chip:#243027}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem;margin:.4rem 0}
+h2{font-size:1.25rem;margin:1.6rem 0 .6rem;color:var(--accent)}
+h3{font-size:1rem;margin:.2rem 0}
+a{color:var(--link)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+nav a{background:var(--chip);border-radius:999px;padding:4px 12px;text-decoration:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.meta{color:var(--muted);font-size:.85rem;margin:2px 0}
+.tag{display:inline-block;font-size:.75rem;background:var(--chip);color:var(--accent);border-radius:6px;padding:1px 7px;margin-bottom:4px}
+.chips{font-size:.85rem;color:var(--muted)}
+.chips a{margin-right:8px}
+.note{background:var(--chip);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button{font:inherit;background:var(--accent);color:var(--card);border:0;border-radius:10px;padding:10px 16px;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+.live{margin-top:6px}
+.live .tag{background:var(--accent);color:var(--card)}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>Monitor de notícias para a Jaine</h1>
+<p class="meta">Monitor de inteligência de mercado · notícias recentes e cotações atualizadas automaticamente todos os dias.</p>
+<nav><a href="#turismo">Turismo</a><a href="#mata">Mata Atlântica</a><a href="#carbono">Carbono</a><a href="#votorantim">Votorantim</a><a href="#acoes">Ações</a></nav>
+<div class="bar"><button id="btn-atualizar" type="button">Atualizar notícias e cotações</button><span id="status" class="meta">Ainda não atualizado nesta visualização.</span></div>
+</header>
+
+<main class="wrap">
+
+<section id="turismo">
+<h2>1. Turismo e ecoturismo no Brasil</h2>
+<div class="live" data-sec="turismo"></div>
+
+<article class="card"><span class="tag">Dados</span>
+<h3><a href="https://www.mercadoeeventos.com.br/?p=736597">Turismo internacional cresce 9,3% no ano</a></h3>
+<p class="meta">Mercado &amp; Eventos · retrospectiva de novembro</p>
+<p>Entre janeiro e outubro de 2026, o turismo internacional movimentou R$ 53,8 bi no Brasil, alta de 9,3% sobre o mesmo período de 2025.</p>
+</article>
+
+<article class="card"><span class="tag">Dados</span>
+<h3><a href="https://eco.sapo.pt/2026/12/16/turistas-portugueses-no-brasil-sao-o-maior-emissor-europeu-e-aumentam-177-ate-novembro/">Portugal lidera a Europa e o Brasil passa de 8,2 milhões de estrangeiros</a></h3>
+<p class="meta">Sapo Eco · 16/12/2026, com dados até novembro</p>
+<p>Turistas portugueses subiram 17,7% até novembro. O país recebeu 8,27 milhões de visitantes estrangeiros de janeiro a novembro, já acima da meta de 8,1 milhões fixada para 2027.</p>
+</article>
+
+<article class="card"><span class="tag">Ecoturismo</span>
+<h3><a href="https://ecoviagem.com.br/blogs/monyqui-gabriely/entre-florestas-manguezais-e-comunidades-tradicionais-trilha-amazonia-atlantica-fortalece/">Trilha Amazônia Atlântica fortalece o ecoturismo no Pará</a></h3>
+<p class="meta">Ecoviagem · 20/11/2026</p>
+<p>A trilha passa por florestas, manguezais e comunidades tradicionais e foi incluída no plano nacional de ecoturismo.</p>
+</article>
+
+<article class="card"><span class="tag">Evento</span>
+<h3><a href="https://acritica.net/cidades/campo-grande-recebe-maior-encontro-de-ecoturismo-e-turismo-de-aventura-do-brasil/">Abeta Summit 2026, em Campo Grande (MS)</a></h3>
+<p class="meta">A Crítica · 26/11/2026 · até 28/11</p>
+<p>Encontro de ecoturismo e turismo de aventura, na sua 23ª edição, com o foco em ampliar a permanência dos visitantes na capital.</p>
+</article>
+
+<article class="card"><span class="tag">Evento</span>
+<h3><a href="https://www.mercadoeeventos.com.br/feiras-e-eventos/travel-conference-2026-reune-especialistas-e-aposta-em-inovacao-para-o-turismo/">Travel Conference 2026, em São Paulo</a></h3>
+<p class="meta">Mercado &amp; Eventos · 21 e 22/11/2026</p>
+<p>A programação teve inteligência artificial aplicada, monetização, vendas B2B e produtividade.</p>
+</article>
+
+<article class="card"><span class="tag">Política pública</span>
+<h3><a href="https://tribunahoje.com/noticias/turismo/2026/11/25/199765-gana-e-eleita-na-onu-turismo-e-brasil-assume-vice-presidencia">Gana é eleita na ONU Turismo e o Brasil assume a vice-presidência</a></h3>
+<p class="meta">Agência Brasil via TribunaHoje · 25/11/2026</p>
+<p>A gestão brasileira no biênio 2025-2026 deu prioridade à Agenda 2030, à sustentabilidade e ao fortalecimento do ecoturismo e do turismo de base comunitária.</p>
+</article>
+
+<article class="card"><span class="tag">Hotelaria</span>
+<h3><a href="https://www.mercadoeeventos.com.br/noticias/hotelaria/hotelaria-paulista-registra-alta-na-ocupacao-e-na-diaria-media-em-novembro-aponta-abih-sp/">Hotelaria paulista sobe em novembro, mas fica atrás de 2025</a></h3>
+<p class="meta">Mercado &amp; Eventos, com dados da ABIH-SP · dezembro/2026</p>
+<p>Ocupação e diária média subiram em relação a outubro. Na comparação com novembro de 2025, a ocupação recuou 3,48% e a diária avançou 1,49%. No feriado da Consciência Negra, a ocupação chegou a 76,64%.</p>
+</article>
+
+<article class="card"><span class="tag">Hotelaria</span>
+<h3><a href="https://hoteliernews.com.br/eventos-levam-diaria-dos-hoteis-do-rio-a-recorde-em-novembro/">Rio bate recorde de diária em novembro</a></h3>
+<p class="meta">Hotelier News · dezembro/2026</p>
+<p>Os hotéis do Rio tiveram recordes de diária média e de RevPAR em novembro, com ocupação de 76,3%, puxada por eventos.</p>
+</article>
+
+<article class="card"><span class="tag">Mercado</span>
+<h3><a href="https://fecomercio.com.br/wp-content/uploads/2026/11/Carta-Setorial-Turismo-Novembro-V2.pdf">Viagens corporativas somam R$ 153,3 bi até setembro</a></h3>
+<p class="meta">FecomercioSP · carta setorial de novembro</p>
+<p>A carta mostra o desempenho do setor até setembro e aponta custos como ponto de atenção para 2027.</p>
+</article>
+
+<article class="card"><span class="tag">IA</span>
+<h3><a href="https://www.mercadoeeventos.com.br/?p=731394">91% das redes hoteleiras já usam IA</a></h3>
+<p class="meta">Mercado &amp; Eventos · estudo da h2c, divulgado em outubro/2026</p>
+<p>Outros 8% das redes participantes planejam adotar a tecnologia em 12 a 24 meses. Os usos citados incluem tarifas, previsão de ocupação e atendimento.</p>
+</article>
+
+<article class="card"><span class="tag">Opinião</span>
+<h3><a href="https://www.mercadoeeventos.com.br/?p=723072">A IA não vai substituir o turismo, vai conectá-lo</a></h3>
+<p class="meta">Artigo de Paulo Angeli, Mercado &amp; Eventos</p>
+<p>O autor argumenta que o turismo é fragmentado e que a IA pode ligar as etapas da jornada do viajante, usando dados como os da Amadeus para 2026.</p>
+</article>
+
+<article class="card"><span class="tag">Cursos</span>
+<h3><a href="https://www.gov.br/turismo/pt-br">Cursos gratuitos de turismo: nada aberto no período</a></h3>
+<p class="meta">Busca em MTur, Senac e veículos do setor</p>
+<p>Não encontrei rodada de cursos gratuitos com inscrições abertas em dezembro de 2026. As rodadas que aparecem nas buscas já tinham prazo encerrado. Vale conferir o site do Ministério do Turismo.</p>
+</article>
+
+<p class="chips">Fontes: <a href="https://www.mercadoeeventos.com.br">Mercado &amp; Eventos</a><a href="https://www.panrotas.com.br">Panrotas</a><a href="https://ecoviagem.com.br">Ecoviagem</a><a href="https://www.acritica.net">A Crítica</a><a href="https://fatimanews.com.br">Fátima News</a><a href="https://tribunahoje.com">TribunaHoje</a><a href="https://hoteliernews.com.br">Hotelier News</a><a href="https://www.correiobraziliense.com.br">Correio Braziliense</a><a href="https://eco.sapo.pt">Sapo Eco</a><a href="https://fecomercio.com.br">FecomercioSP</a><a href="https://www.gov.br/turismo">MTur</a></p>
+</section>
+
+<section id="mata">
+<h2>2. Mata Atlântica, Vale do Ribeira e restauração</h2>
+<div class="live" data-sec="mata"></div>
+
+<article class="card"><span class="tag">Restauração</span>
+<h3><a href="https://www.xataka.com.br/diversos/4-toneladas-com-2-6-milhoes-sementes-em-80-hectares-helicoptero-guiado-gps-lanca-chuva-graos-para-reflorestar-e-salvar-a-mata-atlantica">Helicóptero semeia 80 hectares no Espírito Santo</a></h3>
+<p class="meta">Xataka · 25/11/2026</p>
+<p>Em Rio Novo do Sul (ES), cerca de 4 toneladas de sementes, equivalentes a 2,6 milhões de sementes, foram espalhadas por GPS sobre 80 hectares de Mata Atlântica.</p>
+</article>
+
+<article class="card"><span class="tag">Vale do Ribeira</span>
+<h3><a href="https://semil.sp.gov.br/2026/11/governo-de-sp-promove-rodada-especial-de-conciliacao-ambiental-com-comunidades-quilombolas-do-vale-do-ribeira/">Rodada de conciliação ambiental com quilombolas</a></h3>
+<p class="meta">Semil-SP · novembro/2026</p>
+<p>A Semil realizou a primeira rodada especial do Acordo SP+Verde voltada a povos e comunidades tradicionais do Vale do Ribeira.</p>
+</article>
+
+<article class="card"><span class="tag">Projeto</span>
+<h3><a href="https://semil.sp.gov.br/?p=146656">Projeto SAF Juçara avança para Cananéia e Tapiraí</a></h3>
+<p class="meta">Semil-SP · seminário (sem data na fonte)</p>
+<p>O projeto reúne 64 agricultores e liga conservação, pesquisa e renda com o cultivo sustentável da palmeira-juçara. A meta da Versta é plantar 100 mil árvores até 2030 no Vale do Ribeira.</p>
+</article>
+
+<article class="card"><span class="tag">Curiosidade</span>
+<h3><a href="https://semil.sp.gov.br/?p=146656">A juçara dá sombra para o chá</a></h3>
+<p class="meta">Semil-SP</p>
+<p>A sombra da palmeira-juçara favorece o cultivo de chá sombreado, um produto artesanal da região que ajuda a manter a mata em pé.</p>
+</article>
+
+<article class="card"><span class="tag">Projeto</span>
+<h3><a href="https://jornaldebrasilia.com.br/blogs-e-colunas/analice-nicolau/floresta-mapfre-alcanca-30-mil-mudas-plantadas-e-inicia-nova-etapa-do-projeto/">Floresta MAPFRE chega a 30 mil mudas</a></h3>
+<p class="meta">Jornal de Brasília · sem data na fonte</p>
+<p>O projeto ocupa 29,4 hectares de mata em degradação entre São Miguel Arcanjo e Capão Bonito, no Vale do Ribeira, com 42 mil mudas previstas até o fim do ano.</p>
+</article>
+
+<article class="card"><span class="tag">Reflorestamento</span>
+<h3><a href="https://www.cnnbrasil.com.br/comportamento/reflorestamento-como-medir-o-impacto-do-plantio-de-arvores/">Como medir o impacto de um plantio</a></h3>
+<p class="meta">CNN Brasil · 03/12/2026</p>
+<p>A reportagem traz cinco indicadores para avaliar se o reflorestamento está, de fato, recuperando a floresta.</p>
+</article>
+
+<article class="card"><span class="tag">Dados</span>
+<h3><a href="https://semil.sp.gov.br/?p=143910">São Paulo reduz 29% o desmatamento da Mata Atlântica</a></h3>
+<p class="meta">Semil-SP, com o Atlas da Mata Atlântica · maio/2026 (dado de referência)</p>
+<p>A queda vale para o período 2024-2025. O estado tem 2,34 milhões de hectares preservados, 13,7% da vegetação nativa da área de aplicação da Lei.</p>
+</article>
+
+<article class="card"><span class="tag">Lei</span>
+<h3><a href="https://www.opovo.com.br/noticias/brasil/2026/12/22/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao.html">Lei da Mata Atlântica completa 20 anos</a></h3>
+<p class="meta">O Povo · 22/12/2026</p>
+<p>A reportagem destaca o avanço da recuperação florestal e o papel do Código Florestal de 2012 nas obrigações de reflorestamento.</p>
+</article>
+
+<article class="card"><span class="tag">Viveiros e sementes</span>
+<h3><a href="https://semil.sp.gov.br/2026/12/epbio-2026-diagnostico-identifica-quem-atua-na-restauracao-da-vegetacao-em-sp-e-aponta-caminhos-para-ampliar-recuperacao/">Diagnóstico de quem restaura a vegetação em SP</a></h3>
+<p class="meta">Semil-SP · dezembro/2026</p>
+<p>O levantamento identifica quem atua na restauração e aponta caminhos para ampliar a recuperação. Nas regiões do Vale do Ribeira e do Litoral Sul, há destaque para as redes de sementes e viveiros.</p>
+</article>
+
+<article class="card"><span class="tag">Viveiros e sementes</span>
+<h3><a href="https://abcdoabc.com.br/fundacao-florestal-lanca-sementes-de-palmeira-em-parques-estaduais-no-vale-do-ribeira/">Fundação Florestal semeia 6 toneladas de juçara</a></h3>
+<p class="meta">ABC do ABC · ação de julho</p>
+<p>As sementes foram lançadas nos parques Carlos Botelho, Caverna do Diabo e Rio Turvo.</p>
+</article>
+
+<p class="note">Eventos específicos da Mata Atlântica não apareceram nas buscas do período. Não encontrei notícias de curiosidades recentes além das listadas.</p>
+
+<p class="chips">Fontes: <a href="https://semil.sp.gov.br">Semil-SP</a><a href="https://www.xataka.com.br">Xataka</a><a href="https://www.cnnbrasil.com.br">CNN Brasil</a><a href="https://www.opovo.com.br">O Povo</a><a href="https://jornaldebrasilia.com.br">Jornal de Brasília</a><a href="https://www.iniciativaverde.org.br">Iniciativa Verde</a><a href="https://abcdoabc.com.br">ABC do ABC</a><a href="https://agenciagov.ebc.com.br">Agência Gov</a><a href="https://dol.com.br">DOL</a><a href="https://www.em.com.br">Estado de Minas</a></p>
+</section>
+
+<section id="carbono">
+<h2>3. Créditos de carbono</h2>
+<div class="live" data-sec="carbono"></div>
+
+<article class="card"><span class="tag">Mercado regulado</span>
+<h3><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-assina-acordos-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-evento-na-b3">Fazenda detalha a infraestrutura do mercado regulado</a></h3>
+<p class="meta">Ministério da Fazenda · novembro/2026</p>
+<p>Em evento na B3, o governo assinou acordos e detalhou a infraestrutura para negociar créditos de carbono no país.</p>
+</article>
+
+<article class="card"><span class="tag">Mercado regulado</span>
+<h3><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/publicacoes-e-eventos/arquivos/newsletter-dezembro.pdf">B3, CVM e Fazenda estruturam leilões e negociação</a></h3>
+<p class="meta">Newsletter da Secretaria do Mercado de Carbono · dezembro/2026</p>
+<p>Os estudos tratam de leilões e da negociação de créditos. A B3 e o Ministério da Fazenda formalizaram cooperação técnica em 1º de dezembro.</p>
+</article>
+
+<article class="card"><span class="tag">Governança</span>
+<h3><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-cria-camara-que-da-voz-as-empresas-no-mercado-regulado-de-carbono-do-brasil">Câmara do mercado de carbono terá entidades empresariais</a></h3>
+<p class="meta">Ministério da Fazenda · novembro/2026</p>
+<p>A Fazenda definiu as entidades empresariais que vão compor a câmara do mercado regulado.</p>
+</article>
+
+<article class="card"><span class="tag">Regras</span>
+<h3><a href="https://agfeed.com.br/esg/para-a-carbonext-brasil-pode-deixar-us-12-bilhoes-na-mesa-ao-limitar-exportacao-de-credito-de-carbono">Regras para exportar créditos (ITMOs)</a></h3>
+<p class="meta">AgFeed · novembro/2026</p>
+<p>O Comitê Interministerial sobre Mudança do Clima aprovou regras para vender créditos para o exterior. Um artigo alerta que limitar a exportação pode deixar cerca de US$ 12 bilhões na mesa.</p>
+</article>
+
+<article class="card"><span class="tag">Estados</span>
+<h3><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/publicacoes-e-eventos/arquivos/newsletter-dezembro.pdf">Estados pedem poder de exportar créditos de conservação</a></h3>
+<p class="meta">Capital Reset, citado na newsletter · 20/11/2026</p>
+<p>Os estados pressionam o governo federal para permitir a exportação de créditos de conservação.</p>
+</article>
+
+<article class="card"><span class="tag">Seguro</span>
+<h3><a href="https://exame.com/arquivo/creditos-de-carbono/">Marsh e Akad lançam seguro para o mercado de carbono</a></h3>
+<p class="meta">Exame · 06/12/2026</p>
+<p>O seguro inédito busca dar escala ao mercado brasileiro de carbono.</p>
+</article>
+
+<article class="card"><span class="tag">Biomas</span>
+<h3><a href="https://paraibatotal.com.br/2026/11/27/caatinga-responde-por-40-das-remocoes-de-co²-no-brasil-e-pode-ampliar-mercado-de-carbono/">Caatinga pode ampliar o mercado</a></h3>
+<p class="meta">Paraíba Total, com estudo da UFCG · 27/11/2026</p>
+<p>Segundo o estudo, a Caatinga responde por cerca de 40% das remoções de CO₂ no Brasil, mas ainda tem pouca presença no mercado de créditos.</p>
+</article>
+
+<article class="card"><span class="tag">Certificados</span>
+<h3><a href="https://www.ieta.org/uploads/wp-content/Resources/Position-and-policy-papers/2026-11-27-Certificados-Ambientais-Brasileiros-IETA-policy-brief-PT-v2.pdf">Ecossistema de certificados ambientais</a></h3>
+<p class="meta">IETA Brasil, policy brief · 27/11/2026</p>
+<p>O documento mapeia os certificados ambientais do país e como eles se relacionam com o Sistema Brasileiro de Comércio de Emissões (SBCE).</p>
+</article>
+
+<article class="card"><span class="tag">COP31</span>
+<h3><a href="https://www.sonoticias.com.br/politica/governador-de-mato-grosso-esta-na-cop-31-busca-de-reconhecimento-para-nossos-creditos-de-carbono/">Mato Grosso busca reconhecer seus créditos na COP31</a></h3>
+<p class="meta">Só Notícias · 11/11/2026</p>
+<p>O governador de Mato Grosso participou da COP31, na Turquia, em busca de reconhecimento para os créditos do estado.</p>
+</article>
+
+<article class="card"><span class="tag">Terras públicas</span>
+<h3><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/publicacoes-e-eventos/arquivos/newsletter-dezembro.pdf">Relatório sobre créditos em terras públicas federais</a></h3>
+<p class="meta">Fazenda e MMA · dezembro/2026</p>
+<p>O relatório analisa a geração de créditos em terras públicas federais, tema que ainda esbarra em disputas fundiárias.</p>
+</article>
+
+<article class="card"><span class="tag">Opinião</span>
+<h3><a href="https://www.seudinheiro.com/2026/bolsa-dolar/brasil-pode-virar-a-arabia-saudita-do-carbono-b3-fazenda-e-cvm-se-unem-para-tirar-mercado-do-papel/">Brasil pode virar a “Arábia Saudita do carbono”?</a></h3>
+<p class="meta">Seu Dinheiro, conteúdo com especialistas · novembro/2026</p>
+<p>Um especialista citado afirma que o país tem potencial para estar entre os maiores mercados do mundo. Os primeiros certificados podem começar a circular em 2027.</p>
+</article>
+
+<article class="card"><span class="tag">Grandes empresas</span>
+<h3><a href="https://exame.com/arquivo/creditos-de-carbono/">Movimento recente das grandes empresas</a></h3>
+<p class="meta">Contexto · abril/2026</p>
+<p>Poucos movimentos de grandes empresas apareceram no período. Um dos mais citados é de abril, quando se noticiou que a Microsoft teria encerrado seu maior programa de créditos de carbono.</p>
+</article>
+
+<p class="chips">Fontes: <a href="https://www.gov.br/fazenda">Ministério da Fazenda</a><a href="https://exame.com">Exame</a><a href="https://www.seudinheiro.com">Seu Dinheiro</a><a href="https://agfeed.com.br">AgFeed</a><a href="https://paraibatotal.com.br">Paraíba Total</a><a href="https://www.ieta.org">IETA</a><a href="https://www.sonoticias.com.br">Só Notícias</a></p>
+</section>
+
+<section id="votorantim">
+<h2>4. Grupo Votorantim</h2>
+<div class="live" data-sec="votorantim"></div>
+
+<p class="note">A Votorantim S.A. é uma holding privada e não tem ações negociadas na bolsa. Os papéis do grupo que estão listados aparecem na tabela abaixo.</p>
+
+<div class="scroll">
+<table>
+<thead><tr><th>Empresa</th><th>Ticker</th><th>Situação informada nas fontes</th><th>Acompanhar cotação</th></tr></thead>
+<tbody>
+<tr><td>CBA (Companhia Brasileira de Alumínio)</td><td>CBAV3</td><td>A Votorantim anunciou em janeiro/2026 a venda de sua participação, para um consórcio de Chalco e Rio Tinto (cerca de R$ 4,7 bi). Não encontrei confirmação de conclusão.</td><td><a href="https://www.bloomberglinea.com.br/quote/CBAV3:BS">Bloomberg Línea</a></td></tr>
+<tr><td>Nexa Resources</td><td>NEXA (NYSE)</td><td>Acordo de 27/08/2026 para a sueca Boliden assumir 64,68% da empresa. A Votorantim receberá ações da Boliden (0,25 por ação da Nexa). Depende de aprovações.</td><td><a href="https://finance.yahoo.com">Yahoo Finance</a></td></tr>
+<tr><td>Hypera</td><td>HYPE3</td><td>A Votorantim liderou um aumento de capital de R$ 1,5 bi, com desembolso efetivo abaixo de R$ 1 bi.</td><td><a href="https://www.google.com/finance/">Google Finance</a></td></tr>
+<tr><td>Auren Energia</td><td>AURE3</td><td>Empresa do portfólio do grupo.</td><td><a href="https://www.b3.com.br">B3</a></td></tr>
+<tr><td>Motiva</td><td>MOTV3</td><td>Empresa do portfólio do grupo.</td><td><a href="https://www.b3.com.br">B3</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note">Cotação em tempo real e histórico de 3 anos não aparecem nesta página, porque ela não recebe dados de mercado ao vivo. Use os links da tabela (B3, Google Finance, Yahoo Finance ou Investing.com) para ver a variação atual e o histórico.</p>
+
+<article class="card"><span class="tag">Venda de ativo</span>
+<h3><a href="https://www.prnewswire.com/news-releases/grupo-simec-announces-agreement-with-votorantim-sa-to-acquire-acerbrag-sa-302935420.html">Simec compra a Acerbrag da Votorantim</a></h3>
+<p class="meta">PR Newswire · 10/11/2026</p>
+<p>A Grupo Simec, do México, acertou a compra de 100% da Acerbrag, siderúrgica de aços longos em Bragado, Argentina, hoje controlada pela Votorantim. Depende de aprovações regulatórias.</p>
+</article>
+
+<article class="card"><span class="tag">Resultados</span>
+<h3><a href="https://www.votorantim.com.br/investor-relations/">Votorantim Cimentos divulga resultados do 3T26</a></h3>
+<p class="meta">Divulgação no LinkedIn e na página de relações com investidores</p>
+<p>A empresa de cimento do grupo publicou os resultados do terceiro trimestre de 2026.</p>
+</article>
+
+<article class="card"><span class="tag">Caixa</span>
+<h3><a href="https://investnews.com.br/negocios/votorantim-caixa-recorde-investimento/amp/">Votorantim fecha 2025 com R$ 7,7 bi para investir</a></h3>
+<p class="meta">InvestNews · reportagem sobre 2025</p>
+<p>A holding encerrou 2025 sem dívida e com R$ 7,7 bilhões disponíveis para investir, o maior caixa da sua história, segundo a reportagem.</p>
+</article>
+
+<article class="card"><span class="tag">Radar</span>
+<h3><a href="https://www.votorantim.com.br/?p=2944">Votorantim Radar, newsletter quinzenal do grupo</a></h3>
+<p class="meta">Votorantim</p>
+<p>A newsletter reúne notícias das empresas do portfólio e do mercado. Vale conferir as edições mais recentes.</p>
+</article>
+
+<p class="chips">Fontes: <a href="https://www.votorantim.com.br">Votorantim</a><a href="https://www.prnewswire.com">PR Newswire</a><a href="https://www.infomoney.com.br">InfoMoney</a><a href="https://exame.com">Exame</a><a href="https://www.seudinheiro.com">Seu Dinheiro</a><a href="https://investnews.com.br">InvestNews</a><a href="https://www.bloomberglinea.com.br">Bloomberg Línea</a><a href="https://www.b3.com.br">B3</a><a href="https://finance.yahoo.com">Yahoo Finance</a></p>
+</section>
+
+<section id="acoes">
+<h2>5. Variação das ações</h2>
+<p class="note">Cotações consultadas automaticamente no Yahoo Finance. Podem ter atraso e não representam dados em tempo real. Confirme os valores na B3 ou com sua corretora antes de tomar decisões.</p>
+<div class="scroll"><table>
+<thead><tr><th>Ação</th><th>Preço</th><th>Var. do dia</th><th>Var. 12 meses</th><th>Hora da fonte</th><th>Fonte</th><th>Histórico 3 anos</th></tr></thead>
+<tbody>
+<tr><td>CBA (CBAV3)</td><td id="p-CBAV3">—</td><td id="d-CBAV3">—</td><td id="a-CBAV3">—</td><td id="h-CBAV3">—</td><td id="f-CBAV3">—</td><td><a href="https://www.google.com/finance/">Ver gráfico</a></td></tr>
+<tr><td>Nexa Resources (NEXA, NYSE)</td><td id="p-NEXA">—</td><td id="d-NEXA">—</td><td id="a-NEXA">—</td><td id="h-NEXA">—</td><td id="f-NEXA">—</td><td><a href="https://finance.yahoo.com">Ver gráfico</a></td></tr>
+<tr><td>Hypera (HYPE3)</td><td id="p-HYPE3">—</td><td id="d-HYPE3">—</td><td id="a-HYPE3">—</td><td id="h-HYPE3">—</td><td id="f-HYPE3">—</td><td><a href="https://www.google.com/finance/">Ver gráfico</a></td></tr>
+<tr><td>Auren Energia (AURE3)</td><td id="p-AURE3">—</td><td id="d-AURE3">—</td><td id="a-AURE3">—</td><td id="h-AURE3">—</td><td id="f-AURE3">—</td><td><a href="https://www.google.com/finance/">Ver gráfico</a></td></tr>
+<tr><td>Motiva (MOTV3)</td><td id="p-MOTV3">—</td><td id="d-MOTV3">—</td><td id="a-MOTV3">—</td><td id="h-MOTV3">—</td><td id="f-MOTV3">—</td><td><a href="https://www.google.com/finance/">Ver gráfico</a></td></tr>
+</tbody></table></div>
+</section>
+</main>
+<script>
+(function(){
+  var SECOES = ['turismo','mata','carbono','votorantim'];
+  var TICKERS = ['CBAV3','NEXA','HYPE3','AURE3','MOTV3'];
+  var btn = document.getElementById('btn-atualizar');
+  var statusEl = document.getElementById('status');
+  var ocupado = false;
+  function fmtHora(v){ try { return new Date(v).toLocaleString('pt-BR'); } catch(e){ return v || '—'; } }
+  function setStatus(t){ statusEl.textContent = t; }
+  function httpsOk(u){ return typeof u === 'string' && /^https:\/\//.test(u) ? u : null; }
+  function mostrar(el, v){ if(el) el.textContent = (v === null || v === undefined || v === '') ? '—' : String(v); }
+  function renderNoticias(sec, itens){
+    var caixa = document.querySelector('.live[data-sec="' + sec + '"]');
+    if(!caixa) return;
+    caixa.textContent = '';
+    if(!Array.isArray(itens) || !itens.length){
+      var vazio = document.createElement('p'); vazio.className='meta'; vazio.textContent='Nenhuma notícia encontrada nesta atualização.'; caixa.appendChild(vazio); return;
+    }
+    var rot = document.createElement('p'); rot.className='meta'; rot.textContent='Atualização automática · últimas notícias encontradas'; caixa.appendChild(rot);
+    itens.slice(0,8).forEach(function(it){
+      var art=document.createElement('article'); art.className='card';
+      var tag=document.createElement('span'); tag.className='tag'; tag.textContent='Nova';
+      var h=document.createElement('h3'); var url=httpsOk(it.url);
+      if(url){ var a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; a.textContent=String(it.titulo||'Sem título'); h.appendChild(a); }
+      else h.textContent=String(it.titulo||'Sem título');
+      var meta=document.createElement('p'); meta.className='meta'; meta.textContent=[it.fonte,it.data].filter(Boolean).join(' · ');
+      var p=document.createElement('p'); p.textContent=String(it.resumo||'');
+      art.appendChild(tag); art.appendChild(h); art.appendChild(meta); art.appendChild(p); caixa.appendChild(art);
+    });
+  }
+  function renderAcoes(lista){
+    if(!Array.isArray(lista)) return;
+    TICKERS.forEach(function(t){
+      var r=lista.filter(function(x){return x && x.ticker===t;})[0]||{};
+      mostrar(document.getElementById('p-'+t),r.preco);
+      mostrar(document.getElementById('d-'+t),r.var_dia);
+      mostrar(document.getElementById('a-'+t),r.var_12m);
+      mostrar(document.getElementById('h-'+t),r.data_hora);
+      var cel=document.getElementById('f-'+t); if(!cel) return; cel.textContent='';
+      var url=httpsOk(r.url);
+      if(url){var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=String(r.fonte||'Fonte');cel.appendChild(a);}
+      else mostrar(cel,r.fonte);
+    });
+  }
+  async function atualizar(){
+    if(ocupado) return; ocupado=true; btn.disabled=true; setStatus('Consultando os dados publicados...');
+    try{
+      var resp=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});
+      if(!resp.ok) throw new Error('Arquivo de dados ainda não publicado.');
+      var data=await resp.json();
+      SECOES.forEach(function(sec){renderNoticias(sec,data.news&&data.news[sec]);});
+      renderAcoes(data.stocks);
+      setStatus('Dados publicados em: '+fmtHora(data.generated_at)+' · '+(data.notice||''));
+    }catch(e){setStatus('Não foi possível carregar os dados automáticos. '+e.message);}
+    finally{ocupado=false;btn.disabled=false;}
+  }
+  btn.addEventListener('click',atualizar);
+  atualizar();
+  // Reconsulta o JSON a cada 15 minutos sem disparar novas buscas externas.
+  window.setInterval(atualizar,15*60*1000);
+})();
+</script>
+</body>
+</html>
