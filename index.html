@@ -19,6 +19,63 @@ main{padding:25px 0 45px}.section{margin:22px 0 32px;scroll-margin-top:105px}.se
 body.dark .hero{background:linear-gradient(135deg,#222a24,#1c2b25 60%,#292331)}body.dark .fact,body.dark .phrase,body.dark .fxcard{background:#26332c;border-color:#3a493f;color:#d4ded6}body.dark .navinner a{border-color:var(--line);color:var(--ink)}body.dark .empty{background:var(--surface);border-color:var(--line);color:var(--muted)}body.dark .footer{background:var(--surface-soft)}body.dark .email-form input{background:var(--surface);border-color:var(--line);color:var(--ink)}body.dark .phrase blockquote{color:var(--ink)}.theme-toggle{margin-left:auto;white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:var(--surface);color:var(--ink);font-weight:700;font-size:.79rem;cursor:pointer}
 .statusline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 0;color:var(--muted);font-size:.76rem}.statusline button,.email-form button{border:0;border-radius:999px;background:#33483c;color:#fff;padding:9px 15px;font-weight:600;cursor:pointer}.statusline button:disabled{opacity:.55}.footer{border-top:1px solid var(--line);background:#f0eee8;padding:30px 0 44px}.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.footer h2{font-size:1.35rem}.footer p{color:var(--muted);font-size:.87rem}.email-form{display:flex;gap:8px;margin-top:12px}.email-form input{min-width:0;flex:1;border:1px solid #d8d5cd;border-radius:999px;padding:10px 14px;background:#fff}.email-help{font-size:.74rem!important}.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:28px;padding-top:18px;border-top:1px solid #ddd9d0;color:var(--muted);font-size:.76rem}.top-btn{position:fixed;right:18px;bottom:18px;z-index:40;border:0;border-radius:50%;width:48px;height:48px;background:#33483c;color:#fff;box-shadow:var(--shadow);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s}.top-btn.visible{opacity:1;pointer-events:auto;transform:none}.small-note{font-size:.73rem;color:var(--muted)}.company-groups{display:grid;gap:22px}.company-subsection{border:1px solid var(--line);border-radius:16px;padding:15px;background:var(--surface-soft)}.company-title{font:600 1.12rem "DM Sans",Arial,sans-serif;margin:0 0 12px;color:var(--votorantim)}.company-subsection .news-card{background:var(--surface)}
 @media(max-width:700px){.shell{padding:0 15px}.hero{padding:25px 0 20px}.brandline{align-items:flex-end;justify-content:flex-end;flex-direction:row}.clockbox{text-align:right;display:block;min-width:0;margin-left:auto}.greeting{text-align:right}.hero .sub{text-align:left;margin-top:14px}.quickfacts{justify-content:flex-start}.phrase{text-align:left}.fx{text-align:center}.clock{font-size:1.3rem}.dateinfo{max-width:240px}.fx{gap:8px}.fxcard{padding:11px}.fxvalue{font-size:1.25rem}.navinner{padding:9px 14px}.navtitle{display:none}.news-grid{grid-template-columns:1fr}.news-card{min-height:0}.section-head{align-items:flex-start;flex-direction:column}.section-desc{text-align:left}.footer-grid{grid-template-columns:1fr}.footer-bottom{align-items:flex-start;flex-direction:column}.email-form{flex-direction:column}.email-form button{width:100%}}
+
+
+/* AJUSTE FINAL: saudacao centralizada e em destaque */
+.brandline {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100%;
+}
+.brandline .clockbox {
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+.brandline .greeting {
+  text-align: center !important;
+  font-size: clamp(1.55rem, 3vw, 2rem) !important;
+  line-height: 1.25;
+  font-weight: 800 !important;
+  margin-bottom: 5px;
+}
+.brandline .dateinfo {
+  text-align: center !important;
+  font-size: 0.95rem !important;
+  max-width: none !important;
+  margin-bottom: 2px;
+}
+.brandline .clock {
+  text-align: center !important;
+  font-size: 1.2rem !important;
+  line-height: 1.45;
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  .brandline {
+    justify-content: center !important;
+    align-items: center !important;
+    flex-direction: row !important;
+  }
+  .brandline .clockbox {
+    display: block !important;
+    width: 100%;
+    min-width: 0;
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+  .brandline .greeting {
+    text-align: center !important;
+    font-size: 1.55rem !important;
+  }
+  .brandline .dateinfo {
+    max-width: none !important;
+    text-align: center !important;
+  }
+}
+
 </style>
 </head>
 <body>
