@@ -1,12 +1,264 @@
 {
-  "generated_at": null,
-  "generated_label": "Aguardando primeira atualização automática",
+  "generated_at": "2026-12-28T22:29:39-03:00",
+  "generated_label": "28/12/2026 às 22:29",
   "timezone": "America/Sao_Paulo",
-  "news": {"turismo": [], "mata": [], "carbono": [], "votorantim": [], "radar": []},
+  "news": {
+    "turismo": [
+      {
+        "titulo": "Destino localizado a 2 horas de São Paulo vira alternativa às praias lotadas no Ano Novo e oferece cachoeiras, ceias especiais e hospedagens em meio à natureza - Gazeta de São Paulo",
+        "resumo": "Destino localizado a 2 horas de São Paulo vira alternativa às praias lotadas no Ano Novo e oferece cachoeiras, ceias especiais e hospedagens em meio à natureza Gazeta de São Paulo",
+        "fonte": "Gazeta de São Paulo",
+        "data": "27/12/2026",
+        "url": "https://www.gazetasp.com.br/turismo/destino-localizado-a-2-horas-de-sao-paulo-vira-alternativa-as-praias-lotadas-no-ano-novo-e-oferece-cachoeiras-ceias-especiais-e-hospedagens-em-meio-a-natureza/"
+      },
+      {
+        "titulo": "Turismo na Chapada dos Veadeiros: mulheres e empreendedores movimentam a região - NCNews",
+        "resumo": "Turismo na Chapada dos Veadeiros: mulheres e empreendedores movimentam a região NCNews",
+        "fonte": "NCNews",
+        "data": "25/12/2026",
+        "url": "https://ncnews.com.br/2026/12/25/turismo-empreendedor-chapada-veadeiros/"
+      },
+      {
+        "titulo": "Parece Jalapão, mas fica em Goiás: conheça o Hotel Fazenda da Vovó - Gazeta Culturismo",
+        "resumo": "Parece Jalapão, mas fica em Goiás: conheça o Hotel Fazenda da Vovó Gazeta Culturismo",
+        "fonte": "Gazeta Culturismo",
+        "data": "24/12/2026",
+        "url": "https://gazetaculturismo.com.br/parece-jalapao-mas-fica-em-goias-conheca-o-hotel-fazenda-da-vovo/37326/"
+      },
+      {
+        "titulo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar - Gazeta de São Paulo",
+        "resumo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar Gazeta de São Paulo",
+        "fonte": "Gazeta de São Paulo",
+        "data": "22/12/2026",
+        "url": "https://www.gazetasp.com.br/turismo/para-fugir-da-correria-no-comeco-do-ano-seis-refugios-entre-sao-paulo-e-rio-oferecem-cachoeiras-trilhas-e-hospedagens-cercadas-pela-natureza-para-descansar/"
+      },
+      {
+        "titulo": "Interior de São Paulo: embarque nessa viagem por 32 cidades que merecem uma visita - São Paulo Secreto",
+        "resumo": "Interior de São Paulo: embarque nessa viagem por 32 cidades que merecem uma visita São Paulo Secreto",
+        "fonte": "São Paulo Secreto",
+        "data": "22/12/2026",
+        "url": "https://saopaulosecreto.com/interior-de-sao-paulo-cidades-para-conhecer/"
+      },
+      {
+        "titulo": "Socorro reúne opções de lazer em meio à natureza como atrativos para turistas no fim de ano - Diário Campineiro",
+        "resumo": "Socorro reúne opções de lazer em meio à natureza como atrativos para turistas no fim de ano Diário Campineiro",
+        "fonte": "Diário Campineiro",
+        "data": "22/12/2026",
+        "url": "https://diariocampineiro.com.br/socorro-reune-opcoes-de-lazer-em-meio-a-natureza-como-atrativos-para-turistas-no-fim-de-ano/"
+      },
+      {
+        "titulo": "Vai viajar? Veja dicas para evitar acidentes e imprevistos durante a temporada de verão - agenciasp.sp.gov.br",
+        "resumo": "Vai viajar? Veja dicas para evitar acidentes e imprevistos durante a temporada de verão agenciasp.sp.gov.br",
+        "fonte": "agenciasp.sp.gov.br",
+        "data": "19/12/2026",
+        "url": "https://www.agenciasp.sp.gov.br/turismo/veja-dicas-temporada-verao/"
+      }
+    ],
+    "mata": [
+      {
+        "titulo": "MMA e BNDES divulgam cinco instituições classificadas para recuperar 12,5 mil hectares na Bacia do Rio Doce - Governo Federal",
+        "resumo": "MMA e BNDES divulgam cinco instituições classificadas para recuperar 12,5 mil hectares na Bacia do Rio Doce Governo Federal",
+        "fonte": "Governo Federal",
+        "data": "24/12/2026",
+        "url": "https://www.gov.br/mma/pt-br/noticias/mma-e-bndes-divulgam-cinco-instituicoes-classificadas-para-recuperar-12-5-mil-hectares-na-bacia-do-rio-doce"
+      },
+      {
+        "titulo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar - Gazeta de São Paulo",
+        "resumo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar Gazeta de São Paulo",
+        "fonte": "Gazeta de São Paulo",
+        "data": "22/12/2026",
+        "url": "https://www.gazetasp.com.br/turismo/para-fugir-da-correria-no-comeco-do-ano-seis-refugios-entre-sao-paulo-e-rio-oferecem-cachoeiras-trilhas-e-hospedagens-cercadas-pela-natureza-para-descansar/"
+      },
+      {
+        "titulo": "Brasil tem 8,3 milhões de hectares em processo de recuperação da vegetação nativa - Governo Federal",
+        "resumo": "Brasil tem 8,3 milhões de hectares em processo de recuperação da vegetação nativa Governo Federal",
+        "fonte": "Governo Federal",
+        "data": "11/12/2026",
+        "url": "https://www.gov.br/mma/pt-br/noticias/brasil-tem-8-3-milhoes-de-hectares-em-processo-de-recuperacao-da-vegetacao-nativa"
+      },
+      {
+        "titulo": "Amazônia em chamas: Partido Verde exige ações urgentes contra incêndios florestais - bra1.com.br",
+        "resumo": "Amazônia em chamas: Partido Verde exige ações urgentes contra incêndios florestais bra1.com.br",
+        "fonte": "bra1.com.br",
+        "data": "08/12/2026",
+        "url": "https://www.bra1.com.br/geral/id-741030/amazonia_em_chamas_partido_verde_exige_acoes_urgentes_contra_incendios_florestais"
+      },
+      {
+        "titulo": "Programas remuneram por conservação - Valor Econômico",
+        "resumo": "Programas remuneram por conservação Valor Econômico",
+        "fonte": "Valor Econômico",
+        "data": "07/12/2026",
+        "url": "https://valor.globo.com/publicacoes/especiais/negocios-sustentaveis/noticia/2026/12/07/programas-remuneram-por-conservacao.ghtml"
+      },
+      {
+        "titulo": "Coalizão Brasil apresenta agenda com dez propostas para o ciclo 2027-2030 - Brasil Inovador",
+        "resumo": "Coalizão Brasil apresenta agenda com dez propostas para o ciclo 2027-2030 Brasil Inovador",
+        "fonte": "Brasil Inovador",
+        "data": "05/12/2026",
+        "url": "https://brasilinovador.com.br/coalizao-brasil-apresenta-agenda-com-dez-propostas-para-o-ciclo-2027-2030/"
+      },
+      {
+        "titulo": "Fundação Florestal abre edital de R$ 1,3 milhão para manejo de espécie invasora nos manguezais de Cubatão - agenciasp.sp.gov.br",
+        "resumo": "Fundação Florestal abre edital de R$ 1,3 milhão para manejo de espécie invasora nos manguezais de Cubatão agenciasp.sp.gov.br",
+        "fonte": "agenciasp.sp.gov.br",
+        "data": "03/12/2026",
+        "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/fundacao-florestal-abre-edital-de-r-13-milhao-para-manejo-de-especie-invasora-nos-manguezais-de-cubatao/"
+      }
+    ],
+    "carbono": [
+      {
+        "titulo": "Especialistas fazem retrospectiva ambiental de 2026 - CicloVivo",
+        "resumo": "Especialistas fazem retrospectiva ambiental de 2026 CicloVivo",
+        "fonte": "CicloVivo",
+        "data": "28/12/2026",
+        "url": "https://ciclovivo.com.br/planeta/meio-ambiente/especialistas-fazem-retrospectiva-ambiental-de-2026/"
+      },
+      {
+        "titulo": "BNDES realiza consulta pública para projetos de restauração na Mata Atlântica, em parceria com iCS e B3 - Business Moment",
+        "resumo": "BNDES realiza consulta pública para projetos de restauração na Mata Atlântica, em parceria com iCS e B3 Business Moment",
+        "fonte": "Business Moment",
+        "data": "23/12/2026",
+        "url": "https://businessmoment.com.br/bndes-realiza-consulta-publica-para-projetos-de-restauracao-na-mata-atlantica-em-parceria-com-ics-e-b3/"
+      },
+      {
+        "titulo": "WayCarbon investe R$ 3 milhões em biodiversidade e soluções baseadas na natureza até 2027 - Brasil Inovador",
+        "resumo": "WayCarbon investe R$ 3 milhões em biodiversidade e soluções baseadas na natureza até 2027 Brasil Inovador",
+        "fonte": "Brasil Inovador",
+        "data": "22/12/2026",
+        "url": "https://brasilinovador.com.br/waycarbon-investe-r-3-milhoes-em-biodiversidade-e-solucoes-baseadas-na-natureza-ate-2027/"
+      },
+      {
+        "titulo": "Guia ensina como evitar problemas que travam projetos de carbono na Amazônia - Pará Terra Boa",
+        "resumo": "Guia ensina como evitar problemas que travam projetos de carbono na Amazônia Pará Terra Boa",
+        "fonte": "Pará Terra Boa",
+        "data": "21/12/2026",
+        "url": "https://www.paraterraboa.com/economia/guia-ensina-como-evitar-problemas-que-travam-projetos-de-carbono-na-amazonia/"
+      },
+      {
+        "titulo": "Quanto vale o atributo ambiental do biometano para a indústria? - Editora Brasil Energia",
+        "resumo": "Quanto vale o atributo ambiental do biometano para a indústria? Editora Brasil Energia",
+        "fonte": "Editora Brasil Energia",
+        "data": "10/12/2026",
+        "url": "https://brasilenergia.com.br/energia/quanto-vale-o-atributo-ambiental-do-biometano-para-a-industria"
+      },
+      {
+        "titulo": "Carbon2Nature desenha projeto de créditos de carbono na Mata Atlântica - Capital Reset",
+        "resumo": "Carbon2Nature desenha projeto de créditos de carbono na Mata Atlântica Capital Reset",
+        "fonte": "Capital Reset",
+        "data": "10/12/2026",
+        "url": "https://capitalreset.uol.com.br/carbono/creditos-de-carbono/carbon2nature-planeja-projeto-de-creditos-de-carbono-na-mata-atlantica/"
+      },
+      {
+        "titulo": "De 0 a 28%: reforma tributária e créditos de carbono do mercado voluntário - JOTA Info",
+        "resumo": "De 0 a 28%: reforma tributária e créditos de carbono do mercado voluntário JOTA Info",
+        "fonte": "JOTA Info",
+        "data": "08/12/2026",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/de-0-a-28-reforma-tributaria-e-creditos-de-carbono-do-mercado-voluntario"
+      }
+    ],
+    "votorantim": [
+      {
+        "titulo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F - AgFeed",
+        "resumo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F AgFeed",
+        "fonte": "AgFeed",
+        "data": "23/12/2026",
+        "url": "https://agfeed.com.br/negocios/eldorado-brasil-celulose-tem-novo-ceo-e-avanca-na-reorganizacao-societaria-com-a-jf/"
+      },
+      {
+        "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026 - XP Investimentos",
+        "resumo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026 XP Investimentos",
+        "fonte": "XP Investimentos",
+        "data": "30/11/2026",
+        "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/fique-de-olho-na-renda-fixa-novembro-2026/"
+      },
+      {
+        "titulo": "90% das empresas brasileiras são familiares, aponta estudo do Sebrae - Exame",
+        "resumo": "90% das empresas brasileiras são familiares, aponta estudo do Sebrae Exame",
+        "fonte": "Exame",
+        "data": "27/11/2026",
+        "url": "https://exame.com/carreira/90-das-empresas-brasileiras-sao-familiares-aponta-estudo-do-sebrae/"
+      },
+      {
+        "titulo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária - Valor Econômico",
+        "resumo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária Valor Econômico",
+        "fonte": "Valor Econômico",
+        "data": "26/11/2026",
+        "url": "https://valor.globo.com/empresas/versus/noticia/2026/11/26/com-divida-de-r-800-milhoes-ekko-pede-recuperacao-judicial-e-culpa-disputa-societaria.ghtml"
+      }
+    ],
+    "radar": [
+      {
+        "titulo": "Economia em 2026, previsão para 2027: A inteligência artificial continuará a eliminar empregos de engenheiros de software. - Vietnam.vn",
+        "resumo": "Economia em 2026, previsão para 2027: A inteligência artificial continuará a eliminar empregos de engenheiros de software. Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "28/12/2026",
+        "url": "https://www.vietnam.vn/pt/kinh-te-2026-du-bao-2027-ai-se-tiep-tuc-gianh-viec-cua-cac-ky-su-lap-trinh"
+      },
+      {
+        "titulo": "Na contramão da desaceleração econômica, Brasil mira R$ 262,6 bilhões em projetos de infraestrutura para 2027 - Times Brasil | CNBC",
+        "resumo": "Na contramão da desaceleração econômica, Brasil mira R$ 262,6 bilhões em projetos de infraestrutura para 2027 Times Brasil | CNBC",
+        "fonte": "Times Brasil | CNBC",
+        "data": "28/12/2026",
+        "url": "https://timesbrasil.com.br/empresas-e-negocios/infraestrutura/na-contramao-da-desaceleracao-economica-brasil-mira-r-2626-bilhoes-em-projetos-de-infraestrutura-para-2027/"
+      },
+      {
+        "titulo": "Séries chinesas ganham legendas em português e chegam a novos mercados internacionais - China 2 Brazil",
+        "resumo": "Séries chinesas ganham legendas em português e chegam a novos mercados internacionais China 2 Brazil",
+        "fonte": "China 2 Brazil",
+        "data": "28/12/2026",
+        "url": "https://china2brazil.com.br/series-chinesas-ganham-legendas-em-portugues-e-chegam-a-novos-mercados-internacionais"
+      },
+      {
+        "titulo": "PCT Guamá encerra 2026 com novos investimentos pesquisas premiadas e expansão de empresas - Arena de Notícias",
+        "resumo": "PCT Guamá encerra 2026 com novos investimentos pesquisas premiadas e expansão de empresas Arena de Notícias",
+        "fonte": "Arena de Notícias",
+        "data": "28/12/2026",
+        "url": "https://arenadenoticias.com.br/noticia/191290/pct-guama-encerra-2026-com-novos-investimentos-pesquisas-premiadas-e-expansao-de-empresas"
+      },
+      {
+        "titulo": "Juros, IA e geopolítica estão no radar das empresas brasileiras para 2027; leia a pesquisa - Panrotas",
+        "resumo": "Juros, IA e geopolítica estão no radar das empresas brasileiras para 2027; leia a pesquisa Panrotas",
+        "fonte": "Panrotas",
+        "data": "28/12/2026",
+        "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/juros-ia-e-geopolitica-estao-no-radar-das-empresas-brasileiras-para-2027-leia-a-pesquisa_234766.html"
+      },
+      {
+        "titulo": "CVC Brasil anuncia medidas para reenquadramento de ações até junho - boca.com.br",
+        "resumo": "CVC Brasil anuncia medidas para reenquadramento de ações até junho boca.com.br",
+        "fonte": "boca.com.br",
+        "data": "28/12/2026",
+        "url": "https://boca.com.br/negocios/cvc-brasil-anuncia-medidas-para-reenquadramento-de-acoes"
+      },
+      {
+        "titulo": "Com receitas que atingem US$ 372 bilhões, o que será do setor de tecnologia digital do Vietnã? - Vietnam.vn",
+        "resumo": "Com receitas que atingem US$ 372 bilhões, o que será do setor de tecnologia digital do Vietnã? Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "28/12/2026",
+        "url": "https://www.vietnam.vn/pt/doanh-thu-372-ty-usd-cong-nghiep-cong-nghe-so-viet-nam-se-ra-sao"
+      }
+    ]
+  },
   "exchange": [
-    {"moeda": "USD", "par": "USD/BRL", "valor": null, "data": null, "fonte": "Aguardando atualização"},
-    {"moeda": "EUR", "par": "EUR/BRL", "valor": null, "data": null, "fonte": "Aguardando atualização"}
+    {
+      "moeda": "USD",
+      "par": "USD/BRL",
+      "valor": 5.6777,
+      "data": "2026-12-28",
+      "fonte": "Frankfurter / Banco Central Europeu"
+    },
+    {
+      "moeda": "EUR",
+      "par": "EUR/BRL",
+      "valor": 6.0621,
+      "data": "2026-12-28",
+      "fonte": "Frankfurter / Banco Central Europeu"
+    }
   ],
-  "daily_phrase": {"texto": null, "autor": null, "fonte": "Frase do Dia", "url": "https://frasedodia.net/"},
-  "notice": "Execute o workflow do GitHub Actions para coletar as primeiras notícias e indicadores."
+  "daily_phrase": {
+    "texto": "É nos momentos de decisão que o seu destino é traçado.",
+    "autor": "Tony Robbins",
+    "fonte": "Frase do Dia",
+    "url": "https://frasedodia.net/"
+  },
+  "notice": "Notícias: Google News RSS, com links originais resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real."
 }
