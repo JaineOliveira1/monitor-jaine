@@ -2,8 +2,8 @@ name: Atualizar monitor Jaíne
 on:
   workflow_dispatch:
   schedule:
-    # 10:00 UTC = 07:00 no horário de Brasília
-    - cron: '0 10 * * *'
+    # 04:17 UTC = 01:17 em São Paulo (UTC-3). Evita iniciar na virada da hora.
+    - cron: '17 4 * * *'
   push:
     branches: [main]
     paths:
@@ -17,22 +17,25 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: monitor-jaine-pages
+  cancel-in-progress: false
 
 jobs:
   atualizar-e-publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Instalar resolvedor de links do Google News
         run: pip install googlenewsdecoder==0.2.2
-      - name: Atualizar notícias, câmbio e frase do dia
+      - name: Atualizar notícias e câmbio
         run: python update_monitor.py
       - name: Registrar histórico dos dados
         run: |

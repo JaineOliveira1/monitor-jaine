@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""Atualiza notícias, câmbio e frase do dia para o Monitor Jaíne."""
+"""Atualiza notícias e indicadores do Monitor Jaíne."""
 import difflib
 import json
 import re
 import unicodedata
-import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
-from html.parser import HTMLParser
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -20,33 +18,52 @@ OUT = ROOT / 'data.json'
 TZ = ZoneInfo('America/Sao_Paulo')
 UA = 'Mozilla/5.0 (compatible; MonitorJaine/2.0; +https://github.com/)'
 
-NEWS_DAYS = 30  # Janela de atualização para notícias gerais.
+NEWS_DAYS = 30  # Prioridade para notícias recentes.
+NEWS_FALLBACK_DAYS = 60  # Amplia a busca se não houver quatro notícias recentes.
+EVENTS_LOOKBACK_DAYS = 365  # Eventos futuros podem ser anunciados com bastante antecedência.
+MIN_NEWS_PER_SECTION = 4
+MAX_NEWS_PER_SECTION = 6
 
 QUERIES = {
     'turismo': [
-        'turismo ecoturismo Brasil turismo de natureza hotelaria experiências hospedagem',
-        'turismo sustentável Brasil eventos viagens hotelaria inovação atendimento',
-        'turismo de aventura parques reservas naturais destinos Brasil',
+        'turismo Brasil ecoturismo turismo de natureza parques reservas naturais',
+        'notícias turismo Brasil hotelaria hospedagem ocupação hoteleira viagens',
+        'mercado de turismo Brasil destinos experiências turismo sustentável',
+        'turismo de aventura parques nacionais trilhas observação de aves Brasil',
+        'Embratur turismo internacional Brasil dados visitantes destinos 2026',
+        'ABETA turismo de aventura ecoturismo Brasil parques natureza',
     ],
     'vale_ribeira': [
-        'Vale do Ribeira notícias região municípios desenvolvimento regional',
-        'Vale do Ribeira turismo cultura agricultura comunidades tradicionais',
-        'Vale do Ribeira meio ambiente conservação infraestrutura políticas públicas',
+        'Vale do Ribeira notícias desenvolvimento regional municípios Registro SP',
+        'turismo Vale do Ribeira Iguape Cananéia Eldorado Iporanga Apiaí',
+        'Registro SP notícias economia infraestrutura cultura Vale do Ribeira',
+        'Pariquera-Açu Jacupiranga Cajati Juquiá Miracatu Sete Barras notícias',
+        'Vale do Ribeira agricultura familiar comunidades tradicionais quilombolas notícias',
+        'conservação ambiental Mata Atlântica Vale do Ribeira políticas públicas pesquisa',
     ],
     'mata': [
-        'Mata Atlântica restauração florestal conservação biodiversidade Brasil',
-        'viveiros mudas nativas reflorestamento corredores ecológicos conservação ambiental',
-        'pagamento por serviços ambientais restauração florestal Mata Atlântica',
+        'Mata Atlântica notícias conservação biodiversidade restauração florestal Brasil',
+        'Lei da Mata Atlântica desmatamento recuperação vegetação nativa 2026',
+        'Fundação SOS Mata Atlântica dados desmatamento restauração monitoramento',
+        'reflorestamento restauração ecológica espécies nativas corredores ecológicos Brasil',
+        'unidades de conservação RPPN parques Mata Atlântica pesquisa biodiversidade',
+        'viveiros sementes nativas restauração florestal pagamento serviços ambientais',
     ],
     'carbono': [
-        'créditos de carbono Brasil mercado regulado mercado voluntário empresas',
-        'mercado de carbono Brasil restauração florestal soluções baseadas na natureza',
-        'descarbonização sustentabilidade ESG biodiversidade empresas Brasil',
+        'mercado de carbono Brasil créditos carbono SBCE regulamentação 2026',
+        'Sistema Brasileiro de Comércio de Emissões SBCE mercado regulado notícias',
+        'créditos de carbono mercado voluntário Brasil projetos certificação integridade',
+        'carbono florestal soluções baseadas na natureza Brasil empresas notícias',
+        'descarbonização indústria Brasil emissões ESG transição energética 2026',
+        'mercado carbono CORSIA CBAM sustentabilidade finanças verdes empresas Brasil',
     ],
     'eventos': [
-        'agenda próximos eventos 2027 turismo sustentabilidade meio ambiente negócios feira congresso Brasil',
-        'agenda eventos futuros Vale do Ribeira turismo cultura festival feira 2027',
-        'inscrições abertas congresso encontro seminário turismo ecoturismo conservação ambiental Brasil 2027',
+        'eventos {next_year} turismo Brasil congresso feira agenda data inscrições',
+        'calendário {next_year} eventos turismo sustentável ecoturismo Brasil congresso encontro',
+        'eventos {next_year} meio ambiente conservação biodiversidade restauração florestal Brasil',
+        'feiras congressos seminários sustentabilidade {next_year} São Paulo Brasil calendário',
+        'Vale do Ribeira agenda de eventos {next_year} festival feira turismo cultura',
+        'janeiro fevereiro março {next_year} eventos turismo natureza meio ambiente negócios Brasil',
     ],
 }
 
@@ -157,71 +174,13 @@ def is_duplicate_news(news, existing, threshold=0.92):
     return False
 
 
-class PhraseParser(HTMLParser):
-    """Captura a primeira frase exibida após o texto introdutório do site."""
-    def __init__(self):
-        super().__init__()
-        self.started = False
-        self.anchor_active = False
-        self.h5_active = False
-        self.anchor_text = []
-        self.h5_text = []
-        self.quotes = []
-        self.authors = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag == 'a' and self.started:
-            self.anchor_active = True
-            self.anchor_text = []
-        if tag == 'h5' and self.started:
-            self.h5_active = True
-            self.h5_text = []
-
-    def handle_endtag(self, tag):
-        if tag == 'a' and self.anchor_active:
-            value = clean(''.join(self.anchor_text)).strip('"“” ')
-            if value:
-                self.quotes.append(value)
-            self.anchor_active = False
-        if tag == 'h5' and self.h5_active:
-            value = clean(''.join(self.h5_text)).strip('() ')
-            if value:
-                self.authors.append(value)
-            self.h5_active = False
-
-    def handle_data(self, data):
-        if 'Diariamente uma frase de grandes pensadores' in data:
-            self.started = True
-        if self.anchor_active:
-            self.anchor_text.append(data)
-        if self.h5_active:
-            self.h5_text.append(data)
-
-
-def fetch_daily_phrase():
-    try:
-        html = get_bytes('https://frasedodia.net/', timeout=20).decode('utf-8', 'replace')
-        parser = PhraseParser()
-        parser.feed(html)
-        phrase = next((q for q in parser.quotes if len(q.split()) >= 4), '')
-        author = parser.authors[0] if parser.authors else 'Frase do Dia'
-        if not phrase:
-            raise ValueError('A frase não foi localizada na página.')
-        # Limita a citação a 24 palavras e mantém o crédito ao autor/site.
-        words = phrase.split()
-        if len(words) > 24:
-            phrase = ' '.join(words[:24]).rstrip(' ,;:') + '…'
-        return {'texto': phrase, 'autor': author, 'fonte': 'Frase do Dia', 'url': 'https://frasedodia.net/'}
-    except Exception as exc:
-        print(f'Frase do dia indisponível: {exc}')
-        return {'texto': None, 'autor': None, 'fonte': 'Frase do Dia', 'url': 'https://frasedodia.net/'}
-
 
 def parse_event_date(text, today):
     """Retorna uma data de evento explícita no texto, se houver."""
     months = {'janeiro':1,'fevereiro':2,'março':3,'marco':3,'abril':4,'maio':5,'junho':6,
               'julho':7,'agosto':8,'setembro':9,'outubro':10,'novembro':11,'dezembro':12}
     candidates = []
+    mentioned_years = sorted({int(year) for year in re.findall(r'\b20\d{2}\b', text)})
     for m in re.finditer(r'\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b', text):
         try: candidates.append(datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date())
         except ValueError: pass
@@ -231,7 +190,11 @@ def parse_event_date(text, today):
     for m in re.finditer(r'\b(\d{1,2})\s+de\s+([a-zç]+)(?:\s+de\s+(20\d{2}))?\b', text.casefold()):
         month = months.get(m.group(2))
         if month:
-            year = int(m.group(3)) if m.group(3) else today.year
+            if m.group(3):
+                year = int(m.group(3))
+            else:
+                future_years = [year for year in mentioned_years if year >= today.year]
+                year = future_years[0] if future_years else today.year
             try:
                 d = datetime(year, month, int(m.group(1))).date()
                 candidates.append(d)
@@ -243,20 +206,13 @@ def parse_event_date(text, today):
 def fetch_news():
     now = datetime.now(timezone.utc)
     today_local = datetime.now(TZ).date()
-    cutoff_30d = now - timedelta(days=30)
     result = {key: [] for key in QUERIES}
     company_seen = {company: {} for company, _ in VOTORANTIM_ENTITIES}
-    jobs = []
-    for section, queries in QUERIES.items():
-        for query in queries:
-            jobs.append((section, query, None))
-    for company, company_queries in VOTORANTIM_ENTITIES:
-        for query in company_queries:
-            jobs.append(('votorantim', query, company))
-
     seen = {key: {} for key in QUERIES}
-    for section, query, company in jobs:
-        query_text = f'{query} when:30d' if company else query
+
+    def collect_query(section, query, company=None, lookback_days=NEWS_DAYS):
+        """Coleta um feed; lookback_days controla a idade máxima da publicação."""
+        query_text = f'{query} when:{lookback_days}d'
         rss = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({
             'q': query_text, 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
         })
@@ -270,53 +226,89 @@ def fetch_news():
                 pub = item.findtext('pubDate')
                 if not title or not link:
                     continue
-                try: dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else now
-                except Exception: dt = now
-                if company and dt < cutoff_30d:
+                try:
+                    dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else None
+                except Exception:
+                    dt = None
+                # Sem data de publicação confiável, não tratamos o item como notícia recente.
+                if dt is None or dt < now - timedelta(days=lookback_days):
                     continue
-                if not company and section != 'eventos' and NEWS_DAYS:
-                    if dt < now - timedelta(days=NEWS_DAYS):
-                        continue
+
                 event_date = None
                 if section == 'eventos':
                     event_date = parse_event_date(title + ' ' + desc, today_local)
                     if event_date is None:
                         continue
-                key = re.sub(r'[^a-z0-9]+', ' ', title.casefold()).strip()
+
+                key = normalize_title(title)
+                if not key:
+                    continue
                 target = company_seen[company] if company else seen[section]
                 if key in target:
                     continue
                 row = {
-                    'titulo': title, 'resumo': desc[:420], 'fonte': source,
+                    'titulo': title,
+                    'resumo': desc[:420],
+                    'fonte': source,
                     'data': dt.astimezone(TZ).strftime('%d/%m/%Y'),
-                    'url_google': link, 'url': None,
-                    'categoria': company or 'Notícia', '_ts': dt.timestamp(),
+                    'url_google': link,
+                    'url': None,
+                    'categoria': company or 'Notícia',
+                    '_ts': dt.timestamp(),
                 }
                 if event_date:
                     row['data_evento'] = event_date.strftime('%d/%m/%Y')
                 target[key] = row
         except Exception as exc:
-            print(f'RSS falhou ({section} / {query}): {exc}')
+            print(f'RSS falhou ({section} / {query} / {lookback_days} dias): {exc}')
 
-    # Deduplicação inicial entre temas, antes de resolver os links originais.
-    # A ordem define qual seção mantém a notícia quando houver conflito.
+    def unique_sorted(rows):
+        unique = []
+        for row in sorted(rows, key=lambda item: item['_ts'], reverse=True):
+            if not is_duplicate_news(row, unique):
+                unique.append(row)
+        return unique
+
+    # Busca principal: últimos 30 dias para temas editoriais e até 365 dias
+    # para anúncios de eventos que ainda tenham uma data futura explícita.
+    for section, queries in QUERIES.items():
+        lookback = EVENTS_LOOKBACK_DAYS if section == 'eventos' else NEWS_DAYS
+        for query in queries:
+            query = query.format(current_year=today_local.year, next_year=today_local.year + 1)
+            collect_query(section, query, lookback_days=lookback)
+
+    # Se a primeira busca não atingir quatro notícias distintas, amplia a janela
+    # dos temas editoriais para 60 dias. Não inventa nem duplica notícias para
+    # preencher a quantidade.
+    for section, queries in QUERIES.items():
+        if section == 'eventos':
+            continue
+        initial_count = len(unique_sorted(seen[section].values()))
+        if initial_count < MIN_NEWS_PER_SECTION:
+            print(f'{section}: {initial_count} notícias em {NEWS_DAYS} dias; ampliando para {NEWS_FALLBACK_DAYS} dias.')
+            for query in queries:
+                collect_query(section, query, lookback_days=NEWS_FALLBACK_DAYS)
+
+    # Busca individual das empresas do grupo. Mantém o limite próprio de duas.
+    for company, company_queries in VOTORANTIM_ENTITIES:
+        for query in company_queries:
+            collect_query('votorantim', query, company=company, lookback_days=30)
+
     priority = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos']
     globally_seen = []
     for section in priority:
         unique_rows = []
-        rows = sorted(seen[section].values(), key=lambda row: row['_ts'], reverse=True)
-        for row in rows:
+        for row in unique_sorted(seen[section].values()):
             if is_duplicate_news(row, globally_seen):
                 continue
             globally_seen.append(row)
             unique_rows.append(row)
-        result[section] = unique_rows[:6]
+        result[section] = unique_rows[:MAX_NEWS_PER_SECTION]
 
     grouped_companies = []
     for company, _ in VOTORANTIM_ENTITIES:
-        rows = sorted(company_seen[company].values(), key=lambda row: row['_ts'], reverse=True)
         unique_rows = []
-        for row in rows:
+        for row in unique_sorted(company_seen[company].values()):
             if is_duplicate_news(row, globally_seen):
                 continue
             globally_seen.append(row)
@@ -336,7 +328,8 @@ def fetch_news():
         for offset in range(0, len(google_links), 40):
             batch = google_links[offset:offset + 40]
             decoded = gnewsdecoder(batch, interval=0.25, timeout=18)
-            if isinstance(decoded, dict): decoded = [decoded]
+            if isinstance(decoded, dict):
+                decoded = [decoded]
             for item, answer in zip(all_items[offset:offset + 40], decoded or []):
                 if answer and answer.get('success'):
                     candidate = answer.get('decoded_url')
@@ -345,23 +338,21 @@ def fetch_news():
     except Exception as exc:
         print(f'Não foi possível resolver alguns links do Google News: {exc}')
 
-    # Segunda deduplicação: agora os links originais já foram resolvidos.
-    # Isso identifica a mesma matéria mesmo quando o RSS usa URLs Google diferentes.
+    # Segunda deduplicação após a resolução dos endereços originais.
     globally_seen = []
     for section in priority:
         unique_rows = []
-        rows = sorted(result[section], key=lambda row: row['_ts'], reverse=True)
-        for row in rows:
+        for row in unique_sorted(result[section]):
             if is_duplicate_news(row, globally_seen):
                 continue
             globally_seen.append(row)
             unique_rows.append(row)
-        result[section] = unique_rows[:6]
+        result[section] = unique_rows[:MAX_NEWS_PER_SECTION]
 
     filtered_groups = []
     for group in result['votorantim']:
         unique_rows = []
-        for row in sorted(group['noticias'], key=lambda item: item['_ts'], reverse=True):
+        for row in unique_sorted(group['noticias']):
             if is_duplicate_news(row, globally_seen):
                 continue
             globally_seen.append(row)
@@ -371,15 +362,18 @@ def fetch_news():
         if unique_rows:
             filtered_groups.append({'empresa': group['empresa'], 'noticias': unique_rows})
     result['votorantim'] = filtered_groups
-    grouped_companies = filtered_groups
-    all_items = [item for section in priority for item in result[section]]
-    all_items += [item for group in grouped_companies for item in group['noticias']]
 
-    for item in all_items:
+    for section in priority:
+        count = len(result[section])
+        print(f'Notícias finais — {section}: {count}')
+        if count < MIN_NEWS_PER_SECTION:
+            print(f'ATENÇÃO: {section} terminou com {count}; a meta é {MIN_NEWS_PER_SECTION}. O RSS não retornou quatro notícias distintas e válidas.')
+    print(f'Empresas/entidades com notícias recentes na seção Votorantim: {len(filtered_groups)}')
+
+    for item in [item for section in priority for item in result[section]] + [item for group in filtered_groups for item in group['noticias']]:
         item.pop('_ts', None)
         item.pop('url_google', None)
         item.pop('resumo', None)
-    print(f'Empresas/entidades com notícias recentes na seção Votorantim: {len(grouped_companies)}')
     return result
 
 
@@ -400,19 +394,40 @@ def fetch_rate(base):
 
 
 def main():
+    news = fetch_news()
+    exchange = [fetch_rate('USD'), fetch_rate('EUR')]
+    # Registrar a hora de conclusão da coleta, não apenas a hora de início.
     now = datetime.now(TZ)
+    tracked_sections = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos']
+    counts = {section: len(news.get(section, [])) for section in tracked_sections}
+    below_minimum = [section for section, count in counts.items() if count < MIN_NEWS_PER_SECTION]
+    notice = (
+        'Notícias: Google News RSS. Meta de 4 a 6 notícias distintas por tema, sem repetição entre seções. '
+        'A busca prioriza publicações dos últimos 30 dias; quando não encontra quatro itens válidos, '
+        'amplia a janela para até 60 dias. Próximos eventos: anúncios publicados nos últimos 365 dias, '
+        'somente quando a data futura do evento está explícita no título ou na descrição. '
+        'A meta depende da disponibilidade de notícias relevantes e distintas nos feeds; o sistema não cria '
+        'itens artificiais para completar a quantidade. Votorantim: até duas notícias por empresa/entidade, '
+        'publicadas nos últimos 30 dias. Links originais são resolvidos quando disponíveis. '
+        'Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.'
+    )
+    if below_minimum:
+        notice += ' Atenção: nesta coleta, o RSS retornou menos de quatro itens válidos em: ' + ', '.join(below_minimum) + '.'
+
     payload = {
         'generated_at': now.isoformat(timespec='seconds'),
         'generated_label': now.strftime('%d/%m/%Y às %H:%M'),
         'timezone': 'America/Sao_Paulo',
-        'news': fetch_news(),
-        'exchange': [fetch_rate('USD'), fetch_rate('EUR')],
-        'daily_phrase': fetch_daily_phrase(),
-        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, publicadas nos últimos 30 dias, priorizando as mais recentes e sem repetição de manchetes entre seções. Votorantim: subseções por empresa/entidade, até duas notícias publicadas nos últimos 30 dias; empresas sem resultados nesse período são omitidas. Próximos eventos: somente itens com data futura explícita, a partir de hoje; confirme detalhes e inscrições na fonte original. A coleta depende dos resultados indexados e dos limites do RSS, sem garantia de cobertura integral da internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
+        'news': news,
+        'exchange': exchange,
+        'notice': notice,
+        'news_counts': counts,
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
+    temp_out = OUT.with_suffix('.json.tmp')
+    temp_out.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
+    temp_out.replace(OUT)
     print('Arquivo atualizado:', OUT)
-    print('Notícias:', ', '.join(f'{key}={len(value)}' for key, value in payload['news'].items()))
+    print('Notícias:', ', '.join(f'{key}={value}' for key, value in counts.items()))
     print('Câmbio:', payload['exchange'])
 
 
