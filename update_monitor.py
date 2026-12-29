@@ -20,7 +20,7 @@ OUT = ROOT / 'data.json'
 TZ = ZoneInfo('America/Sao_Paulo')
 UA = 'Mozilla/5.0 (compatible; MonitorJaine/2.0; +https://github.com/)'
 
-NEWS_DAYS = 0  # 0 = sem filtro temporal explícito; o RSS ainda tem limites próprios
+NEWS_DAYS = 30  # Janela de atualização para notícias gerais.
 
 QUERIES = {
     'turismo': [
@@ -141,59 +141,19 @@ def canonical_url(url):
 
 
 def is_duplicate_news(news, existing, threshold=0.92):
-    """Compara URLs e títulos, filtrando comparações aproximadas desnecessárias."""
+    """Compara URL canônica e similaridade dos títulos."""
     title = normalize_title(news.get('titulo', ''))
     url = canonical_url(news.get('url') or news.get('url_google'))
-
-    if not title and not url:
-        return False
-
-    palavras_ignorar = {
-        'a', 'o', 'as', 'os', 'de', 'do', 'da', 'dos', 'das',
-        'em', 'no', 'na', 'nos', 'nas', 'um', 'uma', 'e'
-    }
-
-    tokens = [p for p in title.split() if p not in palavras_ignorar]
-    ancora = tokens[0] if tokens else ''
-
     for previous in existing:
-        previous_url = canonical_url(
-            previous.get('url') or previous.get('url_google')
-        )
-
+        previous_url = canonical_url(previous.get('url') or previous.get('url_google'))
         if url and previous_url and url == previous_url:
             return True
-
         previous_title = normalize_title(previous.get('titulo', ''))
-
-        if not title or not previous_title:
-            continue
-
-        if title == previous_title:
-            return True
-
-        previous_tokens = [
-            p for p in previous_title.split()
-            if p not in palavras_ignorar
-        ]
-
-        if not previous_tokens or ancora != previous_tokens[0]:
-            continue
-
-        maior = max(len(title), len(previous_title))
-        menor = min(len(title), len(previous_title))
-
-        if maior and menor / maior < 0.80:
-            continue
-
-        comparador = difflib.SequenceMatcher(
-            None, title, previous_title, autojunk=False
-        )
-
-        if comparador.quick_ratio() >= threshold:
-            if comparador.ratio() >= threshold:
+        if title and previous_title:
+            if title == previous_title:
                 return True
-
+            if difflib.SequenceMatcher(None, title, previous_title).ratio() >= threshold:
+                return True
     return False
 
 
@@ -274,8 +234,6 @@ def parse_event_date(text, today):
             year = int(m.group(3)) if m.group(3) else today.year
             try:
                 d = datetime(year, month, int(m.group(1))).date()
-                if not m.group(3) and d < today:
-                    d = d.replace(year=year+1)
                 candidates.append(d)
             except ValueError: pass
     future = [d for d in candidates if d >= today]
@@ -316,6 +274,9 @@ def fetch_news():
                 except Exception: dt = now
                 if company and dt < cutoff_30d:
                     continue
+                if not company and section != 'eventos' and NEWS_DAYS:
+                    if dt < now - timedelta(days=NEWS_DAYS):
+                        continue
                 event_date = None
                 if section == 'eventos':
                     event_date = parse_event_date(title + ' ' + desc, today_local)
@@ -349,7 +310,7 @@ def fetch_news():
                 continue
             globally_seen.append(row)
             unique_rows.append(row)
-        result[section] = unique_rows[:18]
+        result[section] = unique_rows[:6]
 
     grouped_companies = []
     for company, _ in VOTORANTIM_ENTITIES:
@@ -360,7 +321,7 @@ def fetch_news():
                 continue
             globally_seen.append(row)
             unique_rows.append(row)
-            if len(unique_rows) == 8:
+            if len(unique_rows) == 2:
                 break
         if unique_rows:
             grouped_companies.append({'empresa': company, 'noticias': unique_rows})
@@ -405,7 +366,7 @@ def fetch_news():
                 continue
             globally_seen.append(row)
             unique_rows.append(row)
-            if len(unique_rows) == 3:
+            if len(unique_rows) == 2:
                 break
         if unique_rows:
             filtered_groups.append({'empresa': group['empresa'], 'noticias': unique_rows})
@@ -447,7 +408,7 @@ def main():
         'news': fetch_news(),
         'exchange': [fetch_rate('USD'), fetch_rate('EUR')],
         'daily_phrase': fetch_daily_phrase(),
-        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, sem repetição de manchetes entre seções. Votorantim: subseções por empresa/entidade, até três notícias publicadas nos últimos 30 dias; empresas sem resultados nesse período são omitidas. Próximos eventos: somente itens com data futura explícita, a partir de hoje; confirme detalhes e inscrições na fonte original. A coleta depende dos resultados indexados e dos limites do RSS, sem garantia de cobertura integral da internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
+        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, publicadas nos últimos 30 dias, priorizando as mais recentes e sem repetição de manchetes entre seções. Votorantim: subseções por empresa/entidade, até duas notícias publicadas nos últimos 30 dias; empresas sem resultados nesse período são omitidas. Próximos eventos: somente itens com data futura explícita, a partir de hoje; confirme detalhes e inscrições na fonte original. A coleta depende dos resultados indexados e dos limites do RSS, sem garantia de cobertura integral da internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Arquivo atualizado:', OUT)
