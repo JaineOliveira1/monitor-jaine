@@ -2,7 +2,7 @@ name: Atualizar monitor Jaíne
 on:
   workflow_dispatch:
   schedule:
-    # 04:17 UTC = 01:17 em São Paulo (UTC-3). Evita iniciar na virada da hora.
+    # 04:17 UTC = 01:17 em São Paulo (UTC-3).
     - cron: '17 4 * * *'
   push:
     branches: [main]
@@ -33,12 +33,30 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Instalar resolvedor de links do Google News
+      - name: Instalar dependência de resolução de links
         run: pip install googlenewsdecoder==0.2.2
+      - name: Validar sintaxe Python
+        run: python -m py_compile update_monitor.py
       - name: Atualizar notícias e câmbio
         run: python update_monitor.py
-      - name: Registrar histórico dos dados
+      - name: Validar JSON e estrutura mínima
         run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path('data.json').read_text(encoding='utf-8'))
+          required = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos', 'votorantim']
+          assert isinstance(data.get('news'), dict), 'Campo news ausente ou inválido'
+          missing = [key for key in required if key not in data['news']]
+          assert not missing, f'Seções ausentes: {missing}'
+          assert data.get('generated_at'), 'generated_at ausente'
+          print('JSON validado; seções:', ', '.join(required))
+          print('Contagens:', data.get('news_counts', {}))
+          print('Saúde RSS:', data.get('collection_stats', {}))
+          PY
+      - name: Verificar alterações e registrar histórico
+        run: |
+          git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data.json

@@ -23,6 +23,8 @@ NEWS_FALLBACK_DAYS = 60  # Amplia a busca se não houver quatro notícias recent
 EVENTS_LOOKBACK_DAYS = 365  # Eventos futuros podem ser anunciados com bastante antecedência.
 MIN_NEWS_PER_SECTION = 4
 MAX_NEWS_PER_SECTION = 6
+MAX_PER_DOMAIN_PER_SECTION = 2
+COLLECTION_STATS = {'queries_total': 0, 'queries_ok': 0, 'queries_failed': 0, 'failed_queries': []}
 
 QUERIES = {
     'turismo': [
@@ -32,6 +34,8 @@ QUERIES = {
         'turismo de aventura parques nacionais trilhas observação de aves Brasil',
         'Embratur turismo internacional Brasil dados visitantes destinos 2026',
         'ABETA turismo de aventura ecoturismo Brasil parques natureza',
+        'site:embratur.com.br turismo ecoturismo notícias',
+        'site:gov.br/turismo notícias turismo Brasil',
     ],
     'vale_ribeira': [
         'Vale do Ribeira notícias desenvolvimento regional municípios Registro SP',
@@ -40,6 +44,7 @@ QUERIES = {
         'Pariquera-Açu Jacupiranga Cajati Juquiá Miracatu Sete Barras notícias',
         'Vale do Ribeira agricultura familiar comunidades tradicionais quilombolas notícias',
         'conservação ambiental Mata Atlântica Vale do Ribeira políticas públicas pesquisa',
+        'site:semil.sp.gov.br Vale do Ribeira meio ambiente',
     ],
     'mata': [
         'Mata Atlântica notícias conservação biodiversidade restauração florestal Brasil',
@@ -48,6 +53,8 @@ QUERIES = {
         'reflorestamento restauração ecológica espécies nativas corredores ecológicos Brasil',
         'unidades de conservação RPPN parques Mata Atlântica pesquisa biodiversidade',
         'viveiros sementes nativas restauração florestal pagamento serviços ambientais',
+        'site:sosma.org.br Mata Atlântica desmatamento restauração',
+        'site:semil.sp.gov.br Mata Atlântica conservação',
     ],
     'carbono': [
         'mercado de carbono Brasil créditos carbono SBCE regulamentação 2026',
@@ -56,6 +63,8 @@ QUERIES = {
         'carbono florestal soluções baseadas na natureza Brasil empresas notícias',
         'descarbonização indústria Brasil emissões ESG transição energética 2026',
         'mercado carbono CORSIA CBAM sustentabilidade finanças verdes empresas Brasil',
+        'site:gov.br/fazenda mercado de carbono SBCE',
+        'site:gov.br/mma carbono restauração florestal',
     ],
     'eventos': [
         'eventos {next_year} turismo Brasil congresso feira agenda data inscrições',
@@ -175,6 +184,53 @@ def is_duplicate_news(news, existing, threshold=0.92):
 
 
 
+def source_domain(row):
+    """Identifica o domínio do veículo; usa o nome da fonte se o link não foi resolvido."""
+    url = row.get('url') or row.get('url_google') or ''
+    try:
+        host = urllib.parse.urlsplit(url).hostname or ''
+        if host and not host.endswith('google.com'):
+            return host.lower().removeprefix('www.')
+    except Exception:
+        pass
+    return normalize_title(row.get('fonte', 'fonte desconhecida')) or 'fonte desconhecida'
+
+
+def impact_label(title, description=''):
+    text = normalize_title(title + ' ' + description)
+    groups = [
+        ('Regulatório', ['lei ', 'decreto', 'portaria', 'regulamentacao', 'norma', 'sbce']),
+        ('Mercado', ['investimento', 'faturamento', 'mercado', 'empresa', 'fusao', 'aquisicao', 'resultado']),
+        ('Turismo', ['turismo', 'hotel', 'hospedagem', 'destino', 'viajante', 'ecoturismo']),
+        ('Ambiental', ['mata atlantica', 'biodiversidade', 'conservacao', 'restauracao', 'desmatamento', 'floresta']),
+        ('Oportunidade', ['edital', 'inscricao', 'premio', 'evento', 'congresso', 'chamada publica', 'parceria']),
+    ]
+    for label, terms in groups:
+        if any(term in text for term in terms):
+            return label
+    return 'Contexto'
+
+
+def relevance_score(row, section):
+    """Pontua atualidade, aderência temática e confiabilidade editorial básica."""
+    title = normalize_title(row.get('titulo', ''))
+    desc = normalize_title(row.get('resumo', ''))
+    text = title + ' ' + desc
+    keywords = {
+        'turismo': ['turismo', 'ecoturismo', 'hotelaria', 'destino', 'hospedagem', 'viagem', 'parque'],
+        'vale_ribeira': ['vale do ribeira', 'registro', 'iguape', 'cananeia', 'eldorado', 'apiai', 'iporanga', 'cajati'],
+        'mata': ['mata atlantica', 'biodiversidade', 'restauracao', 'floresta', 'desmatamento', 'conservacao'],
+        'carbono': ['carbono', 'emissoes', 'descarbonizacao', 'sbce', 'credito', 'esg'],
+        'eventos': ['evento', 'congresso', 'feira', 'seminario', 'encontro', 'festival', 'inscricao'],
+    }.get(section, [])
+    score = sum(2 for word in keywords if word in text)
+    # Pequeno bônus para fontes institucionais/primárias reconhecíveis.
+    domain = source_domain(row)
+    if any(token in domain for token in ('gov.br', 'embratur', 'semil.sp.gov.br', 'sosma.org.br', 'abeta')):
+        score += 3
+    return score
+
+
 def parse_event_date(text, today):
     """Retorna uma data de evento explícita no texto, se houver."""
     months = {'janeiro':1,'fevereiro':2,'março':3,'marco':3,'abril':4,'maio':5,'junho':6,
@@ -216,8 +272,10 @@ def fetch_news():
         rss = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({
             'q': query_text, 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
         })
+        COLLECTION_STATS['queries_total'] += 1
         try:
             root_xml = ET.fromstring(get_bytes(rss))
+            COLLECTION_STATS['queries_ok'] += 1
             for item in root_xml.findall('./channel/item'):
                 title = clean(item.findtext('title'))
                 link = (item.findtext('link') or '').strip()
@@ -226,6 +284,12 @@ def fetch_news():
                 pub = item.findtext('pubDate')
                 if not title or not link:
                     continue
+                if company:
+                    # Evita matérias em que a empresa aparece apenas por coincidência.
+                    terms = re.findall(r'"([^"]+)"', query) or [company]
+                    searchable = normalize_title(title + ' ' + desc)
+                    if not any((normalize_title(term) in searchable) or any(token in searchable.split() for token in normalize_title(term).split() if len(token) >= 3) for term in terms):
+                        continue
                 try:
                     dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else None
                 except Exception:
@@ -260,6 +324,8 @@ def fetch_news():
                     row['data_evento'] = event_date.strftime('%d/%m/%Y')
                 target[key] = row
         except Exception as exc:
+            COLLECTION_STATS['queries_failed'] += 1
+            COLLECTION_STATS['failed_queries'].append(f'{section}: {query[:90]}')
             print(f'RSS falhou ({section} / {query} / {lookback_days} dias): {exc}')
 
     def unique_sorted(rows):
@@ -338,7 +404,16 @@ def fetch_news():
     except Exception as exc:
         print(f'Não foi possível resolver alguns links do Google News: {exc}')
 
-    # Segunda deduplicação após a resolução dos endereços originais.
+    # Mantém link de pesquisa do Google News quando o link editorial não pôde ser resolvido.
+    for item in all_items:
+        if not item.get('url') and item.get('url_google'):
+            item['url'] = item['url_google']
+            item['url_tipo'] = 'google_news_fallback'
+        else:
+            item['url_tipo'] = 'original'
+        item['impacto'] = impact_label(item.get('titulo', ''), item.get('resumo', ''))
+
+    # Segunda deduplicação: relevância + atualidade + diversidade de veículos.
     globally_seen = []
     for section in priority:
         unique_rows = []
@@ -394,25 +469,54 @@ def fetch_rate(base):
 
 
 def main():
+    global COLLECTION_STATS
+    COLLECTION_STATS = {'queries_total': 0, 'queries_ok': 0, 'queries_failed': 0, 'failed_queries': []}
+    previous = {}
+    if OUT.exists():
+        try:
+            previous = json.loads(OUT.read_text(encoding='utf-8'))
+        except Exception as exc:
+            print(f'Não foi possível ler o JSON anterior; ele será preservado se a coleta falhar: {exc}')
+
     news = fetch_news()
-    exchange = [fetch_rate('USD'), fetch_rate('EUR')]
-    # Registrar a hora de conclusão da coleta, não apenas a hora de início.
-    now = datetime.now(TZ)
     tracked_sections = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos']
+    fresh_counts = {section: len(news.get(section, [])) for section in tracked_sections}
+    if not any(fresh_counts.values()) and not news.get('votorantim'):
+        raise RuntimeError('Nenhuma notícia válida foi coletada. O data.json anterior foi preservado.')
+
+    stale_sections = []
+    previous_news = previous.get('news', {}) if isinstance(previous, dict) else {}
+    section_generated_at = dict(previous.get('section_generated_at', {})) if isinstance(previous, dict) else {}
+    for section in tracked_sections:
+        if news.get(section):
+            section_generated_at[section] = datetime.now(TZ).isoformat(timespec='seconds')
+        elif previous_news.get(section):
+            news[section] = previous_news[section]
+            stale_sections.append(section)
+    if not news.get('votorantim') and previous_news.get('votorantim'):
+        news['votorantim'] = previous_news['votorantim']
+        stale_sections.append('votorantim')
+    elif news.get('votorantim'):
+        section_generated_at['votorantim'] = datetime.now(TZ).isoformat(timespec='seconds')
+
+    exchange = [fetch_rate('USD'), fetch_rate('EUR')]
+    now = datetime.now(TZ)
     counts = {section: len(news.get(section, [])) for section in tracked_sections}
     below_minimum = [section for section, count in counts.items() if count < MIN_NEWS_PER_SECTION]
     notice = (
-        'Notícias: Google News RSS. Meta de 4 a 6 notícias distintas por tema, sem repetição entre seções. '
-        'A busca prioriza publicações dos últimos 30 dias; quando não encontra quatro itens válidos, '
-        'amplia a janela para até 60 dias. Próximos eventos: anúncios publicados nos últimos 365 dias, '
-        'somente quando a data futura do evento está explícita no título ou na descrição. '
-        'A meta depende da disponibilidade de notícias relevantes e distintas nos feeds; o sistema não cria '
-        'itens artificiais para completar a quantidade. Votorantim: até duas notícias por empresa/entidade, '
-        'publicadas nos últimos 30 dias. Links originais são resolvidos quando disponíveis. '
-        'Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.'
+        'Fontes: Google News RSS, incluindo buscas direcionadas a domínios institucionais (Embratur, Ministério do Turismo, SEMIL, SOS Mata Atlântica, Fazenda e MMA). '
+        'Essas buscas ampliam a cobertura, mas não substituem feeds RSS próprios ainda não confirmados. '
+        'Meta de 4 a 6 notícias distintas por tema; prioriza atualidade e aderência temática, com limite preferencial de duas notícias por domínio em cada seção. '
+        'A busca editorial prioriza 30 dias e amplia até 60 dias quando necessário. Eventos: publicações dos últimos 365 dias, somente com data futura explícita. '
+        'Votorantim: até duas notícias por empresa/entidade em 30 dias, com validação do nome no título ou descrição. '
+        'Links originais são priorizados; quando a resolução falha, o link do Google News é mantido como alternativa. '
+        'A meta depende da disponibilidade de notícias relevantes; o sistema não cria itens artificiais. '
+        'Câmbio: referência do Banco Central Europeu via Frankfurter, não cotação comercial em tempo real.'
     )
+    if stale_sections:
+        notice += ' Seções sem novos resultados nesta coleta mantêm temporariamente a última versão válida: ' + ', '.join(stale_sections) + '.'
     if below_minimum:
-        notice += ' Atenção: nesta coleta, o RSS retornou menos de quatro itens válidos em: ' + ', '.join(below_minimum) + '.'
+        notice += ' Seções abaixo da meta de quatro notícias: ' + ', '.join(below_minimum) + '.'
 
     payload = {
         'generated_at': now.isoformat(timespec='seconds'),
@@ -422,12 +526,26 @@ def main():
         'exchange': exchange,
         'notice': notice,
         'news_counts': counts,
+        'fresh_news_counts': fresh_counts,
+        'stale_sections': stale_sections,
+        'section_generated_at': section_generated_at,
+        'collection_stats': {
+            'queries_total': COLLECTION_STATS['queries_total'],
+            'queries_ok': COLLECTION_STATS['queries_ok'],
+            'queries_failed': COLLECTION_STATS['queries_failed'],
+            'failed_queries': COLLECTION_STATS['failed_queries'][:20],
+        },
     }
+    # Escrita atômica: o arquivo anterior só é substituído depois de JSON completo.
     temp_out = OUT.with_suffix('.json.tmp')
     temp_out.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
+    json.loads(temp_out.read_text(encoding='utf-8'))  # valida antes de substituir
     temp_out.replace(OUT)
     print('Arquivo atualizado:', OUT)
-    print('Notícias:', ', '.join(f'{key}={value}' for key, value in counts.items()))
+    print('Notícias novas:', ', '.join(f'{key}={value}' for key, value in fresh_counts.items()))
+    print('Consultas RSS:', f"{COLLECTION_STATS['queries_ok']}/{COLLECTION_STATS['queries_total']} bem-sucedidas; {COLLECTION_STATS['queries_failed']} falhas")
+    if stale_sections:
+        print('Seções preservadas da coleta anterior:', ', '.join(stale_sections))
     print('Câmbio:', payload['exchange'])
 
 
