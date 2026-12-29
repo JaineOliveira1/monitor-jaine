@@ -1,38 +1,37 @@
-# Monitor de notícias — publicação online
+# Jaíne ⚡ — Monitor de inteligência
 
-Projeto estático com atualização automática diária por GitHub Actions.
+Site estático com atualização automática diária via GitHub Actions e publicação no GitHub Pages.
 
-## O que está incluído
+## Conteúdo
+- Notícias de turismo e ecoturismo.
+- Mata Atlântica, Vale do Ribeira e restauração.
+- Créditos de carbono, ESG e descarbonização.
+- Notícias do Grupo Votorantim e empresas relacionadas.
+- Radar ampliado de negócios e economia.
+- Câmbio de referência USD/BRL e EUR/BRL.
+- Frase do dia do site Frase do Dia.
+- Relógio de Brasília, data, semana ISO, estação aproximada e fase lunar.
+- Menu fixo, voltar ao topo e preparação de report por e-mail.
 
-- `index.html`: interface do monitor (layout original preservado).
-- `update_monitor.py`: coleta notícias em feeds RSS do Google News e cotações pelo endpoint público de gráficos do Yahoo Finance.
-- `data.json`: dados publicados mais recentes (gerado pelo processo automático).
-- `.github/workflows/atualizar.yml`: execução diária às 07h de Brasília (10:00 UTC) e publicação no GitHub Pages.
-
-## Como publicar gratuitamente
-
-1. Entre em https://github.com e crie uma conta, se ainda não tiver.
-2. Crie um repositório novo chamado `monitor-jaine` (pode ser público).
-3. Envie todos os arquivos e a pasta `.github` deste pacote para a raiz do repositório. A forma mais simples é descompactar o ZIP e usar **Add file → Upload files** no GitHub, arrastando os arquivos e pastas.
-4. Vá a **Settings → Pages**. Em **Build and deployment**, selecione **GitHub Actions** como fonte.
-5. Abra a aba **Actions**, selecione **Atualizar monitor diariamente** e clique em **Run workflow** para executar a primeira atualização.
-6. Quando o processo terminar com sucesso, acesse **Settings → Pages** para encontrar o endereço do site, normalmente `https://SEU-USUARIO.github.io/monitor-jaine/`.
-
-A publicação também é acionada quando `index.html`, `update_monitor.py` ou o workflow são alterados. Depois da primeira execução, o processo agenda atualização diária às 07h (horário de Brasília). O botão na página recarrega o último `data.json` publicado; ele não força uma coleta imediata.
+## Publicação/atualização
+1. Envie todos os arquivos e a pasta `.github` para a raiz do repositório GitHub.
+2. Em Settings → Pages, selecione GitHub Actions como fonte.
+3. Em Actions, execute `Atualizar monitor Jaíne` com `Run workflow`.
+4. O workflow atualiza o arquivo `data.json` e publica o site.
+5. A execução automática está programada para 07:00 no horário de Brasília.
 
 ## Fontes e limitações
-
-- Notícias: feeds RSS do Google News, com buscas temáticas em português. O mecanismo pode retornar resultados duplicados, manchetes sem resumo ou deixar de encontrar matérias; revise a relevância editorialmente.
-- Cotações: Yahoo Finance Chart API. Dados podem atrasar, depender da disponibilidade do provedor e não substituem cotação oficial/tempo real da B3.
-- Cada atualização diária de `data.json` é registrada no histórico de commits do repositório, permitindo consultar versões anteriores pelo GitHub.
-- O monitor não usa chave de API nem depende do Claude no navegador.
+- Notícias: Google News RSS. O workflow tenta resolver os links para o endereço original do veículo com `googlenewsdecoder`. Se a resolução falhar, o cartão informa que o link direto não está disponível, em vez de enviar o leitor para um redirecionamento do Google.
+- Câmbio: Frankfurter, com taxas de referência do Banco Central Europeu. Não é cotação comercial intradiária, nem preço garantido para compra ou venda de moeda.
+- Frase: primeira frase diária disponível em https://frasedodia.net/. O texto é limitado a 24 palavras, com atribuição ao autor e ao site.
+- Estação do ano: estimativa por calendário para o hemisfério sul. Fase da lua: estimativa astronômica aproximada, não efeméride oficial.
+- E-mail: por ser um site estático gratuito, o botão abre o aplicativo de e-mail do dispositivo com o destinatário e o resumo preenchidos. A pessoa precisa revisar e clicar em Enviar. Nenhum endereço é armazenado.
+- O botão de atualizar no site recarrega os dados já publicados. A coleta externa é executada pelo GitHub Actions, uma vez ao dia ou manualmente pela aba Actions.
 
 ## Execução local opcional
-
-Requer Python 3.10+ e acesso à internet:
+Requer Python 3.11+ e internet:
 
 ```bash
+pip install googlenewsdecoder==0.2.2
 python update_monitor.py
 ```
-
-Isso gera/atualiza `data.json` na pasta do projeto.
