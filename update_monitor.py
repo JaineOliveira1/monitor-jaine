@@ -18,6 +18,8 @@ OUT = ROOT / 'data.json'
 TZ = ZoneInfo('America/Sao_Paulo')
 UA = 'Mozilla/5.0 (compatible; MonitorJaine/2.0; +https://github.com/)'
 
+NEWS_DAYS = 0  # 0 = sem filtro temporal explícito; o RSS ainda tem limites próprios
+
 QUERIES = {
     'turismo': [
         'turismo ecoturismo Brasil turismo de natureza hotelaria experiências hospedagem',
@@ -35,9 +37,8 @@ QUERIES = {
         'descarbonização sustentabilidade ESG biodiversidade empresas Brasil',
     ],
     'votorantim': [
-        'Grupo Votorantim Votorantim S.A. negócios investimentos resultados empresas',
-        'Votorantim Cimentos Nexa Auren CBA negócios aquisições resultados',
-        'Votorantim notícias estratégia governança sustentabilidade inovação',
+        'Votorantim S.A. estratégia investimentos resultados governança',
+        'Grupo Votorantim empresas negócios aquisições resultados sustentabilidade',
     ],
     'radar': [
         'Brasil economia negócios empresas investimentos indústria infraestrutura energia inovação',
@@ -45,6 +46,56 @@ QUERIES = {
         'turismo economia tecnologia inteligência artificial negócios Brasil',
     ],
 }
+
+# Empresas, subsidiárias, coligadas, joint ventures e fundos citados no levantamento
+# societário anterior. Cada nome é pesquisado separadamente para não deixar empresas
+# menores de fora da coleta por causa de uma busca genérica por "Votorantim".
+VOTORANTIM_ENTITIES = [
+    ('Votorantim S.A.', ['"Votorantim S.A."']),
+    ('Votorantim Cimentos', ['"Votorantim Cimentos"']),
+    ('Banco BV / Banco Votorantim', ['"Banco BV"', '"Banco Votorantim"']),
+    ('Citrosuco', ['"Citrosuco"']),
+    ('Acerbrag', ['"Acerbrag"']),
+    ('Altre', ['"Altre" Votorantim', '"Altre Empreendimentos"']),
+    ('23S Capital', ['"23S Capital"']),
+    ('Reservas Votorantim', ['"Reservas Votorantim"']),
+    ('Auren Energia', ['"Auren Energia"']),
+    ('Motiva', ['"Motiva Infraestrutura de Mobilidade"', '"Motiva" rodovias']),
+    ('Hypera Pharma / Hypera S.A.', ['"Hypera Pharma"', '"Hypera S.A."']),
+    ('CBA / Companhia Brasileira de Alumínio', ['"Companhia Brasileira de Alumínio"', '"CBA" alumínio']),
+    ('Nexa Resources', ['"Nexa Resources"', '"Nexa Recursos Minerais"']),
+    ('Altre Real Estate Investments LLC', ['"Altre Real Estate Investments"']),
+    ('Altre Aurum Owner LLC', ['"Altre Aurum Owner"']),
+    ('Altre RBP Owner LLC', ['"Altre RBP Owner"']),
+    ('Altre 2100 McKinney Acquisition LLC', ['"Altre 2100 McKinney"']),
+    ('Cementos Artigas', ['"Cementos Artigas"']),
+    ('Floen S.A.', ['"Floen S.A." Votorantim']),
+    ('Janssen Capital B.V.', ['"Janssen Capital" Votorantim']),
+    ('Nexa Resources Atacocha', ['"Nexa Resources Atacocha"']),
+    ('Nexa Resources Cajamarquilla', ['"Nexa Resources Cajamarquilla"']),
+    ('Nexa Resources Perú', ['"Nexa Resources Perú"']),
+    ('Silcar Empreendimentos', ['"Silcar Empreendimentos"']),
+    ('St. Marys Cement', ['"St. Marys Cement"']),
+    ('Votorantim Cement North America', ['"Votorantim Cement North America"']),
+    ('Votorantim Cimentos EA Inversiones', ['"Votorantim Cimentos EA Inversiones"']),
+    ('Votorantim Cimentos International', ['"Votorantim Cimentos International"']),
+    ('Votorantim Cimentos N/NE', ['"Votorantim Cimentos N/NE"']),
+    ('Votorantim Finanças', ['"Votorantim Finanças"']),
+    ('Great Lakes Slag', ['"Great Lakes Slag"']),
+    ('Cementos Avellaneda', ['"Cementos Avellaneda"']),
+    ('Cementos Especiales de las Islas', ['"Cementos Especiales de las Islas"']),
+    ('Enercan / Campos Novos Energia', ['"Enercan" "Campos Novos"']),
+    ('DBOAT I Fundo de Investimento', ['"DBOAT I" Votorantim']),
+    ('Citrosuco NL B.V.', ['"Citrosuco NL"']),
+    ('Grundy-River Holdings', ['"Grundy-River Holdings"']),
+    ('Hutton Transport', ['"Hutton Transport"']),
+    ('Juntos Somos Mais', ['"Juntos Somos Mais"']),
+    ('Midway Group LLC', ['"Midway Group" cimento']),
+    ('RMC Leasing LLC', ['"RMC Leasing" cimento']),
+    ('GPIF 2100 McKinney Partners', ['"GPIF 2100 McKinney"']),
+    ('Fundo Hexágono VC Multimercado', ['"Fundo Hexágono VC"']),
+    ('Odessa Renda Fixa Crédito Privado', ['"Odessa Renda Fixa" Votorantim']),
+]
 
 
 def get_bytes(url, timeout=25):
@@ -120,55 +171,83 @@ def fetch_daily_phrase():
 
 def fetch_news():
     now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(days=35)
+    cutoff = now - timedelta(days=NEWS_DAYS) if NEWS_DAYS > 0 else None
     result = {key: [] for key in QUERIES}
+    # Consultas editoriais gerais mantidas nas demais seções.
+    jobs = []
     for section, queries in QUERIES.items():
-        seen = set()
         for query in queries:
-            rss = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({
-                'q': query + ' when:35d', 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
-            })
-            try:
-                root = ET.fromstring(get_bytes(rss))
-                for item in root.findall('./channel/item'):
-                    title = clean(item.findtext('title'))
-                    link = (item.findtext('link') or '').strip()
-                    source = clean(item.findtext('source')) or 'Fonte não identificada'
-                    desc = clean(item.findtext('description'))
-                    pub = item.findtext('pubDate')
-                    if not title or not link or title.casefold() in seen:
-                        continue
-                    try:
-                        dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else now
-                    except Exception:
-                        dt = now
-                    if dt < cutoff:
-                        continue
-                    seen.add(title.casefold())
-                    result[section].append({
-                        'titulo': title,
-                        'resumo': desc[:420],
-                        'fonte': source,
-                        'data': dt.astimezone(TZ).strftime('%d/%m/%Y'),
-                        'url_google': link,
-                        'url': None,
-                        '_ts': dt.timestamp(),
-                    })
-            except Exception as exc:
-                print(f'RSS falhou ({section} / {query}): {exc}')
-        result[section].sort(key=lambda row: row['_ts'], reverse=True)
-        result[section] = result[section][:7]
+            jobs.append((section, query, None))
+    # Uma ou mais consultas específicas para CADA empresa/entidade do grupo.
+    for company, company_queries in VOTORANTIM_ENTITIES:
+        for query in company_queries:
+            jobs.append(('votorantim', query, company))
 
-    # Resolve os links Google News para os endereços originais dos veículos.
+    # Deduplicação por título normalizado; quando uma notícia aparece em mais de
+    # uma busca, todos os nomes de empresas associados são preservados.
+    seen = {key: {} for key in result}
+    for section, query, company in jobs:
+        rss = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({
+            'q': (f'{query} when:{NEWS_DAYS}d' if NEWS_DAYS > 0 else query), 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
+        })
+        try:
+            root = ET.fromstring(get_bytes(rss))
+            for item in root.findall('./channel/item'):
+                title = clean(item.findtext('title'))
+                link = (item.findtext('link') or '').strip()
+                source = clean(item.findtext('source')) or 'Fonte não identificada'
+                desc = clean(item.findtext('description'))
+                pub = item.findtext('pubDate')
+                if not title or not link:
+                    continue
+                try:
+                    dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else now
+                except Exception:
+                    dt = now
+                if cutoff and dt < cutoff:
+                    continue
+                key = re.sub(r'[^a-z0-9]+', ' ', title.casefold()).strip()
+                if key in seen[section]:
+                    existing = seen[section][key]
+                    if company and company not in existing['_empresas']:
+                        existing['_empresas'].append(company)
+                    continue
+                row = {
+                    'titulo': title,
+                    'resumo': desc[:420],
+                    'fonte': source,
+                    'data': dt.astimezone(TZ).strftime('%d/%m/%Y'),
+                    'url_google': link,
+                    'url': None,
+                    'categoria': company or ('Grupo Votorantim' if section == 'votorantim' else 'Notícia'),
+                    '_empresas': [company] if company else [],
+                    '_ts': dt.timestamp(),
+                }
+                seen[section][key] = row
+        except Exception as exc:
+            print(f'RSS falhou ({section} / {query}): {exc}')
+
+    for section in result:
+        rows = list(seen[section].values())
+        for row in rows:
+            if row['_empresas']:
+                row['empresa'] = ', '.join(row['_empresas'])
+                row['categoria'] = row['empresa']
+            row.pop('_empresas', None)
+        rows.sort(key=lambda row: row['_ts'], reverse=True)
+        result[section] = rows
+
+    # Resolve os links em lotes para não depender de uma única chamada muito grande.
     all_items = [item for items in result.values() for item in items]
     google_links = [item['url_google'] for item in all_items]
     try:
         from googlenewsdecoder import gnewsdecoder
-        if google_links:
-            decoded = gnewsdecoder(google_links, interval=0.25, timeout=18)
+        for offset in range(0, len(google_links), 40):
+            batch_links = google_links[offset:offset + 40]
+            decoded = gnewsdecoder(batch_links, interval=0.25, timeout=18)
             if isinstance(decoded, dict):
                 decoded = [decoded]
-            for item, answer in zip(all_items, decoded or []):
+            for item, answer in zip(all_items[offset:offset + 40], decoded or []):
                 if answer and answer.get('success'):
                     candidate = answer.get('decoded_url')
                     if isinstance(candidate, str) and candidate.startswith('https://'):
@@ -180,6 +259,7 @@ def fetch_news():
         for item in items:
             item.pop('_ts', None)
             item.pop('url_google', None)
+    print(f'Entidades monitoradas na seção Votorantim: {len(VOTORANTIM_ENTITIES)}')
     return result
 
 
@@ -208,7 +288,7 @@ def main():
         'news': fetch_news(),
         'exchange': [fetch_rate('USD'), fetch_rate('EUR')],
         'daily_phrase': fetch_daily_phrase(),
-        'notice': 'Notícias: Google News RSS, com links originais resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
+        'notice': f'Notícias: Google News RSS. A seção Grupo Votorantim pesquisa individualmente {len(VOTORANTIM_ENTITIES)} empresas, subsidiárias, coligadas, joint ventures e fundos citados no levantamento, sem filtro temporal explícito. São exibidos todos os resultados devolvidos pelo RSS para cada busca, sem limite artificial de sete notícias; isso não equivale a todas as notícias publicadas na internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Arquivo atualizado:', OUT)
