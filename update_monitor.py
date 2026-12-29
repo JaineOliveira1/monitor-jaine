@@ -40,6 +40,16 @@ QUERIES = {
         'Votorantim S.A. estratégia investimentos resultados governança',
         'Grupo Votorantim empresas negócios aquisições resultados sustentabilidade',
     ],
+    'vale_ribeira': [
+        'Vale do Ribeira notícias região municípios desenvolvimento regional',
+        'Vale do Ribeira turismo cultura agricultura comunidades tradicionais',
+        'Vale do Ribeira meio ambiente conservação infraestrutura políticas públicas',
+    ],
+    'eventos': [
+        'próximos eventos Brasil turismo sustentabilidade meio ambiente negócios feira congresso 2027',
+        'agenda eventos futuros Vale do Ribeira turismo cultura festival feira',
+        'inscrições abertas congresso encontro seminário turismo ecoturismo conservação ambiental Brasil',
+    ],
     'radar': [
         'Brasil economia negócios empresas investimentos indústria infraestrutura energia inovação',
         'mercado brasileiro empresas fusões aquisições resultados negócios sustentabilidade',
@@ -227,6 +237,22 @@ def fetch_news():
         except Exception as exc:
             print(f'RSS falhou ({section} / {query}): {exc}')
 
+    # Remove notícias repetidas entre temas. A primeira seção da ordem abaixo
+    # mantém a notícia; as demais recebem apenas matérias ainda não exibidas.
+    section_priority = ['turismo', 'mata', 'carbono', 'votorantim', 'vale_ribeira', 'eventos', 'radar']
+    globally_seen = set()
+    for section in section_priority:
+        for key in list(seen[section].keys()):
+            row = seen[section][key]
+            url_key = (row.get('url_google') or '').split('&')[0].rstrip('/')
+            dedupe_key = key or url_key
+            if dedupe_key in globally_seen or (url_key and url_key in globally_seen):
+                del seen[section][key]
+                continue
+            globally_seen.add(dedupe_key)
+            if url_key:
+                globally_seen.add(url_key)
+
     for section in result:
         rows = list(seen[section].values())
         for row in rows:
@@ -288,7 +314,7 @@ def main():
         'news': fetch_news(),
         'exchange': [fetch_rate('USD'), fetch_rate('EUR')],
         'daily_phrase': fetch_daily_phrase(),
-        'notice': f'Notícias: Google News RSS. A seção Grupo Votorantim pesquisa individualmente {len(VOTORANTIM_ENTITIES)} empresas, subsidiárias, coligadas, joint ventures e fundos citados no levantamento, sem filtro temporal explícito. São exibidos todos os resultados devolvidos pelo RSS para cada busca, sem limite artificial de sete notícias; isso não equivale a todas as notícias publicadas na internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
+        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, sem repetição de títulos entre seções. A seção Grupo Votorantim pesquisa individualmente {len(VOTORANTIM_ENTITIES)} empresas, subsidiárias, coligadas, joint ventures e fundos citados no levantamento, sem filtro temporal explícito. A coleta depende dos resultados indexados e dos limites do RSS; não representa garantia de cobertura de toda notícia publicada na internet. Próximos eventos são encontrados por consultas de agenda e devem ser confirmados na fonte original. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Arquivo atualizado:', OUT)
