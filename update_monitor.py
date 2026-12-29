@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Atualiza notícias, câmbio e frase do dia para o Monitor Jaíne."""
+import difflib
 import json
 import re
+import unicodedata
 import time
 import urllib.parse
 import urllib.request
@@ -108,6 +110,91 @@ def get_bytes(url, timeout=25):
 def clean(value):
     value = re.sub(r'<[^>]+>', ' ', value or '')
     return re.sub(r'\s+', ' ', unescape(value)).strip()
+
+
+def normalize_title(title):
+    """Normaliza títulos para comparar manchetes com pequenas diferenças."""
+    title = unicodedata.normalize('NFKD', title or '')
+    title = ''.join(char for char in title if not unicodedata.combining(char))
+    title = title.casefold()
+    return re.sub(r'[^a-z0-9]+', ' ', title).strip()
+
+
+def canonical_url(url):
+    """Remove parâmetros de rastreamento sem apagar parâmetros do artigo."""
+    if not url:
+        return ''
+    try:
+        parsed = urllib.parse.urlsplit(url.strip())
+        tracking = {'fbclid', 'gclid', 'ved', 'usg', 'oc', 'ocid', 'hl', 'gl', 'ceid'}
+        params = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+        params = [
+            (key, value) for key, value in params
+            if not key.lower().startswith('utm_') and key.lower() not in tracking
+        ]
+        return urllib.parse.urlunsplit((
+            parsed.scheme.lower(), parsed.netloc.lower(),
+            parsed.path.rstrip('/'), urllib.parse.urlencode(sorted(params)), ''
+        ))
+    except Exception:
+        return url.strip().rstrip('/')
+
+
+def is_duplicate_news(news, existing, threshold=0.92):
+    """Compara URLs e títulos, filtrando comparações aproximadas desnecessárias."""
+    title = normalize_title(news.get('titulo', ''))
+    url = canonical_url(news.get('url') or news.get('url_google'))
+
+    if not title and not url:
+        return False
+
+    palavras_ignorar = {
+        'a', 'o', 'as', 'os', 'de', 'do', 'da', 'dos', 'das',
+        'em', 'no', 'na', 'nos', 'nas', 'um', 'uma', 'e'
+    }
+
+    tokens = [p for p in title.split() if p not in palavras_ignorar]
+    ancora = tokens[0] if tokens else ''
+
+    for previous in existing:
+        previous_url = canonical_url(
+            previous.get('url') or previous.get('url_google')
+        )
+
+        if url and previous_url and url == previous_url:
+            return True
+
+        previous_title = normalize_title(previous.get('titulo', ''))
+
+        if not title or not previous_title:
+            continue
+
+        if title == previous_title:
+            return True
+
+        previous_tokens = [
+            p for p in previous_title.split()
+            if p not in palavras_ignorar
+        ]
+
+        if not previous_tokens or ancora != previous_tokens[0]:
+            continue
+
+        maior = max(len(title), len(previous_title))
+        menor = min(len(title), len(previous_title))
+
+        if maior and menor / maior < 0.80:
+            continue
+
+        comparador = difflib.SequenceMatcher(
+            None, title, previous_title, autojunk=False
+        )
+
+        if comparador.quick_ratio() >= threshold:
+            if comparador.ratio() >= threshold:
+                return True
+
+    return False
 
 
 class PhraseParser(HTMLParser):
@@ -250,37 +337,31 @@ def fetch_news():
         except Exception as exc:
             print(f'RSS falhou ({section} / {query}): {exc}')
 
-    # Evita repetição de manchetes entre temas; Votorantim mantém a classificação por empresa.
+    # Deduplicação inicial entre temas, antes de resolver os links originais.
+    # A ordem define qual seção mantém a notícia quando houver conflito.
     priority = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos']
-    globally_seen = set()
+    globally_seen = []
     for section in priority:
-        for key, row in list(seen[section].items()):
-            url_key = (row.get('url_google') or '').split('&')[0].rstrip('/')
-            if key in globally_seen or (url_key and url_key in globally_seen):
-                del seen[section][key]
+        unique_rows = []
+        rows = sorted(seen[section].values(), key=lambda row: row['_ts'], reverse=True)
+        for row in rows:
+            if is_duplicate_news(row, globally_seen):
                 continue
-            globally_seen.add(key)
-            if url_key: globally_seen.add(url_key)
-
-    for section in priority:
-        rows = list(seen[section].values())
-        rows.sort(key=lambda row: row['_ts'], reverse=True)
-        result[section] = rows[:6]
+            globally_seen.append(row)
+            unique_rows.append(row)
+        result[section] = unique_rows[:18]
 
     grouped_companies = []
     for company, _ in VOTORANTIM_ENTITIES:
-        rows = list(company_seen[company].values())
-        # Também evita que a mesma manchete apareça em duas subseções empresariais.
+        rows = sorted(company_seen[company].values(), key=lambda row: row['_ts'], reverse=True)
         unique_rows = []
-        for row in sorted(rows, key=lambda x: x['_ts'], reverse=True):
-            key = re.sub(r'[^a-z0-9]+', ' ', row['titulo'].casefold()).strip()
-            url_key = (row.get('url_google') or '').split('&')[0].rstrip('/')
-            if key in globally_seen or (url_key and url_key in globally_seen):
+        for row in rows:
+            if is_duplicate_news(row, globally_seen):
                 continue
-            globally_seen.add(key)
-            if url_key: globally_seen.add(url_key)
+            globally_seen.append(row)
             unique_rows.append(row)
-            if len(unique_rows) == 3: break
+            if len(unique_rows) == 8:
+                break
         if unique_rows:
             grouped_companies.append({'empresa': company, 'noticias': unique_rows})
     result['votorantim'] = grouped_companies
@@ -302,6 +383,36 @@ def fetch_news():
                         item['url'] = candidate
     except Exception as exc:
         print(f'Não foi possível resolver alguns links do Google News: {exc}')
+
+    # Segunda deduplicação: agora os links originais já foram resolvidos.
+    # Isso identifica a mesma matéria mesmo quando o RSS usa URLs Google diferentes.
+    globally_seen = []
+    for section in priority:
+        unique_rows = []
+        rows = sorted(result[section], key=lambda row: row['_ts'], reverse=True)
+        for row in rows:
+            if is_duplicate_news(row, globally_seen):
+                continue
+            globally_seen.append(row)
+            unique_rows.append(row)
+        result[section] = unique_rows[:6]
+
+    filtered_groups = []
+    for group in result['votorantim']:
+        unique_rows = []
+        for row in sorted(group['noticias'], key=lambda item: item['_ts'], reverse=True):
+            if is_duplicate_news(row, globally_seen):
+                continue
+            globally_seen.append(row)
+            unique_rows.append(row)
+            if len(unique_rows) == 3:
+                break
+        if unique_rows:
+            filtered_groups.append({'empresa': group['empresa'], 'noticias': unique_rows})
+    result['votorantim'] = filtered_groups
+    grouped_companies = filtered_groups
+    all_items = [item for section in priority for item in result[section]]
+    all_items += [item for group in grouped_companies for item in group['noticias']]
 
     for item in all_items:
         item.pop('_ts', None)
