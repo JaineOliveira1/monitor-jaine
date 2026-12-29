@@ -54,3 +54,8 @@ python update_monitor.py
 - O cabeçalho mostra saudação, data e relógio dinâmicos no horário de Brasília.
 
 A seção de eventos depende do que estiver indexado nos feeds consultados. Confirme datas, local e inscrições diretamente na publicação original.
+
+
+## Organização atual
+
+As seções são exibidas nesta ordem: Turismo, Vale do Ribeira, Mata Atlântica, Carbono, Votorantim e Próximos eventos. O Radar de negócios foi removido. Cada tema geral exibe até seis manchetes sem resumo. A seção Votorantim agrupa até três notícias por empresa, publicadas nos últimos 30 dias; empresas sem resultados nesse período não aparecem. A agenda exige uma data futura explícita no texto indexado.

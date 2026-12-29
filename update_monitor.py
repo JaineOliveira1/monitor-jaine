@@ -24,36 +24,27 @@ QUERIES = {
     'turismo': [
         'turismo ecoturismo Brasil turismo de natureza hotelaria experiências hospedagem',
         'turismo sustentável Brasil eventos viagens hotelaria inovação atendimento',
-        'turismo Vale do Ribeira turismo de aventura parques reservas naturais',
-    ],
-    'mata': [
-        'Mata Atlântica restauração florestal Vale do Ribeira conservação biodiversidade',
-        'viveiros mudas nativas reflorestamento corredores ecológicos conservação ambiental',
-        'pagamento por serviços ambientais restauração florestal comunidades tradicionais São Paulo',
-    ],
-    'carbono': [
-        'créditos de carbono Brasil mercado regulado mercado voluntário empresas',
-        'mercado de carbono Brasil restauração florestal soluções baseadas na natureza',
-        'descarbonização sustentabilidade ESG biodiversidade empresas Brasil',
-    ],
-    'votorantim': [
-        'Votorantim S.A. estratégia investimentos resultados governança',
-        'Grupo Votorantim empresas negócios aquisições resultados sustentabilidade',
+        'turismo de aventura parques reservas naturais destinos Brasil',
     ],
     'vale_ribeira': [
         'Vale do Ribeira notícias região municípios desenvolvimento regional',
         'Vale do Ribeira turismo cultura agricultura comunidades tradicionais',
         'Vale do Ribeira meio ambiente conservação infraestrutura políticas públicas',
     ],
-    'eventos': [
-        'próximos eventos Brasil turismo sustentabilidade meio ambiente negócios feira congresso 2027',
-        'agenda eventos futuros Vale do Ribeira turismo cultura festival feira',
-        'inscrições abertas congresso encontro seminário turismo ecoturismo conservação ambiental Brasil',
+    'mata': [
+        'Mata Atlântica restauração florestal conservação biodiversidade Brasil',
+        'viveiros mudas nativas reflorestamento corredores ecológicos conservação ambiental',
+        'pagamento por serviços ambientais restauração florestal Mata Atlântica',
     ],
-    'radar': [
-        'Brasil economia negócios empresas investimentos indústria infraestrutura energia inovação',
-        'mercado brasileiro empresas fusões aquisições resultados negócios sustentabilidade',
-        'turismo economia tecnologia inteligência artificial negócios Brasil',
+    'carbono': [
+        'créditos de carbono Brasil mercado regulado mercado voluntário empresas',
+        'mercado de carbono Brasil restauração florestal soluções baseadas na natureza',
+        'descarbonização sustentabilidade ESG biodiversidade empresas Brasil',
+    ],
+    'eventos': [
+        'agenda próximos eventos 2027 turismo sustentabilidade meio ambiente negócios feira congresso Brasil',
+        'agenda eventos futuros Vale do Ribeira turismo cultura festival feira 2027',
+        'inscrições abertas congresso encontro seminário turismo ecoturismo conservação ambiental Brasil 2027',
     ],
 }
 
@@ -179,30 +170,54 @@ def fetch_daily_phrase():
         return {'texto': None, 'autor': None, 'fonte': 'Frase do Dia', 'url': 'https://frasedodia.net/'}
 
 
+def parse_event_date(text, today):
+    """Retorna uma data de evento explícita no texto, se houver."""
+    months = {'janeiro':1,'fevereiro':2,'março':3,'marco':3,'abril':4,'maio':5,'junho':6,
+              'julho':7,'agosto':8,'setembro':9,'outubro':10,'novembro':11,'dezembro':12}
+    candidates = []
+    for m in re.finditer(r'\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b', text):
+        try: candidates.append(datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date())
+        except ValueError: pass
+    for m in re.finditer(r'\b(20\d{2})-(\d{1,2})-(\d{1,2})\b', text):
+        try: candidates.append(datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))).date())
+        except ValueError: pass
+    for m in re.finditer(r'\b(\d{1,2})\s+de\s+([a-zç]+)(?:\s+de\s+(20\d{2}))?\b', text.casefold()):
+        month = months.get(m.group(2))
+        if month:
+            year = int(m.group(3)) if m.group(3) else today.year
+            try:
+                d = datetime(year, month, int(m.group(1))).date()
+                if not m.group(3) and d < today:
+                    d = d.replace(year=year+1)
+                candidates.append(d)
+            except ValueError: pass
+    future = [d for d in candidates if d >= today]
+    return min(future) if future else None
+
+
 def fetch_news():
     now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(days=NEWS_DAYS) if NEWS_DAYS > 0 else None
+    today_local = datetime.now(TZ).date()
+    cutoff_30d = now - timedelta(days=30)
     result = {key: [] for key in QUERIES}
-    # Consultas editoriais gerais mantidas nas demais seções.
+    company_seen = {company: {} for company, _ in VOTORANTIM_ENTITIES}
     jobs = []
     for section, queries in QUERIES.items():
         for query in queries:
             jobs.append((section, query, None))
-    # Uma ou mais consultas específicas para CADA empresa/entidade do grupo.
     for company, company_queries in VOTORANTIM_ENTITIES:
         for query in company_queries:
             jobs.append(('votorantim', query, company))
 
-    # Deduplicação por título normalizado; quando uma notícia aparece em mais de
-    # uma busca, todos os nomes de empresas associados são preservados.
-    seen = {key: {} for key in result}
+    seen = {key: {} for key in QUERIES}
     for section, query, company in jobs:
+        query_text = f'{query} when:30d' if company else query
         rss = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({
-            'q': (f'{query} when:{NEWS_DAYS}d' if NEWS_DAYS > 0 else query), 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
+            'q': query_text, 'hl': 'pt-BR', 'gl': 'BR', 'ceid': 'BR:pt-419'
         })
         try:
-            root = ET.fromstring(get_bytes(rss))
-            for item in root.findall('./channel/item'):
+            root_xml = ET.fromstring(get_bytes(rss))
+            for item in root_xml.findall('./channel/item'):
                 title = clean(item.findtext('title'))
                 link = (item.findtext('link') or '').strip()
                 source = clean(item.findtext('source')) or 'Fonte não identificada'
@@ -210,69 +225,76 @@ def fetch_news():
                 pub = item.findtext('pubDate')
                 if not title or not link:
                     continue
-                try:
-                    dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else now
-                except Exception:
-                    dt = now
-                if cutoff and dt < cutoff:
+                try: dt = parsedate_to_datetime(pub).astimezone(timezone.utc) if pub else now
+                except Exception: dt = now
+                if company and dt < cutoff_30d:
                     continue
+                event_date = None
+                if section == 'eventos':
+                    event_date = parse_event_date(title + ' ' + desc, today_local)
+                    if event_date is None:
+                        continue
                 key = re.sub(r'[^a-z0-9]+', ' ', title.casefold()).strip()
-                if key in seen[section]:
-                    existing = seen[section][key]
-                    if company and company not in existing['_empresas']:
-                        existing['_empresas'].append(company)
+                target = company_seen[company] if company else seen[section]
+                if key in target:
                     continue
                 row = {
-                    'titulo': title,
-                    'resumo': desc[:420],
-                    'fonte': source,
+                    'titulo': title, 'resumo': desc[:420], 'fonte': source,
                     'data': dt.astimezone(TZ).strftime('%d/%m/%Y'),
-                    'url_google': link,
-                    'url': None,
-                    'categoria': company or ('Grupo Votorantim' if section == 'votorantim' else 'Notícia'),
-                    '_empresas': [company] if company else [],
-                    '_ts': dt.timestamp(),
+                    'url_google': link, 'url': None,
+                    'categoria': company or 'Notícia', '_ts': dt.timestamp(),
                 }
-                seen[section][key] = row
+                if event_date:
+                    row['data_evento'] = event_date.strftime('%d/%m/%Y')
+                target[key] = row
         except Exception as exc:
             print(f'RSS falhou ({section} / {query}): {exc}')
 
-    # Remove notícias repetidas entre temas. A primeira seção da ordem abaixo
-    # mantém a notícia; as demais recebem apenas matérias ainda não exibidas.
-    section_priority = ['turismo', 'mata', 'carbono', 'votorantim', 'vale_ribeira', 'eventos', 'radar']
+    # Evita repetição de manchetes entre temas; Votorantim mantém a classificação por empresa.
+    priority = ['turismo', 'vale_ribeira', 'mata', 'carbono', 'eventos']
     globally_seen = set()
-    for section in section_priority:
-        for key in list(seen[section].keys()):
-            row = seen[section][key]
+    for section in priority:
+        for key, row in list(seen[section].items()):
             url_key = (row.get('url_google') or '').split('&')[0].rstrip('/')
-            dedupe_key = key or url_key
-            if dedupe_key in globally_seen or (url_key and url_key in globally_seen):
+            if key in globally_seen or (url_key and url_key in globally_seen):
                 del seen[section][key]
                 continue
-            globally_seen.add(dedupe_key)
-            if url_key:
-                globally_seen.add(url_key)
+            globally_seen.add(key)
+            if url_key: globally_seen.add(url_key)
 
-    for section in result:
+    for section in priority:
         rows = list(seen[section].values())
-        for row in rows:
-            if row['_empresas']:
-                row['empresa'] = ', '.join(row['_empresas'])
-                row['categoria'] = row['empresa']
-            row.pop('_empresas', None)
         rows.sort(key=lambda row: row['_ts'], reverse=True)
-        result[section] = rows
+        result[section] = rows[:6]
 
-    # Resolve os links em lotes para não depender de uma única chamada muito grande.
-    all_items = [item for items in result.values() for item in items]
+    grouped_companies = []
+    for company, _ in VOTORANTIM_ENTITIES:
+        rows = list(company_seen[company].values())
+        # Também evita que a mesma manchete apareça em duas subseções empresariais.
+        unique_rows = []
+        for row in sorted(rows, key=lambda x: x['_ts'], reverse=True):
+            key = re.sub(r'[^a-z0-9]+', ' ', row['titulo'].casefold()).strip()
+            url_key = (row.get('url_google') or '').split('&')[0].rstrip('/')
+            if key in globally_seen or (url_key and url_key in globally_seen):
+                continue
+            globally_seen.add(key)
+            if url_key: globally_seen.add(url_key)
+            unique_rows.append(row)
+            if len(unique_rows) == 3: break
+        if unique_rows:
+            grouped_companies.append({'empresa': company, 'noticias': unique_rows})
+    result['votorantim'] = grouped_companies
+
+    # Resolver links originais para todos os itens, incluindo subseções empresariais.
+    all_items = [item for section in priority for item in result[section]]
+    all_items += [item for group in grouped_companies for item in group['noticias']]
     google_links = [item['url_google'] for item in all_items]
     try:
         from googlenewsdecoder import gnewsdecoder
         for offset in range(0, len(google_links), 40):
-            batch_links = google_links[offset:offset + 40]
-            decoded = gnewsdecoder(batch_links, interval=0.25, timeout=18)
-            if isinstance(decoded, dict):
-                decoded = [decoded]
+            batch = google_links[offset:offset + 40]
+            decoded = gnewsdecoder(batch, interval=0.25, timeout=18)
+            if isinstance(decoded, dict): decoded = [decoded]
             for item, answer in zip(all_items[offset:offset + 40], decoded or []):
                 if answer and answer.get('success'):
                     candidate = answer.get('decoded_url')
@@ -281,11 +303,11 @@ def fetch_news():
     except Exception as exc:
         print(f'Não foi possível resolver alguns links do Google News: {exc}')
 
-    for items in result.values():
-        for item in items:
-            item.pop('_ts', None)
-            item.pop('url_google', None)
-    print(f'Entidades monitoradas na seção Votorantim: {len(VOTORANTIM_ENTITIES)}')
+    for item in all_items:
+        item.pop('_ts', None)
+        item.pop('url_google', None)
+        item.pop('resumo', None)
+    print(f'Empresas/entidades com notícias recentes na seção Votorantim: {len(grouped_companies)}')
     return result
 
 
@@ -314,7 +336,7 @@ def main():
         'news': fetch_news(),
         'exchange': [fetch_rate('USD'), fetch_rate('EUR')],
         'daily_phrase': fetch_daily_phrase(),
-        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, sem repetição de títulos entre seções. A seção Grupo Votorantim pesquisa individualmente {len(VOTORANTIM_ENTITIES)} empresas, subsidiárias, coligadas, joint ventures e fundos citados no levantamento, sem filtro temporal explícito. A coleta depende dos resultados indexados e dos limites do RSS; não representa garantia de cobertura de toda notícia publicada na internet. Próximos eventos são encontrados por consultas de agenda e devem ser confirmados na fonte original. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
+        'notice': f'Notícias: Google News RSS. São exibidas até seis notícias por tema, sem repetição de manchetes entre seções. Votorantim: subseções por empresa/entidade, até três notícias publicadas nos últimos 30 dias; empresas sem resultados nesse período são omitidas. Próximos eventos: somente itens com data futura explícita, a partir de hoje; confirme detalhes e inscrições na fonte original. A coleta depende dos resultados indexados e dos limites do RSS, sem garantia de cobertura integral da internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real.',
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Arquivo atualizado:', OUT)
