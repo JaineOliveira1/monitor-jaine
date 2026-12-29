@@ -1,7 +1,279 @@
 {
-  "generated_at": null,
-  "generated_label": "Aguardando primeira atualização automática",
-  "news": {"turismo": [], "mata": [], "carbono": [], "votorantim": []},
-  "stocks": [],
-  "notice": "Execute o workflow do GitHub Actions para buscar os primeiros dados."
+  "generated_at": "2026-12-29T00:43:11+00:00",
+  "generated_label": "29/12/2026 às 00:43",
+  "news": {
+    "turismo": [
+      {
+        "titulo": "Campo Grande fortalece o turismo de eventos e negócios e amplia oportunidades para a economia local – CGNotícias - Prefeitura de Campo Grande",
+        "resumo": "Campo Grande fortalece o turismo de eventos e negócios e amplia oportunidades para a economia local – CGNotícias Prefeitura de Campo Grande",
+        "fonte": "Prefeitura de Campo Grande",
+        "data": "24/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU0lwZzVBZ0pnY0pNTzgxelJITTNBeHBSWDVPTmlvR2puYmxnVTZiTy1MVEhNellXbHR1ZXREV3JWQWtaZEdid0dvTzVUb3gxZjUwczZ0Nm5rY3owSFRvcGg1R0NVVWdsQ3VBa0RZYVJERERwazdEdno0RUxQRjl6Z211Zk9oN1lUdEd5eTJYME8tZVNyTk5JX3NSMDhVVXQ3ZFk1eDdZN3Z0ZVFVbmRLenpacXZIQlVKN0pnS2lxeklPWlBvWkhRRlU5RGtGSl9XWlZRVEhiZmdGNzFybU9PVFBBY0xWVHd0?oc=5"
+      },
+      {
+        "titulo": "IAAPA aponta seis tendências para parques e atrações em 2027 - Portal Radar",
+        "resumo": "IAAPA aponta seis tendências para parques e atrações em 2027 Portal Radar",
+        "fonte": "Portal Radar",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSV9leXNhRnJYQkQ3Z1dlcjlhM0NFVTRFRk9SUTJCSE11cnRFc1NTRTVreUlCSDl1NUhPTDMtdGxyeXR1ZHo2THVCRlMySWMwR3RxWW9JNjRwa2NEUGpJbFZRZEhlTmN1aXd4UzJYcw?oc=5"
+      },
+      {
+        "titulo": "Salvador está entre os cinco destinos com melhor custo-benefício, aponta pesquisa - Tribuna da Bahia",
+        "resumo": "Salvador está entre os cinco destinos com melhor custo-benefício, aponta pesquisa Tribuna da Bahia",
+        "fonte": "Tribuna da Bahia",
+        "data": "12/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZDJqQllrb0VRTjRFUjlCNUJUcEpKcm1FNmw1bS1EUC1TUlY3RUVBOXJmUnhjRGFKT29fajhEZHFHdmlncXJYNFR3YW5reW1udlptQVNkbjBfbGx6WW5vYkdBUGpoWDViNUVXOFlZU1hheTVDaVdxdEg3R2xxS2g4WUEwbXBVNU5RdlQ2RUNKbTNkVHMzT2pjMU9uTGEwbjJMcl9XZHp1MHZvU1hIX2E4dUljdk5QMnd0VF9ncg?oc=5"
+      },
+      {
+        "titulo": "Guapimirim recebe antas após 100 anos e abre caminho para o turismo de natureza - Mercado e Eventos",
+        "resumo": "Guapimirim recebe antas após 100 anos e abre caminho para o turismo de natureza Mercado e Eventos",
+        "fonte": "Mercado e Eventos",
+        "data": "10/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTNxQTlSc2sxbldsQUlncWtCM2ZYMWVtcnNlUlBDaEd6OGxWNGwtNGNqUmNRT21Hbkt3YXBvcURCQWlDbTVQY1dxbUtQM0hubWRLSnRxbVRSMHBsVElVOG1wNHd4UUNrcm1veS1vMGh0UE1EM1JDUlNMZ0d3anZRc3hlVnRqc1QxM1AxamJpN2tjM3dHQmZkY2dJQndycXBTMDVkQ1JRbUxjR2pKeF92c1picVh3LXp1azI5ZVJpbw?oc=5"
+      },
+      {
+        "titulo": "Turismo 2027: as novas regras do jogo comercial - infostourisme.com",
+        "resumo": "Turismo 2027: as novas regras do jogo comercial infostourisme.com",
+        "fonte": "infostourisme.com",
+        "data": "09/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQVMxak43UjZxODM1NVFTZ2xVNmZkLVdySi1UTGFJSlduSDY1b0NMeXNhY3NWbTRobldORWdWNS1Da2lDS1JvQ0lIWjZPMXBFUVBoazhtN3lyMW90LXQwOGctOExWV1VsaG1RNGU3clRHdDl5YVVocS1kanVUdXpxU2RkTnR5ZXpudEw5ZWRpeTlNYjZBMHltVlJQWVZfcUJmeTQwcVlna2NUYlpJZEgwaGZ1cVFZWmtBVmo4MjFNMXdNLWNMUU1Bb2dn?oc=5"
+      },
+      {
+        "titulo": "Serra do Cipó viva: DIÁRIO DO TURISMO lança manifesto contra a mineração em defesa da natureza e do ecoturismo - Diário do Turismo",
+        "resumo": "Serra do Cipó viva: DIÁRIO DO TURISMO lança manifesto contra a mineração em defesa da natureza e do ecoturismo Diário do Turismo",
+        "fonte": "Diário do Turismo",
+        "data": "07/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd3NYTm1hZjBaWnBPbm42THdCcmNQRHZJNFVzVjhhN3lrZzFabWdFMW9iUjZTVFhKclc0UzBKMjY4eGZ1Wkh3WEJxc01XVXRQU09PRGJBR1JYT0VDTGJfNWtGdHdjN0dlT3lqZnRNQmJwZEE3OGVCamJMY1hZNnpLRk5melh2Nm5tWl9kT28tRllicy0yZFhTelM1VWROZXU4NVZ1QXdrSjJEZHQwTUxiZjAtNGpvS2hsRVdhaElrbVhMOE96cGtCMVU3TjVWbmxMVXhmRzg5aS0?oc=5"
+      },
+      {
+        "titulo": "Pirenópolis recebe primeira edição do ABIH Hotel Tech nesta terça-feira - Diário da Manhã",
+        "resumo": "Pirenópolis recebe primeira edição do ABIH Hotel Tech nesta terça-feira Diário da Manhã",
+        "fonte": "Diário da Manhã",
+        "data": "07/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUFpTF81TlppZ3RUM2VqWkIwTEl5UUlwN2FubGxQMVFnekY5Z01wb2tzOVRxVFRRakRGUUVGaFVCZGpuMU9Hck5pVVdCQ2NfelZJRkhkSEw5R1B6YWhGT2RYanpIaTRaNmZ4N0k3bmoxMUhXRkFfOTRjbmswWVVlT2lIVkZoeGMxRDA1a1lxc0ZBR0NMOU4tSUNNc3NnRktGOHhKTGdWbw?oc=5"
+      },
+      {
+        "titulo": "Professora da Univali recebe prêmio nacional por atuação em eventos sustentáveis - Página 3",
+        "resumo": "Professora da Univali recebe prêmio nacional por atuação em eventos sustentáveis Página 3",
+        "fonte": "Página 3",
+        "data": "05/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0tZZGJhZkZvc3B6X3l2UkJ0VV90RUVMeDhiZDlFcnY1dDdsd2k3X01mZDJmdlU0SzRVQUxmTzFvX0FqOWlZeHA0VVZ4V2tLUURHLVRBY0hBbUQ3V2hNM3RHRWFsYkdmUDNEbzZUYXdKTFNlaXYwRGNzblBtYk9vcnpDek5LNUlPQ2JkRFluY1dKbDBmemFvRXE3V1UyY1FoV29ubnY1aW1GZXBBc0hCQUF3cnFPV28?oc=5"
+      }
+    ],
+    "mata": [
+      {
+        "titulo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar - Gazeta de São Paulo",
+        "resumo": "Para fugir da correria no começo do ano, 6 refúgios entre São Paulo e Rio oferecem cachoeiras, trilhas e hospedagens cercadas pela natureza para descansar Gazeta de São Paulo",
+        "fonte": "Gazeta de São Paulo",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQazhiVlFEWUUyOExHOXhKR1RwUW1qYm03bEJxU3h3STN3dUJxRTB0X3pfQmttbzh2N2MwZDVhS2xFc1hnODk1SE1NSHNxTm5UYUdzU2l3T2JwbU5SUDJiWW0xczlJM1pSYTBYXzRKWTNiSW9ZNFpYbnFXNm1aNEVWV0tkRjVoUlNFWmpYbG5qUFlISmFDb2Y4am1weGJHbHNJaloyZlZYMEFrRGRnRnFiY1N3ZElPT0lCTmxOa3RnSzhpUXV5elVleEN3MTVWd3RmekJZUEpuOW5ld3VhcnI5MEhQT2xCSTlOZFVmRWJWbmxxZVN0a0dveklyQ29lbFFhR1B3aWljT3R2R1FYTnZHaEIxbEpsUXdnalE4ZQ?oc=5"
+      },
+      {
+        "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação - O Repórter Regional",
+        "resumo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação O Repórter Regional",
+        "fonte": "O Repórter Regional",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHpsbUd3clNGSTNtX3RVY2c0aC1GdXVPOUhUZUhLWDZra3Z0Z0NKX2ExcDZKRHpGYXVmUzdhS21XRUtzSmpFaEZuSk11ekVZTG1FWUlRZU1ORVFVWFJNQlpaWmJYMlUzemxUOTlRUS04SnF1NGxYQVVnbkstT1FpY05HZXpZcU9tR1pJZUZ1OG1lbHBjcW5KaTlsZjE2WW1mUnNJN190ZnZvVnIyTUx0RDVjQmVFcFpEelE?oc=5"
+      },
+      {
+        "titulo": "Ação aérea leva uma tonelada de sementes de espécies nativas da Mata Atlântica para reflorestamento da Baía de Guanabara - niddedigital.com",
+        "resumo": "Ação aérea leva uma tonelada de sementes de espécies nativas da Mata Atlântica para reflorestamento da Baía de Guanabara niddedigital.com",
+        "fonte": "niddedigital.com",
+        "data": "21/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdlpfRjByM0dWSU51VFlRM2FrR2hWbGFLRGJDZE5NRGl0RFhwR3M2bWZDRTJtZDRIZVZkc3lNVllWNWR5U2hvN1lLbGJDdHhiT2MwZlV1akt2ZXd5dHl3YlRUVnpYZVlOTERvR2hTcUw0YS1MODFNaFU0dEFHYU5rN3pzajhpdC1lNVJYSURka3o5anNGZ1RMbTdzaUNjbkhGR3ZXS3BqeU42NjcydUZjVHdMd0tiTkZ1OVBjd2diOVBTZU5GZkFhdmhFcVpxUWs3ZkFfTDRkUkZqc1BxR1djQ2ljRlhJd0FfdzFtWTA0X0RjOUlocXgw?oc=5"
+      },
+      {
+        "titulo": "Ecourbis é premiada por seu trabalho em Conservação e Biodiversidade - Fato Paulista",
+        "resumo": "Ecourbis é premiada por seu trabalho em Conservação e Biodiversidade Fato Paulista",
+        "fonte": "Fato Paulista",
+        "data": "17/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMURHaER3ekZ4M3piWklHTm9XYUhqWXdNOEFtVDd4cHZPcmFtMGxYQkJxVWcyQ1UwRjFOaUMtR21wbDNYRnJvc2oxRVVvVDZfS0hiX3UwTHdFOU9Hd3pVdml0NDkyUVZQSFg2UDBHV19zV19fRHdrbVJ3d2VWSmdSbzJuY3lUbXBXVE1POTdyUEhmZWdrUlF3WDJ3UXhZdw?oc=5"
+      },
+      {
+        "titulo": "Reflorestamento: como medir o impacto do plantio de árvores - CNN Brasil",
+        "resumo": "Reflorestamento: como medir o impacto do plantio de árvores CNN Brasil",
+        "fonte": "CNN Brasil",
+        "data": "03/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEZ5LUcweVRCczJmLVFZUk9tWmpzdXhXbkFwQ1g0MVdkSnU5ZFFzN3p4ZVZwOWJQWWNjMTBNeDFEU3ZRNVpFM0dlR2VSRFZKcDRkWV9DR2dQaTVkS25FOWVRbUUzMm9idHBsX000YzNHa1NLUEQ1Y3VmRTluSGdwbEt6Q2gwS1BPNVFqTDl1bmtDWjhhcFpWcllONTlwZW1ZYnliWg?oc=5"
+      },
+      {
+        "titulo": "Projeto no RS transforma resíduos de esgoto em adubo para mudas nativas - Canal Rural",
+        "resumo": "Projeto no RS transforma resíduos de esgoto em adubo para mudas nativas Canal Rural",
+        "fonte": "Canal Rural",
+        "data": "29/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGRXT3NBNjByX05vSWV5bW00cUxHaERtOXpfTUYzR1ZXbHFVOVZtT2IzbE5VVG9HZFFSeDdWVE9RaEFXcEtCcDNXVHd0VXdJcllISnBhekFDRGxSaFQybmVpYnp4Y2o3U0RlcjlNY1Z6VEF6UTBpQXBicGFGREZ1eVl0UVJHOUtIXzVZbENfZENKTzI4c1ctVDA3Vi1LWGRiSVFDbWhYOHAtUlBSREo1QWY1MHlUQzhSWjln?oc=5"
+      },
+      {
+        "titulo": "Projeto no RS transforma resíduos de esgoto em adubo para mudas nativas - Floresta Notícias",
+        "resumo": "Projeto no RS transforma resíduos de esgoto em adubo para mudas nativas Floresta Notícias",
+        "fonte": "Floresta Notícias",
+        "data": "29/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3NhcVJySE5hWmN5RFhsSFdwUlRMYnpFV3Rjb3pzNm9xbE5hYW4xN3J1MzdTSkFQak5WTTVCQi11NHF0VG9tTFhMeC1vOU1LazF3bjViOHFhZXNtcTY0MmtyYi15ZjY2ekdhUEJUYUhsbXB2cDJsVTNlcExiZ0dZWHFfdE9nakFiVDZaNmlYSGNfMW9IMVBZWHRUaDdFa1hXMWlvVjdGMFR5eGpTSkJtM1oySUhOajg?oc=5"
+      },
+      {
+        "titulo": "Salto com uma tonelada de sementes tenta reflorestar a Mata Atlântica no RJ - EpicGeek",
+        "resumo": "Salto com uma tonelada de sementes tenta reflorestar a Mata Atlântica no RJ EpicGeek",
+        "fonte": "EpicGeek",
+        "data": "26/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWpGUlZpdVlhREdsaTRTcmdnakJMSGgtRXhPeXhVeEVqcVBXbk9NamVwTWNYeU5welFSdnh0RXZ5UkR6cnRPWDNnSEFMczJBWGFQVFkwQ0JLeTlDSEYxV2Q0TTZ6bmJPUmgzVzc1WWU0VzZJYU9fRkhxUUNId0tkNXJjME1EdjU2N2RrZEh6NVhiSmExQ0RZ?oc=5"
+      }
+    ],
+    "carbono": [
+      {
+        "titulo": "Lavoura invisível: como o carbono virou um negócio milionário no campo - Primeira Página",
+        "resumo": "Lavoura invisível: como o carbono virou um negócio milionário no campo Primeira Página",
+        "fonte": "Primeira Página",
+        "data": "28/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDI2czdtTGd5bkgtbXI3VUttdWYxdHI2OVRTQWIycGNsUm5oRTVNVHpHenJFRk0xY3hjd0NWSVd6WDBobHhqR1BvOVNOcG9jVkFHVWM3ME12eGZOQVVwRUQ3cUxSbHZReW9ibDNyZUwzVXFReWxEUl9oemtLX0paQTlTM3N5bzU4ZW9NTDNLb1VDZmhZbnZZcGdzNllXckt3WFRGMWdJcDFtRXhiMzU4T2kzWHVFa1E?oc=5"
+      },
+      {
+        "titulo": "Jéssica Sant'Ana: Cristina Reis continua à frente do mercado de carbono na gestão Trabuco - UOL Economia",
+        "resumo": "Jéssica Sant'Ana: Cristina Reis continua à frente do mercado de carbono na gestão Trabuco UOL Economia",
+        "fonte": "UOL Economia",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSC02M3lkaGFMNWt5cXhIYWdHNE9MYVc4VXU1dTZmVVNTUmQyOWFhc24yQ3FTSExMNkdqNHBNNGxLRFNBd3lRd0drcWxfMklRZWJLa0Exd2dSLVFnRmllUDZIaGdwdTZHMWhmb1pnWXdZZGFWYVZ3cHNOUUMxNTVqZ3BobkpfaU9KbEhEYU1kMDlwbENFN05ENU1KTnFHOHE4bXVlREQ5S2dNSWhBT180empTd2g2Y3BMWUh4eVNuRVg3eW9vRHk2VnFXV0NIZjRoS0ZtTEFB?oc=5"
+      },
+      {
+        "titulo": "Trabuco mantém Cristina Reis à frente do mercado de carbono - Capital Reset",
+        "resumo": "Trabuco mantém Cristina Reis à frente do mercado de carbono Capital Reset",
+        "fonte": "Capital Reset",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdWJKOEpDRnpoYVAwVkpFZG5YS3lEWXVtclNyc3lkeEZwQkh4eHJzaEUwSm00X2JBejZvdG1qMVNTaGxnNDRPUTQ5U2F5Y0o2b0J2ekFNcGR6cDRLNlVkTm52T3o3R3dwbzNmaHctQmYySU45ZlI4WUM0Q2FvX0xyNlNzZFRDU24wY0dzYUN6b2xsSDJ3bHd0bWhjQ1lsT20yUEEyalRfLVJkdGI0TEx6MDlKZV8xelpySlZZb0NyT011Q2owQUJZ?oc=5"
+      },
+      {
+        "titulo": "COP31: quatro impactos que mudam o balanço das empresas - Correio do Povo Penedo",
+        "resumo": "COP31: quatro impactos que mudam o balanço das empresas Correio do Povo Penedo",
+        "fonte": "Correio do Povo Penedo",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkY2RHBYbnFGTU9ISHllMFhvMEZacnR1QnhJRGZWS1BaNEVsQXFpeWVUTjNCY0Zjei0wYkJwWHNaLV9DZjN2MU4tLXVxa2tUbkk1cnlSVVVQQjlnLUgzY2k0RHEtLVBJbjVndDRjYjRIRWV1Wk1aOWtUS2F2TzBKVFNEQ3NGT3pvdGZ5bUljYk5iZ0FTeUxZb0tlcGtFTlpzcmMwY2VzVjRjUQ?oc=5"
+      },
+      {
+        "titulo": "TFFF chega a US$ 8,3 bilhões um ano após a COP30 - Notícias em Rede",
+        "resumo": "TFFF chega a US$ 8,3 bilhões um ano após a COP30 Notícias em Rede",
+        "fonte": "Notícias em Rede",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjgtcHpWMTBpWFNMSWFEZURieTc5WXpMS3phTWd1bkdGXzhzQVdXSDQ2aDJrREo5cnJRWkd0bXFGOUV5Z0NuX284eURWQ1BlWjZTTjZ5X1VfREFaX3FtUmxLZFBzdElBcUlrV0hST0ZmTzBhdWFKVzFyZEZqNWdET2ZIQlJNMExrcUJicmZteFFOVGsyQVE?oc=5"
+      },
+      {
+        "titulo": "Quatro frentes da COP31 afetam o balanço de empresas - O GLOBO",
+        "resumo": "Quatro frentes da COP31 afetam o balanço de empresas O GLOBO",
+        "fonte": "O GLOBO",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOTRFcUlzeVRyYmFJa0ZvZW5hQ3VNSGZSRGt2Ykg3cmJZanQ0OE1oM0d0WWJVUmQ1VGQ2RU1Nc2RPVGY4eVdzZ0FhQ0JUaDJLcWNDdXpOMElmUGlFWHRrNHJiUGgwaE5kcjl4b2l1R1BXaFpwdGNhczBqQ2xnV2dQWVRoejgzRXVfSklBZzVrT3NaaExacFVVbjQ4azZMT2s2TllxT3VhWHN3eGJMS0QwOUw3aFBvdzVZUXo2VEVB0gHMAUFVX3lxTE1QN1YySDRhWnRjaVl1cmR5cG95UjdVbWV0TGhwZjJrdXFBbldlWnJlN29tYW1NcDNYalJCTmNqREpoOUxXT243STNWcERxTkx4MnZYX3RNQkdKRzJ6cjUtRnlUQUZySkllazNZcmxKV0ViN2ViTXVnZUxsZ0plMHlZVjR4MWhOLTBJSC1tenA0WEY4NTRNa19kTGRrVlVJRGNESWxwYkl5emxFcnVkbEtTWGM4d0xRc19vek9KdWRVNjhKQVVzYTR4d3U0Tw?oc=5"
+      },
+      {
+        "titulo": "Quatro frentes da COP31 afetam o balanço de empresas - MS em Foco",
+        "resumo": "Quatro frentes da COP31 afetam o balanço de empresas MS em Foco",
+        "fonte": "MS em Foco",
+        "data": "22/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQnhQWWNZMmxPdmJzODVVeE5lRXJKYXdmOXNBOFFCaEZ2dEczTF9KUlR5c3dNeF9YVXJPczR0QlN4dlAxVXpnNjZiMUItR0RHN3VwbHZLaUFOUi1aaWJwN3ZtdnVOajhjeDFPMnA4ZVFoNlZGZElzSnpQTGhkZjhJRWY2dlh6b0VQOVlGU1hvR2JNdWM?oc=5"
+      },
+      {
+        "titulo": "Régia cria índice de debêntures que combina crédito e ESG - Capital Reset",
+        "resumo": "Régia cria índice de debêntures que combina crédito e ESG Capital Reset",
+        "fonte": "Capital Reset",
+        "data": "21/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX21MUnp0NnE1ajRhT21LZzlIOHlxdnctOUEwc3UzU09hNkVuSkdSSnNOX3V0NU1kTHprRjBObHJWYWNnMmRIc2FrNlpQam1UdVVhSkxCd0w3bVRhWW5ZZDk2RWxWdzVHaFp1cnRDakdFYmw4bXN2WGtqWUVVekFxbXp4NXJtME1qWWxlWXozaTc5Mi1YMWtBQnd0aWNPbTBI?oc=5"
+      }
+    ],
+    "votorantim": [
+      {
+        "titulo": "NEGÓCIOS | Retrospectiva 2026: os fatos que marcaram o ano na mineração brasileira - Brasil Mineral",
+        "resumo": "NEGÓCIOS | Retrospectiva 2026: os fatos que marcaram o ano na mineração brasileira Brasil Mineral",
+        "fonte": "Brasil Mineral",
+        "data": "23/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlA4R1JkQWJ2RUVtYVZRdGFhbEZTZGJuSFNxZmNJSlZpWWlaMWJVSEdCOVFxMkwyRzhTTVZuTGZlcU5UcmkxUU1iRGdKMDBIV2hCMVd1STctTTI2elVaX1pkWDVvT0dpak5sSWpqQWh6SklxQTNfV0dVbEpuS1kwaDlPRnd3U2Z5b3BEV3pHTE9YYlY0a25vOFNKYmxBbHAweklSaVMweUJnZ2pI?oc=5"
+      },
+      {
+        "titulo": "Bandeiras Empresarial passa a ser WTC Votorantim - Revista Hotéis",
+        "resumo": "Bandeiras Empresarial passa a ser WTC Votorantim Revista Hotéis",
+        "fonte": "Revista Hotéis",
+        "data": "01/12/2026",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWN2dXBMMGd6dkVQd0JySEVkZ2ZGNklrRHpzNjNFLW81eFA1N1RfWFpSU3lDSGlaalgyWHY3Sk4xcWRjYjRZY01qd0VxNTdYZ0NHUzlMVy0wY1ZqTzdpS0hBdDlid0xNV2tlVFE3UVZVeEZ6T2YwNnd0SXZVeWh5UTdldG4?oc=5"
+      },
+      {
+        "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026 - XP Investimentos",
+        "resumo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026 XP Investimentos",
+        "fonte": "XP Investimentos",
+        "data": "30/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW5GX1ZORDJLUVplMC05UThHQ01qeDdnSkJWbVpaVkZLV2NJbTFpVkk2YzJtT2NibHVIMTVWVjZyeTFLckFDOGdNSC1hWVFHdkZZNThsX0l3X185b2luZERlMFQ0eGJ5WFRIWEVZUXdLMDdLZE9SdjVyODBxeFhSTm80b3FaekhFTVpqVno2Y3hEbHpqSmtUdA?oc=5"
+      },
+      {
+        "titulo": "90% das empresas brasileiras são familiares, aponta estudo do Sebrae - Exame",
+        "resumo": "90% das empresas brasileiras são familiares, aponta estudo do Sebrae Exame",
+        "fonte": "Exame",
+        "data": "27/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3REM29lVjJZYTlWSTRVQVoyMlU5LVI2X1lHMHhGVU5YNVdGN05XdlptekgyMmxpRVF0dkFkUFJJaHRnNXQ0aW4zWExCSUlwbDFqX01xTDE0VVo1d0psR0pwdkdCbzZXc3NnTFBDWmxSeFZPWlhOd19jLTNyRF9MeThhMTh0SFlEX0hrblNYVVI1LUswVVBaaG1R?oc=5"
+      },
+      {
+        "titulo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária - Valor Econômico",
+        "resumo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária Valor Econômico",
+        "fonte": "Valor Econômico",
+        "data": "26/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR2FGeFdBWXdOdTJQdklTaXkyaTdEeHhENUV6YTFUNHZXY1N5OWNqTFhGYmp6dGx3VF9fWDhPZjJXR2xxMU9HRFVWczJmOGFhdmlBdzR6em5sdWYyeVBlNUktQ0hvQThFTHY2dG9EcHFySkNYTEVneXVrXzFQWkN3YUM0Y3dPR2hSVTlyU2FVVnZFeTdndm1jYTJnRGdqZnpPbm1Dc050cUhTSW5wd1VrRnRjMTVVYXJpT05iZll1c2xrNVFzTFJFa181Z1cwcTNiMERHWlNqNFFwT3BydnNxVHp6dXfSAfMBQVVfeXFMTTh4OG9YUFVpMU0yQTZOcWZtRG95UVJfUzBQeUM5blZjVFNXN3ZDQ05wV3ItejVzZ2hHUHRoazJmRWJsRnAxOFNIblo5bnRfME1lamFrd1hzUEtlWGpFU2RnRV81eXRqeFA1dy1tWGRKdmlxSnJXbURyS2FPU2VHS1R5SWplTmU5cWF0empKcjNhaGpDcG5iaFl2OFRpQ0RRZXBqU0FEc2xuMlUtR2J1czFybUhDZHktUE9XT1dSdmt5X3ZQTmZCZVFTeTR1dkctcVBON2d5X0RvSTd4a2RLemZDd184TU1GWFhBell3YW1fZUhZ?oc=5"
+      },
+      {
+        "titulo": "Itaú, Inter e BV demitem cerca de 600 funcionários em onda de cortes no setor - InfoMoney",
+        "resumo": "Itaú, Inter e BV demitem cerca de 600 funcionários em onda de cortes no setor InfoMoney",
+        "fonte": "InfoMoney",
+        "data": "25/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakRFdnV0ODhRUXBzbVZNZnVRN3c4YVppb19BQklsUTVtYV96djRrREdIamlHLUxsd0hScGZTMFNOOXNxb2VScjlWMW5FXzVBUFQ3dUVLREFIcTZjTzVqZ0NlaGx6Ym9aek1qUDBsTjlMZ29LU0tveG1oTDZ5aHFlMlZ4WEpGZ2pjdGk1bkY3NjVrSnVWWmRZaGh1clN1cEVzTHVkMXFoUEswNi1LMjJ3NzlTSXNXd9IBuwFBVV95cUxQSDJ6aTdxSnZJUVdBclFNMEV6Z0w2LUZMUWpkZy1DTVEyX01VanhURGJTa0gwQURPemlMeW0wdkpuVjBDalZaN0x6Q2hQTkhoTVl5akxEYmxWNkU5OFFfTW9BeFBZZk1tbUV2VVR1Z2VxM1M1OFRSQ3BtXy1BT191OHhDdWZsWEU3SWQ2bjNFMFByWVladkVCQ1lNX0JfOVVOYmRCOXQ3NWI5R1I0OTdlM0d6LW5IV0M1RllJ?oc=5"
+      },
+      {
+        "titulo": "IBBX anuncia R 100 milhões em investimentos e nova estrutura liderada por investidores brasileiros - bra1.com.br",
+        "resumo": "IBBX anuncia R 100 milhões em investimentos e nova estrutura liderada por investidores brasileiros bra1.com.br",
+        "fonte": "bra1.com.br",
+        "data": "25/11/2026",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVi01RU0wZ1B1Uk1FOFBhYmpvN1l3Yi1kaWVlbEx5d25GLWdRLWR6eElrbC1laHpHdjZsSDN2Tnpha1lJZTV6em9kTTNJR0pYNVdEalZreEZoMVBnUDNXeEFoUlhTSGtpYzdPeXpJZkZlUjNuMVZaSVZwXzM3Z0liZWwzQUYtVG5nUkxISTRuV2UxQkl2VnFWS2gwRlc3YURwSUFUcFhOcHl3YTR0Z2lKeDhQdUo2dFlqRGIyRGhvRUJCdUN1QkZFWDVkbEt1RnBjZnVBdDdYM2w?oc=5"
+      }
+    ]
+  },
+  "stocks": [
+    {
+      "ticker": "CBAV3",
+      "preco": "R$ 11,46",
+      "var_dia": "-0,17%",
+      "var_12m": "+60,96%",
+      "data_hora": "28/12/2026 13:00",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CBAV3.SA/"
+    },
+    {
+      "ticker": "NEXA",
+      "preco": "US$ 10,16",
+      "var_dia": "-1,74%",
+      "var_12m": "+13,77%",
+      "data_hora": "28/12/2026 14:30",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NEXA/"
+    },
+    {
+      "ticker": "HYPE3",
+      "preco": "R$ 22,05",
+      "var_dia": "-1,30%",
+      "var_12m": "-4,96%",
+      "data_hora": "28/12/2026 13:00",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HYPE3.SA/"
+    },
+    {
+      "ticker": "AURE3",
+      "preco": "R$ 11,75",
+      "var_dia": "-1,92%",
+      "var_12m": "-0,42%",
+      "data_hora": "28/12/2026 13:00",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AURE3.SA/"
+    },
+    {
+      "ticker": "MOTV3",
+      "preco": "R$ 15,80",
+      "var_dia": "-0,38%",
+      "var_12m": "+6,11%",
+      "data_hora": "28/12/2026 13:00",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MOTV3.SA/"
+    }
+  ],
+  "notice": "Notícias coletadas de feeds RSS do Google News. Cotações fornecidas pelo Yahoo Finance; podem ter atraso e não são dados em tempo real."
 }
