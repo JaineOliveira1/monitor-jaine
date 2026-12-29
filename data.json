@@ -1,43 +1,104 @@
 {
-  "generated_at": "2026-12-29T01:32:03-03:00",
-  "generated_label": "29/12/2026 às 01:32",
+  "generated_at": "2026-12-29T11:49:21-03:00",
+  "generated_label": "29/12/2026 às 11:49",
   "timezone": "America/Sao_Paulo",
   "news": {
     "turismo": [
       {
-        "titulo": "Destino localizado a 2 horas de São Paulo vira alternativa às praias lotadas no Ano Novo e oferece cachoeiras, ceias especiais e hospedagens em meio à natureza - Gazeta de São Paulo",
-        "fonte": "Gazeta de São Paulo",
-        "data": "27/12/2026",
-        "url": "https://www.gazetasp.com.br/turismo/destino-localizado-a-2-horas-de-sao-paulo-vira-alternativa-as-praias-lotadas-no-ano-novo-e-oferece-cachoeiras-ceias-especiais-e-hospedagens-em-meio-a-natureza/",
+        "titulo": "Destinos de verão: descubra hotéis e resorts em diferentes partes do país para aproveitar o período - VOENEWS",
+        "fonte": "VOENEWS",
+        "data": "29/12/2026",
+        "url": "https://voenews.com.br/destinos-de-verao-descubra-hoteis-e-resorts-em-diferentes-partes-do-pais-para-aproveitar-o-periodo/",
         "categoria": "Notícia"
       },
       {
-        "titulo": "Expo Fórum Visite São Paulo: lideranças debatem promoção turística e captação de eventos - Panrotas",
-        "fonte": "Panrotas",
-        "data": "02/12/2026",
-        "url": "https://www.panrotas.com.br/mercado/encontros/2026/12/expo-forum-visite-sao-paulo-liderancas-debatem-promocao-turistica-e-captacao-de-eventos_234140.html",
+        "titulo": "Brasil é o 5º destino turístico mais lembrado no mundo, aponta pesquisa da Embratur - Brasilturis",
+        "fonte": "Brasilturis",
+        "data": "29/12/2026",
+        "url": "https://brasilturis.com.br/2026/12/29/brasil-quinto-destino-turistico-mais-lembrado-mundo-embratur/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Brasil é o 5º destino turístico mais lembrado no mundo e lidera ranking da América do Sul - Mercado e Eventos",
+        "fonte": "Mercado e Eventos",
+        "data": "29/12/2026",
+        "url": "https://www.mercadoeeventos.com.br/brasil/brasil-e-o-5o-destino-turistico-mais-lembrado-no-mundo-e-lidera-ranking-da-america-do-sul/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "De passagem por Salvador, ator de 'Sex Education' visita barbearia em Brotas; veja fotos - Aratu On",
+        "fonte": "Aratu On",
+        "data": "29/12/2026",
+        "url": "https://aratuon.com.br/entretenimento/de-passagem-por-salvador-ator-de-sex-education-visita-barbearia-em-brotas-veja-fotos/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Dong Nai assina acordo para arrendamento de terras florestais para o desenvolvimento de atividades de ecoturismo e resorts. - Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "29/12/2026",
+        "url": "https://www.vietnam.vn/pt/dong-nai-ky-ket-cho-thue-moi-truong-rung-de-phat-trien-du-lich-sinh-thai-nghi-duong",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Brasil conquista destaque internacional como destino de turismo de aventura para 2027 - Brasília in Foco",
+        "fonte": "Brasília in Foco",
+        "data": "29/12/2026",
+        "url": "https://brasiliainfoco.com/brasil-conquista-destaque-internacional-como-destino-de-turismo-de-aventura-para-2027/",
         "categoria": "Notícia"
       }
     ],
     "vale_ribeira": [
       {
-        "titulo": "EPBio 2026: Diagnóstico aponta caminhos para ampliar restauração em SP - Semil",
-        "fonte": "Semil",
-        "data": "01/12/2026",
-        "url": "https://semil.sp.gov.br/2026/12/epbio-2026-diagnostico-identifica-quem-atua-na-restauracao-da-vegetacao-em-sp-e-aponta-caminhos-para-ampliar-recuperacao/",
+        "titulo": "Vinte anos de restauração: o desafio agora é transformar experiências em mudanças duradouras - Envolverde",
+        "fonte": "Envolverde",
+        "data": "29/12/2026",
+        "url": "https://envolverde.com.br/noticia/vinte-anos-de-restauracao-o-desafio-agora-e-transformar-experiencias-em-mudancas-duradouras",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Registro encerra 2026 com a entrega de 1.028 títulos de propriedade em oito localidades do município - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "23/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61980/registro-encerra-2026-com-a-entrega-de-1-028-titulos-de-propriedade-em-oito-localidades-do-municipio",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Marcus Pingo & Banda leva samba e pagode ao Sesc Registro em apresentação gratuita neste domingo - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "22/12/2026",
+        "url": null,
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Escolinha de futebol de Registro conquista quatro títulos em campeonato estadual e garante vaga na fase estadual - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "22/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61977/escolinha-de-futebol-de-registro-conquista-quatro-titulos-em-campeonato-estadual-e-garante-vaga-na-fase-estadual",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Registro terá cronograma especial para coleta de materiais recicláveis durante as festas de fim de ano - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "22/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61976/registro-tera-cronograma-especial-para-coleta-de-materiais-reciclaveis-durante-as-festas-de-fim-de-ano",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Casos de Covid-19 triplicam em um mês e Prefeitura reforça alerta sobre prevenção durante as festas de fim de ano - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "22/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61975/casos-de-covid-19-triplicam-em-um-mes-e-prefeitura-reforca-alerta-sobre-prevencao-durante-as-festas-de-fim-de-ano",
         "categoria": "Notícia"
       }
     ],
     "mata": [
       {
-        "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação - Agência Brasil",
-        "fonte": "Agência Brasil",
-        "data": "22/12/2026",
-        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
+        "titulo": "BNDES libera R$ 198 milhões para cultivar cacau com árvores nativas na Bahia - www.bra1.com.br",
+        "fonte": "www.bra1.com.br",
+        "data": "29/12/2026",
+        "url": "https://www.bra1.com.br/agronegocio/id-761625/bndes_libera_r_198_milhoes_para_cultivar_cacau_com_arvores_nativas_na_bahia",
         "categoria": "Notícia"
-      }
-    ],
-    "carbono": [
+      },
       {
         "titulo": "Especialistas fazem retrospectiva ambiental de 2026 - CicloVivo",
         "fonte": "CicloVivo",
@@ -46,42 +107,88 @@
         "categoria": "Notícia"
       },
       {
-        "titulo": "De 0 a 28%: reforma tributária e créditos de carbono do mercado voluntário - JOTA Info",
-        "fonte": "JOTA Info",
-        "data": "08/12/2026",
-        "url": "https://www.jota.info/opiniao-e-analise/artigos/de-0-a-28-reforma-tributaria-e-creditos-de-carbono-do-mercado-voluntario",
+        "titulo": "Monitoramento de 40 anos aponta efeitos do clima em árvores da Mata Atlântica - Agência Sertão",
+        "fonte": "Agência Sertão",
+        "data": "28/12/2026",
+        "url": "https://agenciasertao.com/educacao/noticias/monitoramento-de-40-anos-aponta-efeitos-do-clima-em-arvores-da-mata-atlantica/",
         "categoria": "Notícia"
       },
       {
-        "titulo": "Fazenda propõe mecanismos contra fraudes no Sistema Brasileiro de Comércio de Emissões - JOTA Info",
-        "fonte": "JOTA Info",
-        "data": "08/12/2026",
-        "url": "https://www.jota.info/executivo/fazenda-propoe-mecanismos-contra-fraudes-no-sistema-brasileiro-de-comercio-de-emissoes",
+        "titulo": "Projeto conecta áreas de conservação na Amazônia e em outros biomas - A Crítica",
+        "fonte": "A Crítica",
+        "data": "27/12/2026",
+        "url": "https://www.acritica.com/amazonia/projeto-conecta-areas-de-conservacao-na-amazonia-e-em-outros-biomas/",
         "categoria": "Notícia"
       },
       {
-        "titulo": "Mercado de carbono no Brasil: como funciona e o que muda para investidores? - melhorinvestimento.net",
-        "fonte": "melhorinvestimento.net",
-        "data": "08/12/2026",
-        "url": "https://melhorinvestimento.net/economia/mercado-de-carbono-no-brasil-como-funciona",
+        "titulo": "Os avanços da natureza em 2026: Retrospectiva do Bem Só Notícia Boa - Só Notícia Boa",
+        "fonte": "Só Notícia Boa",
+        "data": "26/12/2026",
+        "url": null,
         "categoria": "Notícia"
       },
       {
-        "titulo": "HEINEKEN Brasil recebe reconhecimento internacional por projeto de restauração ambiental - Neo Mondo",
-        "fonte": "Neo Mondo",
-        "data": "07/12/2026",
-        "url": "https://neomondo.org.br/biodiversidade/heineken-brasil-recebe-reconhecimento-internacional-por-projeto-de-restauracao-ambiental",
-        "categoria": "Notícia"
-      },
-      {
-        "titulo": "Descarbonização e Mercados de Carbono - Insper",
-        "fonte": "Insper",
-        "data": "03/12/2026",
-        "url": "https://www.insper.edu.br/content/insper-portal/pt/cursos/educacao-executiva/sustentabilidade/descarbonizacao-e-mercados-de-carbono.html",
+        "titulo": "Árvore considerada extinta é redescoberta na Mata Atlântica no RJ - Aventuras na História",
+        "fonte": "Aventuras na História",
+        "data": "26/12/2026",
+        "url": "https://aventurasnahistoria.com.br/noticias/historia-hoje/arvore-considerada-extinta-e-redescoberta-na-mata-atlantica-no-rj.phtml",
         "categoria": "Notícia"
       }
     ],
-    "eventos": [],
+    "carbono": [
+      {
+        "titulo": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística - Exame",
+        "fonte": "Exame",
+        "data": "28/12/2026",
+        "url": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Produtores de biometano já emitiram mais de 100 mil CGOBs em dezembro | Café com ESG, 28/12 - XP Investimentos",
+        "fonte": "XP Investimentos",
+        "data": "28/12/2026",
+        "url": "https://conteudos.xpi.com.br/esg/produtores-de-biometano-ja-emitiram-mais-de-100-mil-cgobs-em-dezembro-cafe-com-esg-28-12/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Trabuco mantém comando da Secretaria do Mercado de Carbono | Café com ESG, 24/12 - XP Investimentos",
+        "fonte": "XP Investimentos",
+        "data": "28/12/2026",
+        "url": "https://conteudos.xpi.com.br/esg/trabuco-mantem-comando-da-secretaria-do-mercado-de-carbono-cafe-com-esg-24-12/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Lei do carbono completa dois anos com regras pendentes - Terra",
+        "fonte": "Terra",
+        "data": "24/12/2026",
+        "url": "https://www.terra.com.br/noticias/lei-do-carbono-completa-dois-anos-com-regras-pendentes,1a7c6f91c65aebc7bf171dd794244ee6fzoq4t4v.html",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "Trabuco mantém Cristina Reis à frente do mercado de carbono - Capital Reset",
+        "fonte": "Capital Reset",
+        "data": "23/12/2026",
+        "url": "https://capitalreset.uol.com.br/carbono/mercado-regulado-de-carbono/trabuco-mantem-cristina-reis-a-frente-do-mercado-de-carbono/",
+        "categoria": "Notícia"
+      },
+      {
+        "titulo": "BNDES realiza consulta pública para projetos de restauração na Mata Atlântica, em parceria com iCS e B3 - Business Moment",
+        "fonte": "Business Moment",
+        "data": "23/12/2026",
+        "url": "https://businessmoment.com.br/bndes-realiza-consulta-publica-para-projetos-de-restauracao-na-mata-atlantica-em-parceria-com-ics-e-b3/",
+        "categoria": "Notícia"
+      }
+    ],
+    "eventos": [
+      {
+        "titulo": "Macaé Energy 2027 será de 16 a 18 de março no Centro de Convenções de Macaé - ABIH-RJ",
+        "fonte": "ABIH-RJ",
+        "data": "03/12/2026",
+        "url": "https://abihrj.com.br/noticias/macae-energy-2027-sera-de-16-a-18-de-marco-no-centro-de-convencoes-de-macae",
+        "categoria": "Notícia",
+        "data_evento": "18/03/2027"
+      }
+    ],
     "votorantim": [
       {
         "empresa": "Votorantim S.A.",
@@ -103,20 +210,39 @@
         ]
       },
       {
+        "empresa": "Votorantim Cimentos",
+        "noticias": [
+          {
+            "titulo": "Novo parque de Curitiba é inaugurado no bairro Taboão - Muralzinho de Ideias",
+            "fonte": "Muralzinho de Ideias",
+            "data": "23/12/2026",
+            "url": "https://muralzinhodeideias.com.br/programese/novo-parque-de-curitiba-e-inaugurado-no-bairro-taboao/",
+            "categoria": "Votorantim Cimentos"
+          },
+          {
+            "titulo": "Rede de ensino de Camaçari é premiada por mobilização social e recebe acervo de livros - Jornal Camaçari",
+            "fonte": "Jornal Camaçari",
+            "data": "16/12/2026",
+            "url": "https://jornalcamacari.com.br/rede-de-ensino-de-camacari-e-premiada-por-mobilizacao-social-e-recebe-acervo-de-livros/",
+            "categoria": "Votorantim Cimentos"
+          }
+        ]
+      },
+      {
         "empresa": "Banco BV / Banco Votorantim",
         "noticias": [
           {
-            "titulo": "Mercado espera que Trabuco alinhe políticas fiscal e monetária - Valor Econômico",
-            "fonte": "Valor Econômico",
-            "data": "22/12/2026",
-            "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml",
+            "titulo": "Sorteio do Hiper Feirão - TV Guarapari",
+            "fonte": "TV Guarapari",
+            "data": "21/12/2026",
+            "url": "https://tvguarapari.com/sorteio-do-hiper-feirao/",
             "categoria": "Banco BV / Banco Votorantim"
           },
           {
-            "titulo": "Vai comprar um carro usado? Veja quais modelos ficaram mais baratos - Estadão",
-            "fonte": "Estadão",
+            "titulo": "PAGOS participa da entrega de 16 selos antifraude - Portal UAI",
+            "fonte": "Portal UAI",
             "data": "21/12/2026",
-            "url": "https://www.estadao.com.br/jornal-do-carro/seminovos-e-usados/vai-comprar-um-carro-usado-veja-quais-modelos-ficaram-mais-baratos/",
+            "url": "https://www.uai.com.br/app/noticia/mundo-corporativo/2026/12/21/noticia-mundo-corporativo,396765/pagos-participa-da-entrega-de-16-selos-antifraude.shtml",
             "categoria": "Banco BV / Banco Votorantim"
           }
         ]
@@ -144,17 +270,17 @@
         "empresa": "23S Capital",
         "noticias": [
           {
-            "titulo": "Lovable terá pagamentos da Asaas no Brasil - Baguete",
-            "fonte": "Baguete",
-            "data": "21/12/2026",
-            "url": "https://www.baguete.com.br/noticias/lovable-tera-pagamentos-da-assas-no-brasil",
-            "categoria": "23S Capital"
-          },
-          {
             "titulo": "A lição da Vitru Educação para não ficar de \"recuperação financeira\" - NeoFeed",
             "fonte": "NeoFeed",
             "data": "07/12/2026",
-            "url": "https://neofeed.com.br/negocios/a-licao-da-vitru-educacao-para-nao-ficar-de-recuperacao-financeira/",
+            "url": null,
+            "categoria": "23S Capital"
+          },
+          {
+            "titulo": "Ademicon chega aos 35 anos com recorde de R$ 75 bilhões em créditos e supera meta do ano - Business Moment",
+            "fonte": "Business Moment",
+            "data": "01/12/2026",
+            "url": null,
             "categoria": "23S Capital"
           }
         ]
@@ -172,20 +298,39 @@
         ]
       },
       {
+        "empresa": "Auren Energia",
+        "noticias": [
+          {
+            "titulo": "ISA Energia (ISAE4) ou CPFL Energia (CPFE3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
+            "fonte": "ativovirtual.com.br",
+            "data": "29/12/2026",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/cpfl-energia-cpfe3-ou-isa-energia-isae4-dividendos-12-meses",
+            "categoria": "Auren Energia"
+          },
+          {
+            "titulo": "ISA Energia (ISAE4) ou Axia Energia (AXIA3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
+            "fonte": "ativovirtual.com.br",
+            "data": "29/12/2026",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/axia-energia-axia3-ou-isa-energia-isae4-dividendos-12-meses",
+            "categoria": "Auren Energia"
+          }
+        ]
+      },
+      {
         "empresa": "Motiva",
         "noticias": [
           {
-            "titulo": "Rodovias do Paraná devem receber mais de 960 mil veículos durante o período de Réveillon; veja horários de pico - Banda B",
-            "fonte": "Banda B",
-            "data": "28/12/2026",
-            "url": "https://www.bandab.com.br/transito/rodovias-do-parana-devem-receber-mais-de-960-mil-veiculos-durante-o-periodo-de-reveillon-veja-horarios-de-pico/",
+            "titulo": "Cade analisa consórcio de geração solar envolvendo Motiva, operadora de metrôs, trens e VLT - Diário do Transporte",
+            "fonte": "Diário do Transporte",
+            "data": "29/12/2026",
+            "url": "https://diariodotransporte.com.br/2026/12/29/cade-analisa-consorcio-de-geracao-solar-envolvendo-motiva-operadora-de-metros-trens-e-vlt/",
             "categoria": "Motiva"
           },
           {
-            "titulo": "Motiva Paraná prevê 962 mil veículos nas rodovias durante o Réveillon - Diário de Curitiba",
-            "fonte": "Diário de Curitiba",
-            "data": "28/12/2026",
-            "url": "https://diariodecuritiba.com/2026/12/28/motiva-parana-preve-962-mil-veiculos-nas-rodovias-durante-o-reveillon/",
+            "titulo": "Operação Ano Novo deve levar 1,49 milhão de veículos às rodovias da Motiva Sorocabana - Jornal O Democrata",
+            "fonte": "Jornal O Democrata",
+            "data": "29/12/2026",
+            "url": "https://www.odemocrata.com.br/operacao-ano-novo-deve-levar-149-milhao-de-veiculos-as-rodovias-da-motiva-sorocabana/",
             "categoria": "Motiva"
           }
         ]
@@ -194,17 +339,17 @@
         "empresa": "Hypera Pharma / Hypera S.A.",
         "noticias": [
           {
+            "titulo": "Hypera (HYPE3) aprova R$ 185,2 milhões em JCP e prepara pagamento de R$ 740 milhões - Gazeta Mercantil",
+            "fonte": "Gazeta Mercantil",
+            "data": "29/12/2026",
+            "url": "https://gazetamercantil.com/hypera-hype3-jcp-proventos-dezembro-2026",
+            "categoria": "Hypera Pharma / Hypera S.A."
+          },
+          {
             "titulo": "Naming Rights: Janikian está conversando com montadora chinesa - Identidade Corinthiana",
             "fonte": "Identidade Corinthiana",
             "data": "23/12/2026",
             "url": "https://identidadecorinthiana.com/nosso-timao/naming-rights-janikian-esta-conversando-com-montadora-chinesa/",
-            "categoria": "Hypera Pharma / Hypera S.A."
-          },
-          {
-            "titulo": "BYD negocia naming rights da Arena com Janikian: Corinthians mira contrato de R$ 1 bilhão - LogotipoO Futbolero Brasil",
-            "fonte": "LogotipoO Futbolero Brasil",
-            "data": "22/12/2026",
-            "url": "https://www.ofutebolero.com.br/seriea/byd-negocia-naming-rights-da-arena-com-janikian-corinthians-mira-contrato-de-r-1-bilhao-20261222.html",
             "categoria": "Hypera Pharma / Hypera S.A."
           }
         ]
@@ -258,6 +403,25 @@
             "categoria": "Enercan / Campos Novos Energia"
           }
         ]
+      },
+      {
+        "empresa": "Juntos Somos Mais",
+        "noticias": [
+          {
+            "titulo": "Segundo apuração do portal Itatiaia, Rodrigo Caio iniciará seu trabalho como auxiliar técnico da comissão permanente do Flamengo no dia 4 de janeiro. O ex-zagueiro havia deixado o clube após a demissão de Filipe Luís, mas acertou seu retorno ao Rubro - Instagram",
+            "fonte": "Instagram",
+            "data": "22/12/2026",
+            "url": "https://www.instagram.com/p/DhRAVORxtTZ/",
+            "categoria": "Juntos Somos Mais"
+          },
+          {
+            "titulo": "Programação cultural e artística reúne comunidade no “Somos Todos Ilópolis” - Eco Regional",
+            "fonte": "Eco Regional",
+            "data": "22/12/2026",
+            "url": "https://ecoregional.com.br/municipios/ilopolis/programacao-cultural-e-artistica-reune-comunidade-no-somos-todos-ilopolis",
+            "categoria": "Juntos Somos Mais"
+          }
+        ]
       }
     ]
   },
@@ -277,11 +441,12 @@
       "fonte": "Frankfurter / Banco Central Europeu"
     }
   ],
-  "daily_phrase": {
-    "texto": "É nos momentos de decisão que o seu destino é traçado.",
-    "autor": "Tony Robbins",
-    "fonte": "Frase do Dia",
-    "url": "https://frasedodia.net/"
-  },
-  "notice": "Notícias: Google News RSS. São exibidas até seis notícias por tema, publicadas nos últimos 30 dias, priorizando as mais recentes e sem repetição de manchetes entre seções. Votorantim: subseções por empresa/entidade, até duas notícias publicadas nos últimos 30 dias; empresas sem resultados nesse período são omitidas. Próximos eventos: somente itens com data futura explícita, a partir de hoje; confirme detalhes e inscrições na fonte original. A coleta depende dos resultados indexados e dos limites do RSS, sem garantia de cobertura integral da internet. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real."
+  "notice": "Notícias: Google News RSS. Meta de 4 a 6 notícias distintas por tema, sem repetição entre seções. A busca prioriza publicações dos últimos 30 dias; quando não encontra quatro itens válidos, amplia a janela para até 60 dias. Próximos eventos: anúncios publicados nos últimos 365 dias, somente quando a data futura do evento está explícita no título ou na descrição. A meta depende da disponibilidade de notícias relevantes e distintas nos feeds; o sistema não cria itens artificiais para completar a quantidade. Votorantim: até duas notícias por empresa/entidade, publicadas nos últimos 30 dias. Links originais são resolvidos quando disponíveis. Câmbio: referência do Banco Central Europeu via Frankfurter; pode não refletir a cotação comercial em tempo real. Atenção: nesta coleta, o RSS retornou menos de quatro itens válidos em: eventos.",
+  "news_counts": {
+    "turismo": 6,
+    "vale_ribeira": 6,
+    "mata": 6,
+    "carbono": 6,
+    "eventos": 1
+  }
 }
