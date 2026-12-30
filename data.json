@@ -1,65 +1,74 @@
 {
-  "generated_at": "2026-12-29T12:22:15-03:00",
-  "generated_label": "29/12/2026 às 12:22",
+  "generated_at": "2026-12-30T08:56:24-03:00",
+  "generated_label": "30/12/2026 às 08:56",
   "timezone": "America/Sao_Paulo",
   "news": {
     "turismo": [
       {
-        "titulo": "Governo federal cria Rota Turística Religiosa do Cariri, no Ceará - www.gov.br",
-        "fonte": "www.gov.br",
+        "titulo": "Ranking mundial de turismo de aventura destaca três destinos brasileiros para 2027 - Conexão Tocantins",
+        "fonte": "Conexão Tocantins",
         "data": "29/12/2026",
-        "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/governo-federal-cria-rota-turistica-religiosa-do-cariri-no-ceara",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "Brasil coloca três destinos entre os 30 melhores do mundo para turismo de aventura em 2027 - Mercado e Eventos",
-        "fonte": "Mercado e Eventos",
-        "data": "29/12/2026",
-        "url": "https://www.mercadoeeventos.com.br/brasil/brasil-coloca-tres-destinos-entre-os-30-melhores-do-mundo-para-turismo-de-aventura-em-2027/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Mercado"
-      },
-      {
-        "titulo": "Destinos de verão: descubra hotéis e resorts em diferentes partes do país para aproveitar o período - VOENEWS",
-        "fonte": "VOENEWS",
-        "data": "29/12/2026",
-        "url": "https://voenews.com.br/destinos-de-verao-descubra-hoteis-e-resorts-em-diferentes-partes-do-pais-para-aproveitar-o-periodo/",
+        "url": "https://www.conexaoto.com.br/2026/12/29/ranking-mundial-de-turismo-de-aventura-destaca-tres-destinos-brasileiros-para-2027",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Brasil é o 5º destino turístico mais lembrado no mundo, aponta pesquisa da Embratur - Brasilturis",
+        "titulo": "Turismo de negócios pode fechar 2026 com R$ 15 bilhões - Governo de Goiás",
+        "fonte": "Governo de Goiás",
+        "data": "29/12/2026",
+        "url": "https://goias.gov.br/turismo/turismo-de-negocios-pode-fechar-2026-com-r-15-bilhoes/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Brasil conquista turistas estrangeiros e 72% pretendem voltar ao país - Diário do Turismo",
+        "fonte": "Diário do Turismo",
+        "data": "29/12/2026",
+        "url": "https://diariodoturismo.com.br/brasil-conquista-turistas-estrangeiros-e-72-pretendem-voltar-ao-pais/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Turismo brasileiro quer ampliar gasto e permanência de estrangeiros e atrair voos diretos fora do eixo Rio–São Paulo - Money Report",
+        "fonte": "Money Report",
+        "data": "29/12/2026",
+        "url": "https://www.moneyreport.com.br/economia/turismo-brasileiro-quer-ampliar-gasto-e-permanencia-de-estrangeiros-e-atrair-voos-diretos-fora-do-eixo-rio-sao-paulo/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Impacto de R$ 8,8 bilhões da Copa Feminina e mercados de longa distância pautam estratégia da Embratur para 2027 - Embratur",
+        "fonte": "Embratur",
+        "data": "29/12/2026",
+        "url": "https://embratur.com.br/noticias/impacto-de-r-8-8-bilhoes-da-copa-feminina-e-mercados-de-longa-distancia-pautam-estrategia-da-embratur-para-2027",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Mercado"
+      },
+      {
+        "titulo": "Embratur projeta impacto de R$ 8,8 bilhões da Copa Feminina no turismo em 2027 - Brasilturis",
         "fonte": "Brasilturis",
         "data": "29/12/2026",
-        "url": "https://brasilturis.com.br/2026/12/29/brasil-quinto-destino-turistico-mais-lembrado-mundo-embratur/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
-      },
-      {
-        "titulo": "Brasil é o 5º destino turístico mais lembrado no mundo e lidera ranking da América do Sul - Mercado e Eventos",
-        "fonte": "Mercado e Eventos",
-        "data": "29/12/2026",
-        "url": "https://www.mercadoeeventos.com.br/brasil/brasil-e-o-5o-destino-turistico-mais-lembrado-no-mundo-e-lidera-ranking-da-america-do-sul/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Mercado"
-      },
-      {
-        "titulo": "Dong Nai assina acordo para arrendamento de terras florestais para o desenvolvimento de atividades de ecoturismo e resorts. - Vietnam.vn",
-        "fonte": "Vietnam.vn",
-        "data": "29/12/2026",
-        "url": "https://www.vietnam.vn/pt/dong-nai-ky-ket-cho-thue-moi-truong-rung-de-phat-trien-du-lich-sinh-thai-nghi-duong",
+        "url": "https://brasilturis.com.br/2026/12/29/embratur-impacto-copa-feminina-turismo-2027/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       }
     ],
     "vale_ribeira": [
+      {
+        "titulo": "CadMinério supera 550 certificados e amplia adesão de empresas - Semil",
+        "fonte": "Semil",
+        "data": "29/12/2026",
+        "url": "https://semil.sp.gov.br/2026/12/cadminerio-supera-550-certificados-e-amplia-adesao-de-empresas-a-regulacao-da-mineracao-paulista/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Mercado"
+      },
       {
         "titulo": "Vinte anos de restauração: o desafio agora é transformar experiências em mudanças duradouras - Envolverde",
         "fonte": "Envolverde",
@@ -68,6 +77,15 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Ambiental"
+      },
+      {
+        "titulo": "Prefeitura de Registro garante títulos de propriedade a mais de mil imóveis em 2026 - BS9",
+        "fonte": "BS9",
+        "data": "26/12/2026",
+        "url": "https://www.bs9.com.br/vale-do-ribeira/2026/12/26/prefeitura-de-registro-garante-titulos-de-propriedade-a-mais-de-mil-imoveis-em-2026.html",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
       },
       {
         "titulo": "Registro encerra 2026 com a entrega de 1.028 títulos de propriedade em oito localidades do município - Portalribeira",
@@ -95,27 +113,54 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "Registro terá cronograma especial para coleta de materiais recicláveis durante as festas de fim de ano - Portalribeira",
-        "fonte": "Portalribeira",
-        "data": "22/12/2026",
-        "url": "https://portalribeira.com.br/noticia/61976/registro-tera-cronograma-especial-para-coleta-de-materiais-reciclaveis-durante-as-festas-de-fim-de-ano",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "Casos de Covid-19 triplicam em um mês e Prefeitura reforça alerta sobre prevenção durante as festas de fim de ano - Portalribeira",
-        "fonte": "Portalribeira",
-        "data": "22/12/2026",
-        "url": "https://portalribeira.com.br/noticia/61975/casos-de-covid-19-triplicam-em-um-mes-e-prefeitura-reforca-alerta-sobre-prevencao-durante-as-festas-de-fim-de-ano",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
       }
     ],
     "mata": [
+      {
+        "titulo": "Programa Arboretum celebra 15 anos de ciência e restauração florestal em encontro na Base Florestal - SulBahiaNews",
+        "fonte": "SulBahiaNews",
+        "data": "29/12/2026",
+        "url": "https://www.sulbahianews.com.br/programa-arboretum-celebra-15-anos-de-ciencia-e-restauracao-florestal-em-encontro-na-base-florestal/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
+      {
+        "titulo": "Produção de cacau ganha escala no oeste da Bahia com projeto agroflorestal de R$214 milhões - Jornal da Mídia",
+        "fonte": "Jornal da Mídia",
+        "data": "29/12/2026",
+        "url": "https://www.jornaldamidia.com.br/2026/12/29/producao-de-cacau-ganha-escala-no-oeste-da-bahia-com-projeto-agroflorestal-de-r-214-milhoes/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
+      {
+        "titulo": "BNDES aprova R$ 198 milhões para produção sustentável de cacau - www.guairanews.com",
+        "fonte": "www.guairanews.com",
+        "data": "29/12/2026",
+        "url": "https://www.guairanews.com/2026/12/29/bndes-financiamento-schmidt-cacau-agroflorestas-bahia/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
+      {
+        "titulo": "Especialistas fazem retrospectiva ambiental de 2026 - CicloVivo",
+        "fonte": "CicloVivo",
+        "data": "28/12/2026",
+        "url": "https://ciclovivo.com.br/planeta/meio-ambiente/especialistas-fazem-retrospectiva-ambiental-de-2026/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
+      {
+        "titulo": "Monitoramento de 40 anos aponta efeitos do clima em árvores da Mata Atlântica - Agência Sertão",
+        "fonte": "Agência Sertão",
+        "data": "28/12/2026",
+        "url": "https://agenciasertao.com/educacao/noticias/monitoramento-de-40-anos-aponta-efeitos-do-clima-em-arvores-da-mata-atlantica/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
       {
         "titulo": "Finaclima-SP encerra primeiro ciclo com cerca de R$20 milhões captados - Semil",
         "fonte": "Semil",
@@ -124,51 +169,6 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "Projeto conecta áreas de conservação na Amazônia e em outros biomas - A Crítica",
-        "fonte": "A Crítica",
-        "data": "27/12/2026",
-        "url": "https://www.acritica.com/amazonia/projeto-conecta-areas-de-conservacao-na-amazonia-e-em-outros-biomas/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Ambiental"
-      },
-      {
-        "titulo": "Projeto conecta áreas privadas para recuperar três biomas brasileiros - Portal Você Online",
-        "fonte": "Portal Você Online",
-        "data": "25/12/2026",
-        "url": "https://portalvoce.com/projeto-conecta-areas-privadas-para-recuperar-tres-biomas-brasileiros/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "Fucam doa mil mudas nativas para recuperação de área degradada em Juvenília - Agência Minas",
-        "fonte": "Agência Minas",
-        "data": "24/12/2026",
-        "url": "https://www.agenciaminas.mg.gov.br/noticia/fucam-doa-mil-mudas-nativas-para-recuperacao-de-area-degradada-em-juvenilia",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "São Paulo aumenta área verde para reparação de danos ambientais - Semil",
-        "fonte": "Semil",
-        "data": "22/12/2026",
-        "url": "https://semil.sp.gov.br/2026/12/sao-paulo-aumenta-area-verde-para-reparacao-de-danos-ambientais-em-mais-de-tres-vezes-desde-2023/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação - Portal do Lobão",
-        "fonte": "Portal do Lobão",
-        "data": "22/12/2026",
-        "url": "https://portaldolobao.com.br/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Regulatório"
       }
     ],
     "carbono": [
@@ -218,16 +218,26 @@
         "impacto": "Ambiental"
       },
       {
-        "titulo": "Antena 10 FM - Antena 10 FM",
-        "fonte": "Antena 10 FM",
-        "data": "26/12/2026",
-        "url": "https://www.antena10fm.com.br/noticiaatual/geral_projeto-de-r-170-milhoes-preve-recuperar-area-de-mata-atlantica-equivalente-a-28-mil-campos-de-futebol-no-interior-de-sp",
+        "titulo": "Lei do carbono completa dois anos com regras pendentes - Terra",
+        "fonte": "Terra",
+        "data": "24/12/2026",
+        "url": "https://www.terra.com.br/noticias/lei-do-carbono-completa-dois-anos-com-regras-pendentes,1a7c6f91c65aebc7bf171dd794244ee6fzoq4t4v.html",
         "categoria": "Notícia",
         "url_tipo": "original",
-        "impacto": "Contexto"
+        "impacto": "Regulatório"
       }
     ],
     "eventos": [
+      {
+        "titulo": "CONAER – Congresso Aeromédico Brasileiro 2027 – 23 a 25 de junho de 2027 em Belo Horizonte (MG) - Portal Radar",
+        "fonte": "Portal Radar",
+        "data": "10/12/2026",
+        "url": "https://portalradar.com.br/agenda/conaer-congresso-aeromedico-brasileiro-2027/",
+        "categoria": "Notícia",
+        "data_evento": "25/06/2027",
+        "url_tipo": "original",
+        "impacto": "Oportunidade"
+      },
       {
         "titulo": "Macaé Energy 2027 será de 16 a 18 de março no Centro de Convenções de Macaé - ABIH-RJ",
         "fonte": "ABIH-RJ",
@@ -267,19 +277,19 @@
         "empresa": "Banco BV / Banco Votorantim",
         "noticias": [
           {
-            "titulo": "Qual o melhor banco para abrir conta em 2027? Lista Completa - Mobills",
-            "fonte": "Mobills",
-            "data": "21/12/2026",
-            "url": "https://www.mobills.com.br/blog/bancos/melhores-bancos-para-abrir-conta/",
+            "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência da instituição - Jovem Pan",
+            "fonte": "Jovem Pan",
+            "data": "29/12/2026",
+            "url": "https://jovempan.com.br/economia/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-a-presidencia-da-instituicao/",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "TST decide que PLR do Banco Votorantim possui natureza indenizatória - JOTA Info",
-            "fonte": "JOTA Info",
-            "data": "12/12/2026",
-            "url": "https://www.jota.info/trabalho/tst-decide-que-plr-do-banco-votorantim-possui-natureza-indenizatoria",
+            "titulo": "Qual o melhor banco para abrir conta em 2027? Lista Completa - Mobills",
+            "fonte": "Mobills",
+            "data": "21/12/2026",
+            "url": "https://www.mobills.com.br/blog/bancos/melhores-bancos-para-abrir-conta/",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -313,19 +323,19 @@
         "empresa": "Auren Energia",
         "noticias": [
           {
-            "titulo": "ISA Energia (ISAE4) ou CPFL Energia (CPFE3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
-            "fonte": "ativovirtual.com.br",
+            "titulo": "Retrospectiva 2026: Brasil lidera grandes contratos de energia para data centers - BNamericas",
+            "fonte": "BNamericas",
             "data": "29/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/cpfl-energia-cpfe3-ou-isa-energia-isae4-dividendos-12-meses",
+            "url": "https://www.bnamericas.com/pt/feature/retrospectiva-2026-brasil-lidera-grandes-contratos-de-energia-para-data-centers",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "ISA Energia (ISAE4) ou Axia Energia (AXIA3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
+            "titulo": "Fato relevante Raízen Energia: por que as projeções não serão mais revisadas - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
             "data": "29/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/axia-energia-axia3-ou-isa-energia-isae4-dividendos-12-meses",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-raizen-energia-por-que-as-projecoes-nao-serao-mais-revisadas",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -350,6 +360,29 @@
             "data": "29/12/2026",
             "url": "https://www.odemocrata.com.br/operacao-ano-novo-deve-levar-149-milhao-de-veiculos-as-rodovias-da-motiva-sorocabana/",
             "categoria": "Motiva",
+            "url_tipo": "original",
+            "impacto": "Contexto"
+          }
+        ]
+      },
+      {
+        "empresa": "Hypera Pharma / Hypera S.A.",
+        "noticias": [
+          {
+            "titulo": "Hypera (HYPE3) aprova R$ 185,2 milhões em JCP e prepara pagamento de R$ 740 milhões - Gazeta Mercantil",
+            "fonte": "Gazeta Mercantil",
+            "data": "29/12/2026",
+            "url": "https://gazetamercantil.com/hypera-hype3-jcp-proventos-dezembro-2026",
+            "categoria": "Hypera Pharma / Hypera S.A.",
+            "url_tipo": "original",
+            "impacto": "Contexto"
+          },
+          {
+            "titulo": "Presidente eleito do Corinthians confirma reunião com a Hypera Pharma e a oferta de R$ 680 milhões - Meu Timão",
+            "fonte": "Meu Timão",
+            "data": "21/12/2026",
+            "url": "https://www.meutimao.com.br/noticias-do-corinthians/546438/presidente-eleito-do-corinthians-confirma-reuniao-com-a-hypera-pharma-e-a-oferta-de-r-680-milhoes",
+            "categoria": "Hypera Pharma / Hypera S.A.",
             "url_tipo": "original",
             "impacto": "Contexto"
           }
@@ -402,6 +435,20 @@
         ]
       },
       {
+        "empresa": "Enercan / Campos Novos Energia",
+        "noticias": [
+          {
+            "titulo": "Ponte de acesso à Enercan e ao Assentamento Vitória recebe obras em Campos Novos - Éder Luiz Notícias",
+            "fonte": "Éder Luiz Notícias",
+            "data": "17/12/2026",
+            "url": "https://ederluiz.com.vc/noticia/ponte-de-acesso-a-enercan-e-ao-assentamento-vitoria-recebe-obras-em-campos-novos/",
+            "categoria": "Enercan / Campos Novos Energia",
+            "url_tipo": "original",
+            "impacto": "Contexto"
+          }
+        ]
+      },
+      {
         "empresa": "Juntos Somos Mais",
         "noticias": [
           {
@@ -448,38 +495,31 @@
     "vale_ribeira": 6,
     "mata": 6,
     "carbono": 6,
-    "eventos": 1
+    "eventos": 2
   },
   "fresh_news_counts": {
     "turismo": 6,
     "vale_ribeira": 6,
     "mata": 6,
     "carbono": 6,
-    "eventos": 1
+    "eventos": 2
   },
   "stale_sections": [],
   "section_generated_at": {
-    "turismo": "2026-12-29T12:22:15-03:00",
-    "vale_ribeira": "2026-12-29T12:22:15-03:00",
-    "mata": "2026-12-29T12:22:15-03:00",
-    "carbono": "2026-12-29T12:22:15-03:00",
-    "eventos": "2026-12-29T12:22:15-03:00",
-    "votorantim": "2026-12-29T12:22:15-03:00"
+    "turismo": "2026-12-30T08:56:24-03:00",
+    "vale_ribeira": "2026-12-30T08:56:24-03:00",
+    "mata": "2026-12-30T08:56:24-03:00",
+    "carbono": "2026-12-30T08:56:24-03:00",
+    "eventos": "2026-12-30T08:56:24-03:00",
+    "votorantim": "2026-12-30T08:56:24-03:00"
   },
   "collection_stats": {
     "queries_total": 87,
-    "queries_ok": 78,
-    "queries_failed": 9,
+    "queries_ok": 85,
+    "queries_failed": 2,
     "failed_queries": [
-      "turismo: Embratur turismo internacional Brasil dados visitantes destinos 2026",
-      "turismo: ABETA turismo de aventura ecoturismo Brasil parques natureza",
-      "vale_ribeira: Registro SP notícias economia infraestrutura cultura Vale do Ribeira",
-      "mata: Mata Atlântica notícias conservação biodiversidade restauração florestal Brasil",
-      "mata: Fundação SOS Mata Atlântica dados desmatamento restauração monitoramento",
-      "votorantim: \"Hypera Pharma\"",
-      "votorantim: \"Janssen Capital\" Votorantim",
-      "votorantim: \"Cementos Especiales de las Islas\"",
-      "votorantim: \"Enercan\" \"Campos Novos\""
+      "turismo: notícias turismo Brasil hotelaria hospedagem ocupação hoteleira viagens",
+      "carbono: mercado de carbono Brasil créditos carbono SBCE regulamentação 2026"
     ]
   }
 }
