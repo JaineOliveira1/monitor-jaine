@@ -1,65 +1,74 @@
 {
-  "generated_at": "2026-12-30T08:56:24-03:00",
-  "generated_label": "30/12/2026 às 08:56",
+  "generated_at": "2026-12-31T09:24:28-03:00",
+  "generated_label": "31/12/2026 às 09:24",
   "timezone": "America/Sao_Paulo",
   "news": {
     "turismo": [
       {
-        "titulo": "Ranking mundial de turismo de aventura destaca três destinos brasileiros para 2027 - Conexão Tocantins",
-        "fonte": "Conexão Tocantins",
-        "data": "29/12/2026",
-        "url": "https://www.conexaoto.com.br/2026/12/29/ranking-mundial-de-turismo-de-aventura-destaca-tres-destinos-brasileiros-para-2027",
+        "titulo": "Suites de milhares de euros, piscinas infinitas e jardins suspensos: entre no luxuoso hotel onde Cristina Ferreira termina 2026 - TVI",
+        "fonte": "TVI",
+        "data": "31/12/2026",
+        "url": "https://tvi.iol.pt/vmais/cristina-ferreira/rosewood-sao-paulo/suites-de-milhares-de-euros-piscinas-infinitas-e-jardins-suspensos-entre-no-luxuoso-hotel-onde-cristina-ferreira-termina-2026",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Turismo de negócios pode fechar 2026 com R$ 15 bilhões - Governo de Goiás",
-        "fonte": "Governo de Goiás",
-        "data": "29/12/2026",
-        "url": "https://goias.gov.br/turismo/turismo-de-negocios-pode-fechar-2026-com-r-15-bilhoes/",
+        "titulo": "Victor Oliva | O que faz um grande Réveillon ser um bom negócio? - Poder360",
+        "fonte": "Poder360",
+        "data": "31/12/2026",
+        "url": "https://www.poder360.com.br/opiniao/o-que-faz-um-grande-reveillon-ser-um-bom-negocio/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
+      {
+        "titulo": "Réveillon movimenta bilhões e transforma turismo em negócio no Nordeste - Paraíba Business",
+        "fonte": "Paraíba Business",
+        "data": "31/12/2026",
+        "url": "https://paraibabusiness.com.br/reveillon-movimenta-bilhoes-e-transforma-turismo-em-negocio-no-nordeste/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Brasil conquista turistas estrangeiros e 72% pretendem voltar ao país - Diário do Turismo",
-        "fonte": "Diário do Turismo",
-        "data": "29/12/2026",
-        "url": "https://diariodoturismo.com.br/brasil-conquista-turistas-estrangeiros-e-72-pretendem-voltar-ao-pais/",
+        "titulo": "Desbloquear recursos e aumentar a atratividade dos destinos. - Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "31/12/2026",
+        "url": "https://www.vietnam.vn/pt/khoi-thong-nguon-luc-gia-tang-suc-hut-diem-den",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Turismo brasileiro quer ampliar gasto e permanência de estrangeiros e atrair voos diretos fora do eixo Rio–São Paulo - Money Report",
-        "fonte": "Money Report",
-        "data": "29/12/2026",
-        "url": "https://www.moneyreport.com.br/economia/turismo-brasileiro-quer-ampliar-gasto-e-permanencia-de-estrangeiros-e-atrair-voos-diretos-fora-do-eixo-rio-sao-paulo/",
+        "titulo": "VERÃO: 59 milhões de brasileiros vão viajar na época mais quente do ano, mostra pesquisa Ministério do Turismo - www.gov.br",
+        "fonte": "www.gov.br",
+        "data": "30/12/2026",
+        "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/verao-59-milhoes-de-brasileiros-vao-viajar-na-epoca-mais-quente-do-ano-mostra-pesquisa-ministerio-do-turismo?utm=firebase&utm_content_medium=163744275564_detranmg.net.br&utm_mv=utm_mv&utm_source_=utm_source_&utm_track=Z2lhY29tby5kZWdhbmlAc2FuYXIuY29t",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Impacto de R$ 8,8 bilhões da Copa Feminina e mercados de longa distância pautam estratégia da Embratur para 2027 - Embratur",
-        "fonte": "Embratur",
-        "data": "29/12/2026",
-        "url": "https://embratur.com.br/noticias/impacto-de-r-8-8-bilhoes-da-copa-feminina-e-mercados-de-longa-distancia-pautam-estrategia-da-embratur-para-2027",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Mercado"
-      },
-      {
-        "titulo": "Embratur projeta impacto de R$ 8,8 bilhões da Copa Feminina no turismo em 2027 - Brasilturis",
-        "fonte": "Brasilturis",
-        "data": "29/12/2026",
-        "url": "https://brasilturis.com.br/2026/12/29/embratur-impacto-copa-feminina-turismo-2027/",
+        "titulo": "Ana Vieira: turismo, desenvolvimento e novos horizontes para Lages em 2027 - Top Society - Karla Cruz",
+        "fonte": "Top Society - Karla Cruz",
+        "data": "30/12/2026",
+        "url": "https://topsociety.com.br/ana-vieira-turismo-desenvolvimento-e-novos-horizontes-para-lages-em-2027/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       }
     ],
     "vale_ribeira": [
+      {
+        "titulo": "Onda de calor aumenta consumo de água e leva Sabesp a reforçar operação durante o Réveillon em São Paulo - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "30/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61986/onda-de-calor-aumenta-consumo-de-agua-e-leva-sabesp-a-reforcar-operacao-durante-o-reveillon-em-sao-paulo",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
       {
         "titulo": "CadMinério supera 550 certificados e amplia adesão de empresas - Semil",
         "fonte": "Semil",
@@ -104,18 +113,36 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "Escolinha de futebol de Registro conquista quatro títulos em campeonato estadual e garante vaga na fase estadual - Portalribeira",
-        "fonte": "Portalribeira",
-        "data": "22/12/2026",
-        "url": "https://portalribeira.com.br/noticia/61977/escolinha-de-futebol-de-registro-conquista-quatro-titulos-em-campeonato-estadual-e-garante-vaga-na-fase-estadual",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
       }
     ],
     "mata": [
+      {
+        "titulo": "Antas percorrem 1,5 mil quilômetros do PR ao Rio para repovoar a Mata Atlântica após 100 anos - aRede - aRede",
+        "fonte": "aRede",
+        "data": "30/12/2026",
+        "url": "https://arede.info/cotidiano/702211/antas-percorrem-15-mil-quilometros-do-pr-ao-rio-para-repovoar-a-mata-atlantica-apos-100-anos",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
+      {
+        "titulo": "Organização ambiental criada em 1986 no Brasil mobiliza voluntários e já ajudou a plantar milhões de árvores na Mata Atlântica - Midiamax",
+        "fonte": "Midiamax",
+        "data": "30/12/2026",
+        "url": "https://midiamax.com.br/trends/2026/12/30/organizacao-ambiental-criada-em-1986-no-brasil-mobiliza-voluntarios-e-ja-ajudou-a-plantar-milhoes-de-arvores-na-mata-atlantica/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
+      {
+        "titulo": "“Mão-pelada” reabilitado no Cetras de Registro é reinserido na natureza - Semil",
+        "fonte": "Semil",
+        "data": "30/12/2026",
+        "url": "https://semil.sp.gov.br/2026/12/jovem-mao-pelada-reabilitado-no-cetras-de-registro-e-reinserido-em-seu-habitat-natural/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
       {
         "titulo": "Programa Arboretum celebra 15 anos de ciência e restauração florestal em encontro na Base Florestal - SulBahiaNews",
         "fonte": "SulBahiaNews",
@@ -135,15 +162,6 @@
         "impacto": "Ambiental"
       },
       {
-        "titulo": "BNDES aprova R$ 198 milhões para produção sustentável de cacau - www.guairanews.com",
-        "fonte": "www.guairanews.com",
-        "data": "29/12/2026",
-        "url": "https://www.guairanews.com/2026/12/29/bndes-financiamento-schmidt-cacau-agroflorestas-bahia/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
         "titulo": "Especialistas fazem retrospectiva ambiental de 2026 - CicloVivo",
         "fonte": "CicloVivo",
         "data": "28/12/2026",
@@ -151,34 +169,34 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "Monitoramento de 40 anos aponta efeitos do clima em árvores da Mata Atlântica - Agência Sertão",
-        "fonte": "Agência Sertão",
-        "data": "28/12/2026",
-        "url": "https://agenciasertao.com/educacao/noticias/monitoramento-de-40-anos-aponta-efeitos-do-clima-em-arvores-da-mata-atlantica/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Ambiental"
-      },
-      {
-        "titulo": "Finaclima-SP encerra primeiro ciclo com cerca de R$20 milhões captados - Semil",
-        "fonte": "Semil",
-        "data": "27/12/2026",
-        "url": "https://semil.sp.gov.br/2026/12/finaclima-sp-encerra-primeiro-ciclo-com-cerca-de-r20-milhoes-captados-e-inicia-a-restauracao-ecologica-de-110-hectares/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
       }
     ],
     "carbono": [
       {
+        "titulo": "Brasil busca operacionalizar mercado regulado de carbono criado em 2024 - Revista LIDE",
+        "fonte": "Revista LIDE",
+        "data": "31/12/2026",
+        "url": "https://www.noticias.lide.com.br/noticias-lide/setores-produtivos/brasil-busca-operacionalizar-mercado-regulado-de-carbono-criado-em-2024",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Mercado"
+      },
+      {
+        "titulo": "ESG em 2027: 10 Razões Que Sustentam uma Visão Otimista - Forbes Brasil",
+        "fonte": "Forbes Brasil",
+        "data": "31/12/2026",
+        "url": "https://forbes.com.br/forbes-esg/2026/12/esg-em-2027-10-razoes-que-sustentam-uma-visao-otimista-para-o-ano/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
+      {
         "titulo": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística - Exame",
         "fonte": "Exame",
         "data": "28/12/2026",
-        "url": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzRuSWM2NzkwR0ZHbUpheFh5SUZVQlI5ak1kaXVSaUhWaVhtQWpTNWtVSEtUUkNMZDZzNEwtTlNNcXdOTmV1SDg0SmJTa0RzalYtV0hXODVsVjJlTjhtcVRsQVJCczZ5cy0zSzdyUGMzdGhlOTRtcU5FVVJ5MldHcUlWZktvSDgxZGFqS0l1VWRBOVJmQzFrN1EyYTVMMExIZzBWTVBkX3Q?oc=5",
         "categoria": "Notícia",
-        "url_tipo": "original",
+        "url_tipo": "google_news_fallback",
         "impacto": "Mercado"
       },
       {
@@ -191,40 +209,22 @@
         "impacto": "Mercado"
       },
       {
-        "titulo": "Trabuco mantém comando da Secretaria do Mercado de Carbono | Café com ESG, 24/12 - XP Investimentos",
-        "fonte": "XP Investimentos",
-        "data": "28/12/2026",
-        "url": "https://conteudos.xpi.com.br/esg/trabuco-mantem-comando-da-secretaria-do-mercado-de-carbono-cafe-com-esg-24-12/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Mercado"
-      },
-      {
         "titulo": "Ações que transformam · balanço da SBIO · v7 - www.gov.br",
         "fonte": "www.gov.br",
         "data": "27/12/2026",
-        "url": "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/biodiversidade-e-biomas/balanco-sbio-de-2023-para-2030.pdf",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjk5OHJ5U2VvNFpvZkVlT1otNjBBenpEWmo3NFdHVnZqTEVrcmtnWDVBTTZxVTluT0d3cElLdDJKdTlCTjh2Vk42MFNKRzliS2htTjNlVmxqcmVKNkhfSGZ1Y19OZWM3R0NtNWVucmxfRk92b0ZwRzQ4UWdPWUlOakxsbF9MaklvLW9Jc28wNVo5WDRqbk0zUV80TVl1VHpNaXRJazNiUVlKdUoyMnZHTTRocFlKc2FVejZGbg?oc=5",
         "categoria": "Notícia",
-        "url_tipo": "original",
+        "url_tipo": "google_news_fallback",
         "impacto": "Contexto"
       },
       {
         "titulo": "Projeto de R$ 170 milhões prevê restaurar 2 mil hectares de Mata Atlântica no Pontal do Paranapanema - Diário de Prudente",
         "fonte": "Diário de Prudente",
         "data": "26/12/2026",
-        "url": "https://www.diariodeprudente.com/projeto-de-r-170-milhoes-preve-restaurar-2-mil-hectares-de-mata-atlantica-no-pontal-do-paranapanema/",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHJ3bWFGRzFkY2tuNlZmYjlkemd0dGtHMlU1bUYwZjRHZU1vMFd4eFBXZ2Z1X1I0UVhPWS1tdm9PQUo2dEdwbzVWSTJkTEc4X1c0dmJOczhJZTZPTS1MX1kyREMwdXpXdnliWGtZSVkyVjV4a19naXY0Z2tPTmN4RTJKLV83dVNpWm5ZUGZHVWJfZGc5c2NXNFZRcTVIU0dEVkdxcTJ5T3JPc1c2Ql82OVhhLTFlQ0tCWS11SnNVV1VETGtyQmY2c3AzQ0phUQ?oc=5",
         "categoria": "Notícia",
-        "url_tipo": "original",
+        "url_tipo": "google_news_fallback",
         "impacto": "Ambiental"
-      },
-      {
-        "titulo": "Lei do carbono completa dois anos com regras pendentes - Terra",
-        "fonte": "Terra",
-        "data": "24/12/2026",
-        "url": "https://www.terra.com.br/noticias/lei-do-carbono-completa-dois-anos-com-regras-pendentes,1a7c6f91c65aebc7bf171dd794244ee6fzoq4t4v.html",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Regulatório"
       }
     ],
     "eventos": [
@@ -232,9 +232,19 @@
         "titulo": "CONAER – Congresso Aeromédico Brasileiro 2027 – 23 a 25 de junho de 2027 em Belo Horizonte (MG) - Portal Radar",
         "fonte": "Portal Radar",
         "data": "10/12/2026",
-        "url": "https://portalradar.com.br/agenda/conaer-congresso-aeromedico-brasileiro-2027/",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVNrZ05LSHZtRS05ZVRaanBkYkpWTURLcjZmMVJhQzNyb0pORlluanZlaEhxRWVaTFc2TTh6bkpfQi12MDVhUXV2Z1RJX0o4dGFDUkFaM19fX1NCSDIyZ1d4UUNmZGFIUnVqWnNkRzVtb09rQldTaTRhWnNHc3U3c2dvTy0?oc=5",
         "categoria": "Notícia",
         "data_evento": "25/06/2027",
+        "url_tipo": "google_news_fallback",
+        "impacto": "Oportunidade"
+      },
+      {
+        "titulo": "59º Congresso Anual SBOT 2027 – 10 a 12 de novembro de 2027 em São Paulo - Portal Radar",
+        "fonte": "Portal Radar",
+        "data": "10/12/2026",
+        "url": "https://portalradar.com.br/agenda/59-congresso-anual-sbot-2027/",
+        "categoria": "Notícia",
+        "data_evento": "12/11/2027",
         "url_tipo": "original",
         "impacto": "Oportunidade"
       },
@@ -254,19 +264,19 @@
         "empresa": "Votorantim Cimentos",
         "noticias": [
           {
-            "titulo": "Superintendência do Cade aprova, sem restrições, venda da CSN Cimentos - Brasil Mineral",
+            "titulo": "NEGÓCIOS | CSN vende participação na CSN Cimentos por R$ 5,7 bilhões em operação com fundo de investimento - Brasil Mineral",
             "fonte": "Brasil Mineral",
-            "data": "10/12/2026",
-            "url": "https://brasilmineral.com.br/noticias/superintendencia-do-cade-aprova-sem-restricoes-venda-da-csn-cimentos",
+            "data": "30/12/2026",
+            "url": "https://brasilmineral.com.br/noticias/csn-vende-participacao-na-csn-cimentos-por-r-57-bilhoes-em-operacao-com-fundo-de-investimento",
             "categoria": "Votorantim Cimentos",
             "url_tipo": "original",
-            "impacto": "Contexto"
+            "impacto": "Mercado"
           },
           {
-            "titulo": "Incêndio atinge unidade da Votorantim Cimentos e provoca fumaça preta em Itaperuçu - aRede - aRede",
-            "fonte": "aRede",
-            "data": "01/12/2026",
-            "url": "https://arede.info/cotidiano/696728/incendio-atinge-unidade-da-votorantim-cimentos-e-provoca-fumaca-preta-em-itaperucu",
+            "titulo": "A CSN chegou a um acordo para antecipar os recebíveis da venda da CSN Cimentos à Huaxin, livrando-se do risco de recuperação extrajudicial por ora. Bancos e a própria compradora chinesa vão antecipar à companhia um total de R$ 6,66 bilhões, que en - Instagram",
+            "fonte": "Instagram",
+            "data": "30/12/2026",
+            "url": "https://www.instagram.com/p/Dhko88YBezz/",
             "categoria": "Votorantim Cimentos",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -300,10 +310,10 @@
         "empresa": "Citrosuco",
         "noticias": [
           {
-            "titulo": "Citrosuco vence Prêmio RH do Ano 2026 com programa focado em agricultura regenerativa - Brasil Inovador",
+            "titulo": "Citrosuco conquista Prêmio RH do Ano 2026 com programa focado em agricultura regenerativa - Brasil Inovador",
             "fonte": "Brasil Inovador",
             "data": "27/12/2026",
-            "url": "https://brasilinovador.com.br/citrosuco-vence-premio-rh-do-ano-2026-com-programa-focado-em-agricultura-regenerativa/",
+            "url": "https://brasilinovador.com.br/citrosuco-conquista-premio-rh-do-ano-2026-com-programa-focado-em-agricultura-regenerativa/",
             "categoria": "Citrosuco",
             "url_tipo": "original",
             "impacto": "Oportunidade"
@@ -323,19 +333,19 @@
         "empresa": "Auren Energia",
         "noticias": [
           {
-            "titulo": "Retrospectiva 2026: Brasil lidera grandes contratos de energia para data centers - BNamericas",
-            "fonte": "BNamericas",
-            "data": "29/12/2026",
-            "url": "https://www.bnamericas.com/pt/feature/retrospectiva-2026-brasil-lidera-grandes-contratos-de-energia-para-data-centers",
+            "titulo": "Raízen Energia (RESA) corta dívida a R$ 13,4 bi e obtém nota B3 da Moody's - ativovirtual.com.br",
+            "fonte": "ativovirtual.com.br",
+            "data": "30/12/2026",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-resa-corta-divida-a-r-134-bi-e-obtem-nota-b3-da-moodys",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Fato relevante Raízen Energia: por que as projeções não serão mais revisadas - ativovirtual.com.br",
+            "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
-            "data": "29/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-raizen-energia-por-que-as-projecoes-nao-serao-mais-revisadas",
+            "data": "30/12/2026",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -346,19 +356,19 @@
         "empresa": "Motiva",
         "noticias": [
           {
-            "titulo": "Cade analisa consórcio de geração solar envolvendo Motiva, operadora de metrôs, trens e VLT - Diário do Transporte",
-            "fonte": "Diário do Transporte",
-            "data": "29/12/2026",
-            "url": "https://diariodotransporte.com.br/2026/12/29/cade-analisa-consorcio-de-geracao-solar-envolvendo-motiva-operadora-de-metros-trens-e-vlt/",
+            "titulo": "Motiva Sorocabana prevê tráfego intenso nas rodovias no Ano Novo - Portal Sorocaba.com",
+            "fonte": "Portal Sorocaba.com",
+            "data": "31/12/2026",
+            "url": "https://sorocaba.com.br/sorocaba-hoje/motiva-sorocabana-preve-trafego-intenso-nas-rodovias-no-ano-novo",
             "categoria": "Motiva",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Operação Ano Novo deve levar 1,49 milhão de veículos às rodovias da Motiva Sorocabana - Jornal O Democrata",
-            "fonte": "Jornal O Democrata",
-            "data": "29/12/2026",
-            "url": "https://www.odemocrata.com.br/operacao-ano-novo-deve-levar-149-milhao-de-veiculos-as-rodovias-da-motiva-sorocabana/",
+            "titulo": "Fato relevante Motiva (MOTV3): aditivo amplia BR-101 e adiciona praça de pedágio - ativovirtual.com.br",
+            "fonte": "ativovirtual.com.br",
+            "data": "30/12/2026",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-motiva-motv3-aditivo-amplia-br-101-e-adiciona-praca-de-pedagio",
             "categoria": "Motiva",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -372,9 +382,9 @@
             "titulo": "Hypera (HYPE3) aprova R$ 185,2 milhões em JCP e prepara pagamento de R$ 740 milhões - Gazeta Mercantil",
             "fonte": "Gazeta Mercantil",
             "data": "29/12/2026",
-            "url": "https://gazetamercantil.com/hypera-hype3-jcp-proventos-dezembro-2026",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RVUk5VG5haUZFbk51VE50X1dqT2ZGQ3FGM2FZME9YaWZLOW5KbElvYVRNVG1qTXBqaGJkSl9idzZWQ2Y0RlI0WVhENkZ3THlRQkhrU1N3dHBaMjB3SFpwSlloMmFyZTBjbzBTZkI0T3dRd25SdF80?oc=5",
             "categoria": "Hypera Pharma / Hypera S.A.",
-            "url_tipo": "original",
+            "url_tipo": "google_news_fallback",
             "impacto": "Contexto"
           },
           {
@@ -392,15 +402,6 @@
         "empresa": "CBA / Companhia Brasileira de Alumínio",
         "noticias": [
           {
-            "titulo": "Cotação CBA (Companhia Brasileira de Alumínio) (CBAV3) hoje: veja preços, gráficos e notícias em Tempo Real - Money Times",
-            "fonte": "Money Times",
-            "data": "23/12/2026",
-            "url": "https://www.moneytimes.com.br/cotacao/cbav3/",
-            "categoria": "CBA / Companhia Brasileira de Alumínio",
-            "url_tipo": "original",
-            "impacto": "Contexto"
-          },
-          {
             "titulo": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial - Estadão",
             "fonte": "Estadão",
             "data": "22/12/2026",
@@ -414,15 +415,6 @@
       {
         "empresa": "Nexa Resources",
         "noticias": [
-          {
-            "titulo": "Nexa avança na jornada de descarbonização com a chegada de carregadeiras subterrâneas - O Bom da Notícia",
-            "fonte": "O Bom da Notícia",
-            "data": "15/12/2026",
-            "url": "https://www.obomdanoticia.com.br/o-boom-da-noticia/nexa-avanca-na-jornada-de-descarbonizacao-com-a-chegada-de-carregadeiras-subterraneas/246266",
-            "categoria": "Nexa Resources",
-            "url_tipo": "original",
-            "impacto": "Contexto"
-          },
           {
             "titulo": "Nexa apresenta Plano de Desenvolvimento Local de Vazante ao Conselho de Desenvolvimento Econômico - Rádio Montanheza",
             "fonte": "Rádio Montanheza",
@@ -452,19 +444,19 @@
         "empresa": "Juntos Somos Mais",
         "noticias": [
           {
-            "titulo": "Programação cultural e artística reúne comunidade no “Somos Todos Ilópolis” - Eco Regional",
-            "fonte": "Eco Regional",
-            "data": "22/12/2026",
-            "url": "https://ecoregional.com.br/municipios/ilopolis/programacao-cultural-e-artistica-reune-comunidade-no-somos-todos-ilopolis",
+            "titulo": "C.Vale registra mais de 41 mil participações em atividades de educação e desenvolvimento em 2026 - Portal Palotina",
+            "fonte": "Portal Palotina",
+            "data": "30/12/2026",
+            "url": "https://portalpalotina.com.br/noticias/agricultura-e-pecuaria/c-vale-registra-mais-de-41-mil-participacoes-em-atividades-de-educacao-e-desenvolvimento-em-2026/",
             "categoria": "Juntos Somos Mais",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "ShoppingSantaÚrsula recebe confraternização de jovens da Associação Juntos Somos Mais - A Tribuna Regional",
-            "fonte": "A Tribuna Regional",
-            "data": "10/12/2026",
-            "url": "https://atribunaregional.com.br/shoppingsantaursula-recebe-confraternizacao-de-jovens-da-associacao-juntos-somos-mais/",
+            "titulo": "Programação cultural e artística reúne comunidade no “Somos Todos Ilópolis” - Eco Regional",
+            "fonte": "Eco Regional",
+            "data": "22/12/2026",
+            "url": "https://ecoregional.com.br/municipios/ilopolis/programacao-cultural-e-artistica-reune-comunidade-no-somos-todos-ilopolis",
             "categoria": "Juntos Somos Mais",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -477,15 +469,15 @@
     {
       "moeda": "USD",
       "par": "USD/BRL",
-      "valor": 5.6804,
-      "data": "2026-12-29",
+      "valor": 5.6718,
+      "data": "2026-12-30",
       "fonte": "Frankfurter / Banco Central Europeu"
     },
     {
       "moeda": "EUR",
       "par": "EUR/BRL",
-      "valor": 6.0564,
-      "data": "2026-12-29",
+      "valor": 6.0104,
+      "data": "2026-12-30",
       "fonte": "Frankfurter / Banco Central Europeu"
     }
   ],
@@ -495,31 +487,28 @@
     "vale_ribeira": 6,
     "mata": 6,
     "carbono": 6,
-    "eventos": 2
+    "eventos": 3
   },
   "fresh_news_counts": {
     "turismo": 6,
     "vale_ribeira": 6,
     "mata": 6,
     "carbono": 6,
-    "eventos": 2
+    "eventos": 3
   },
   "stale_sections": [],
   "section_generated_at": {
-    "turismo": "2026-12-30T08:56:24-03:00",
-    "vale_ribeira": "2026-12-30T08:56:24-03:00",
-    "mata": "2026-12-30T08:56:24-03:00",
-    "carbono": "2026-12-30T08:56:24-03:00",
-    "eventos": "2026-12-30T08:56:24-03:00",
-    "votorantim": "2026-12-30T08:56:24-03:00"
+    "turismo": "2026-12-31T09:24:28-03:00",
+    "vale_ribeira": "2026-12-31T09:24:28-03:00",
+    "mata": "2026-12-31T09:24:28-03:00",
+    "carbono": "2026-12-31T09:24:28-03:00",
+    "eventos": "2026-12-31T09:24:28-03:00",
+    "votorantim": "2026-12-31T09:24:28-03:00"
   },
   "collection_stats": {
     "queries_total": 87,
-    "queries_ok": 85,
-    "queries_failed": 2,
-    "failed_queries": [
-      "turismo: notícias turismo Brasil hotelaria hospedagem ocupação hoteleira viagens",
-      "carbono: mercado de carbono Brasil créditos carbono SBCE regulamentação 2026"
-    ]
+    "queries_ok": 87,
+    "queries_failed": 0,
+    "failed_queries": []
   }
 }
