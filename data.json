@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-31T09:24:28-03:00",
-  "generated_label": "31/12/2026 às 09:24",
+  "generated_at": "2027-01-01T09:53:40-03:00",
+  "generated_label": "01/01/2027 às 09:53",
   "timezone": "America/Sao_Paulo",
   "news": {
     "turismo": [
       {
-        "titulo": "Suites de milhares de euros, piscinas infinitas e jardins suspensos: entre no luxuoso hotel onde Cristina Ferreira termina 2026 - TVI",
-        "fonte": "TVI",
-        "data": "31/12/2026",
-        "url": "https://tvi.iol.pt/vmais/cristina-ferreira/rosewood-sao-paulo/suites-de-milhares-de-euros-piscinas-infinitas-e-jardins-suspensos-entre-no-luxuoso-hotel-onde-cristina-ferreira-termina-2026",
+        "titulo": "Turismo em Sergipe: hotel projeta 90% de ocupação no Réveillon - Imprensa 24h",
+        "fonte": "Imprensa 24h",
+        "data": "01/01/2027",
+        "url": "https://imprensa24h.com.br/turismo-sergipe-hotel-90-por-cento-reveillon-janeiro-2027/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "Victor Oliva | O que faz um grande Réveillon ser um bom negócio? - Poder360",
-        "fonte": "Poder360",
-        "data": "31/12/2026",
-        "url": "https://www.poder360.com.br/opiniao/o-que-faz-um-grande-reveillon-ser-um-bom-negocio/",
+        "titulo": "Novembro registra maior intenção de viagem do ano - www.gov.br",
+        "fonte": "www.gov.br",
+        "data": "01/01/2027",
+        "url": "https://www.gov.br/turismo/pt-br/assuntos/ultimas-noticia/novembro-registra-maior-intencao-de-viagem-do-ano/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
       },
       {
-        "titulo": "Réveillon movimenta bilhões e transforma turismo em negócio no Nordeste - Paraíba Business",
-        "fonte": "Paraíba Business",
-        "data": "31/12/2026",
-        "url": "https://paraibabusiness.com.br/reveillon-movimenta-bilhoes-e-transforma-turismo-em-negocio-no-nordeste/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
-      },
-      {
-        "titulo": "Desbloquear recursos e aumentar a atratividade dos destinos. - Vietnam.vn",
+        "titulo": "O turismo estará em alta no dia de Ano Novo de 2027. - Vietnam.vn",
         "fonte": "Vietnam.vn",
+        "data": "01/01/2027",
+        "url": "https://www.vietnam.vn/pt/du-lich-soi-dong-trong-ngay-dau-nam-moi-2027",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Quang Tri dá início ao Ano Nacional do Turismo recebendo seu primeiro voo. - Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "01/01/2027",
+        "url": "https://www.vietnam.vn/pt/quang-tri-mo-dau-nam-du-lich-quoc-gia-khi-don-chuyen-bay-dau-tien",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Prefeitura de Penedo informa ocupação de 98% da rede hoteleira no Réveillon - Tribuna do Sertão",
+        "fonte": "Tribuna do Sertão",
         "data": "31/12/2026",
-        "url": "https://www.vietnam.vn/pt/khoi-thong-nguon-luc-gia-tang-suc-hut-diem-den",
+        "url": "https://www.tribunadosertao.com.br/economia/2026/12/31/1057382-prefeitura-de-penedo-informa-ocupacao-de-98-da-rede-hoteleira-no-reveillon",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
       },
       {
-        "titulo": "VERÃO: 59 milhões de brasileiros vão viajar na época mais quente do ano, mostra pesquisa Ministério do Turismo - www.gov.br",
-        "fonte": "www.gov.br",
-        "data": "30/12/2026",
-        "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/verao-59-milhoes-de-brasileiros-vao-viajar-na-epoca-mais-quente-do-ano-mostra-pesquisa-ministerio-do-turismo?utm=firebase&utm_content_medium=163744275564_detranmg.net.br&utm_mv=utm_mv&utm_source_=utm_source_&utm_track=Z2lhY29tby5kZWdhbmlAc2FuYXIuY29t",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
-      },
-      {
-        "titulo": "Ana Vieira: turismo, desenvolvimento e novos horizontes para Lages em 2027 - Top Society - Karla Cruz",
-        "fonte": "Top Society - Karla Cruz",
-        "data": "30/12/2026",
-        "url": "https://topsociety.com.br/ana-vieira-turismo-desenvolvimento-e-novos-horizontes-para-lages-em-2027/",
+        "titulo": "Bahia consolida protagonismo no turismo nacional com 52 meses consecutivos de crescimento - ba.gov.br",
+        "fonte": "ba.gov.br",
+        "data": "31/12/2026",
+        "url": "https://www.ba.gov.br/turismo/noticias/2026-12/6093/bahia-consolida-protagonismo-no-turismo-nacional-com-52-meses-consecutivos-de",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
@@ -68,15 +68,6 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "CadMinério supera 550 certificados e amplia adesão de empresas - Semil",
-        "fonte": "Semil",
-        "data": "29/12/2026",
-        "url": "https://semil.sp.gov.br/2026/12/cadminerio-supera-550-certificados-e-amplia-adesao-de-empresas-a-regulacao-da-mineracao-paulista/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Mercado"
       },
       {
         "titulo": "Vinte anos de restauração: o desafio agora é transformar experiências em mudanças duradouras - Envolverde",
@@ -113,6 +104,15 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
+      },
+      {
+        "titulo": "Casos de Covid-19 triplicam em um mês e Prefeitura reforça alerta sobre prevenção durante as festas de fim de ano - Portalribeira",
+        "fonte": "Portalribeira",
+        "data": "22/12/2026",
+        "url": "https://portalribeira.com.br/noticia/61975/casos-de-covid-19-triplicam-em-um-mes-e-prefeitura-reforca-alerta-sobre-prevencao-durante-as-festas-de-fim-de-ano",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
       }
     ],
     "mata": [
@@ -121,15 +121,6 @@
         "fonte": "aRede",
         "data": "30/12/2026",
         "url": "https://arede.info/cotidiano/702211/antas-percorrem-15-mil-quilometros-do-pr-ao-rio-para-repovoar-a-mata-atlantica-apos-100-anos",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Ambiental"
-      },
-      {
-        "titulo": "Organização ambiental criada em 1986 no Brasil mobiliza voluntários e já ajudou a plantar milhões de árvores na Mata Atlântica - Midiamax",
-        "fonte": "Midiamax",
-        "data": "30/12/2026",
-        "url": "https://midiamax.com.br/trends/2026/12/30/organizacao-ambiental-criada-em-1986-no-brasil-mobiliza-voluntarios-e-ja-ajudou-a-plantar-milhoes-de-arvores-na-mata-atlantica/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Ambiental"
@@ -169,17 +160,26 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
+      },
+      {
+        "titulo": "Monitoramento de 40 anos aponta efeitos do clima em árvores da Mata Atlântica - Agência Sertão",
+        "fonte": "Agência Sertão",
+        "data": "28/12/2026",
+        "url": "https://agenciasertao.com/educacao/noticias/monitoramento-de-40-anos-aponta-efeitos-do-clima-em-arvores-da-mata-atlantica/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
       }
     ],
     "carbono": [
       {
-        "titulo": "Brasil busca operacionalizar mercado regulado de carbono criado em 2024 - Revista LIDE",
-        "fonte": "Revista LIDE",
+        "titulo": "Newsletter mensal — Ed. 3 | Dezembro de 2026 - www.gov.br",
+        "fonte": "www.gov.br",
         "data": "31/12/2026",
-        "url": "https://www.noticias.lide.com.br/noticias-lide/setores-produtivos/brasil-busca-operacionalizar-mercado-regulado-de-carbono-criado-em-2024",
+        "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/publicacoes-e-eventos/arquivos/newsletter-dezembro.pdf",
         "categoria": "Notícia",
         "url_tipo": "original",
-        "impacto": "Mercado"
+        "impacto": "Contexto"
       },
       {
         "titulo": "ESG em 2027: 10 Razões Que Sustentam uma Visão Otimista - Forbes Brasil",
@@ -194,9 +194,9 @@
         "titulo": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística - Exame",
         "fonte": "Exame",
         "data": "28/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzRuSWM2NzkwR0ZHbUpheFh5SUZVQlI5ak1kaXVSaUhWaVhtQWpTNWtVSEtUUkNMZDZzNEwtTlNNcXdOTmV1SDg0SmJTa0RzalYtV0hXODVsVjJlTjhtcVRsQVJCczZ5cy0zSzdyUGMzdGhlOTRtcU5FVVJ5MldHcUlWZktvSDgxZGFqS0l1VWRBOVJmQzFrN1EyYTVMMExIZzBWTVBkX3Q?oc=5",
+        "url": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
         "categoria": "Notícia",
-        "url_tipo": "google_news_fallback",
+        "url_tipo": "original",
         "impacto": "Mercado"
       },
       {
@@ -212,18 +212,18 @@
         "titulo": "Ações que transformam · balanço da SBIO · v7 - www.gov.br",
         "fonte": "www.gov.br",
         "data": "27/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjk5OHJ5U2VvNFpvZkVlT1otNjBBenpEWmo3NFdHVnZqTEVrcmtnWDVBTTZxVTluT0d3cElLdDJKdTlCTjh2Vk42MFNKRzliS2htTjNlVmxqcmVKNkhfSGZ1Y19OZWM3R0NtNWVucmxfRk92b0ZwRzQ4UWdPWUlOakxsbF9MaklvLW9Jc28wNVo5WDRqbk0zUV80TVl1VHpNaXRJazNiUVlKdUoyMnZHTTRocFlKc2FVejZGbg?oc=5",
+        "url": "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/biodiversidade-e-biomas/balanco-sbio-de-2023-para-2030.pdf",
         "categoria": "Notícia",
-        "url_tipo": "google_news_fallback",
+        "url_tipo": "original",
         "impacto": "Contexto"
       },
       {
         "titulo": "Projeto de R$ 170 milhões prevê restaurar 2 mil hectares de Mata Atlântica no Pontal do Paranapanema - Diário de Prudente",
         "fonte": "Diário de Prudente",
         "data": "26/12/2026",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHJ3bWFGRzFkY2tuNlZmYjlkemd0dGtHMlU1bUYwZjRHZU1vMFd4eFBXZ2Z1X1I0UVhPWS1tdm9PQUo2dEdwbzVWSTJkTEc4X1c0dmJOczhJZTZPTS1MX1kyREMwdXpXdnliWGtZSVkyVjV4a19naXY0Z2tPTmN4RTJKLV83dVNpWm5ZUGZHVWJfZGc5c2NXNFZRcTVIU0dEVkdxcTJ5T3JPc1c2Ql82OVhhLTFlQ0tCWS11SnNVV1VETGtyQmY2c3AzQ0phUQ?oc=5",
+        "url": "https://www.diariodeprudente.com/projeto-de-r-170-milhoes-preve-restaurar-2-mil-hectares-de-mata-atlantica-no-pontal-do-paranapanema/",
         "categoria": "Notícia",
-        "url_tipo": "google_news_fallback",
+        "url_tipo": "original",
         "impacto": "Ambiental"
       }
     ],
@@ -287,19 +287,19 @@
         "empresa": "Banco BV / Banco Votorantim",
         "noticias": [
           {
-            "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência da instituição - Jovem Pan",
-            "fonte": "Jovem Pan",
-            "data": "29/12/2026",
-            "url": "https://jovempan.com.br/economia/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-a-presidencia-da-instituicao/",
+            "titulo": "Qual o melhor banco para abrir conta em 2027? Lista Completa - Mobills",
+            "fonte": "Mobills",
+            "data": "21/12/2026",
+            "url": "https://www.mobills.com.br/blog/bancos/melhores-bancos-para-abrir-conta/",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Qual o melhor banco para abrir conta em 2027? Lista Completa - Mobills",
-            "fonte": "Mobills",
-            "data": "21/12/2026",
-            "url": "https://www.mobills.com.br/blog/bancos/melhores-bancos-para-abrir-conta/",
+            "titulo": "TST reconhece PLR do Banco Votorantim como indenizatória - feebpr.org.br",
+            "fonte": "feebpr.org.br",
+            "data": "15/12/2026",
+            "url": "https://feebpr.org.br/noticias/tst-reconhece-plr-do-banco-votorantim-como-indenizatoria",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -333,19 +333,19 @@
         "empresa": "Auren Energia",
         "noticias": [
           {
-            "titulo": "Raízen Energia (RESA) corta dívida a R$ 13,4 bi e obtém nota B3 da Moody's - ativovirtual.com.br",
+            "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
             "data": "30/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-resa-corta-divida-a-r-134-bi-e-obtem-nota-b3-da-moodys",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões - ativovirtual.com.br",
+            "titulo": "ISA Energia (ISAE4) ou Axia Energia (AXIA3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
             "data": "30/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/axia-energia-axia3-ou-isa-energia-isae4-dividendos-12-meses",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -382,9 +382,9 @@
             "titulo": "Hypera (HYPE3) aprova R$ 185,2 milhões em JCP e prepara pagamento de R$ 740 milhões - Gazeta Mercantil",
             "fonte": "Gazeta Mercantil",
             "data": "29/12/2026",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RVUk5VG5haUZFbk51VE50X1dqT2ZGQ3FGM2FZME9YaWZLOW5KbElvYVRNVG1qTXBqaGJkSl9idzZWQ2Y0RlI0WVhENkZ3THlRQkhrU1N3dHBaMjB3SFpwSlloMmFyZTBjbzBTZkI0T3dRd25SdF80?oc=5",
+            "url": "https://gazetamercantil.com/hypera-hype3-jcp-proventos-dezembro-2026",
             "categoria": "Hypera Pharma / Hypera S.A.",
-            "url_tipo": "google_news_fallback",
+            "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
@@ -469,19 +469,19 @@
     {
       "moeda": "USD",
       "par": "USD/BRL",
-      "valor": 5.6718,
-      "data": "2026-12-30",
+      "valor": 5.7177,
+      "data": "2026-12-31",
       "fonte": "Frankfurter / Banco Central Europeu"
     },
     {
       "moeda": "EUR",
       "par": "EUR/BRL",
-      "valor": 6.0104,
-      "data": "2026-12-30",
+      "valor": 6.0522,
+      "data": "2026-12-31",
       "fonte": "Frankfurter / Banco Central Europeu"
     }
   ],
-  "notice": "Fontes: Google News RSS, incluindo buscas direcionadas a domínios institucionais (Embratur, Ministério do Turismo, SEMIL, SOS Mata Atlântica, Fazenda e MMA). Essas buscas ampliam a cobertura, mas não substituem feeds RSS próprios ainda não confirmados. Meta de 4 a 6 notícias distintas por tema; prioriza atualidade e aderência temática, com limite preferencial de duas notícias por domínio em cada seção. A busca editorial prioriza 30 dias e amplia até 60 dias quando necessário. Eventos: publicações dos últimos 365 dias, somente com data futura explícita. Votorantim: até duas notícias por empresa/entidade em 30 dias, com validação do nome no título ou descrição. Links originais são priorizados; quando a resolução falha, o link do Google News é mantido como alternativa. A meta depende da disponibilidade de notícias relevantes; o sistema não cria itens artificiais. Câmbio: referência do Banco Central Europeu via Frankfurter, não cotação comercial em tempo real. Seções abaixo da meta de quatro notícias: eventos.",
+  "notice": "Fontes: Google News RSS, incluindo buscas direcionadas a domínios institucionais (Embratur, Ministério do Turismo, SEMIL, SOS Mata Atlântica, Fazenda e MMA). Essas buscas ampliam a cobertura, mas não substituem feeds RSS próprios ainda não confirmados. Meta de 4 a 6 notícias distintas por tema; prioriza atualidade e aderência temática, com limite preferencial de duas notícias por domínio em cada seção. A busca editorial prioriza 30 dias e amplia até 60 dias quando necessário. Eventos: publicações dos últimos 365 dias, somente com data futura explícita. Votorantim: até duas notícias por empresa/entidade em 30 dias, com validação do nome no título ou descrição. Links originais são priorizados; quando a resolução falha, o link do Google News é mantido como alternativa. A meta depende da disponibilidade de notícias relevantes; o sistema não cria itens artificiais. Câmbio: referência do Banco Central Europeu via Frankfurter, não cotação comercial em tempo real. Seções sem novos resultados nesta coleta mantêm temporariamente a última versão válida: eventos. Seções abaixo da meta de quatro notícias: eventos.",
   "news_counts": {
     "turismo": 6,
     "vale_ribeira": 6,
@@ -494,16 +494,18 @@
     "vale_ribeira": 6,
     "mata": 6,
     "carbono": 6,
-    "eventos": 3
+    "eventos": 0
   },
-  "stale_sections": [],
+  "stale_sections": [
+    "eventos"
+  ],
   "section_generated_at": {
-    "turismo": "2026-12-31T09:24:28-03:00",
-    "vale_ribeira": "2026-12-31T09:24:28-03:00",
-    "mata": "2026-12-31T09:24:28-03:00",
-    "carbono": "2026-12-31T09:24:28-03:00",
+    "turismo": "2027-01-01T09:53:40-03:00",
+    "vale_ribeira": "2027-01-01T09:53:40-03:00",
+    "mata": "2027-01-01T09:53:40-03:00",
+    "carbono": "2027-01-01T09:53:40-03:00",
     "eventos": "2026-12-31T09:24:28-03:00",
-    "votorantim": "2026-12-31T09:24:28-03:00"
+    "votorantim": "2027-01-01T09:53:40-03:00"
   },
   "collection_stats": {
     "queries_total": 87,
