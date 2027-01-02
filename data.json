@@ -1,14 +1,41 @@
 {
-  "generated_at": "2027-01-01T09:53:40-03:00",
-  "generated_label": "01/01/2027 às 09:53",
+  "generated_at": "2027-01-02T08:32:44-03:00",
+  "generated_label": "02/01/2027 às 08:32",
   "timezone": "America/Sao_Paulo",
   "news": {
     "turismo": [
       {
-        "titulo": "Turismo em Sergipe: hotel projeta 90% de ocupação no Réveillon - Imprensa 24h",
-        "fonte": "Imprensa 24h",
+        "titulo": "Ano Nacional do Turismo 2027: Quang Tri valoriza o turismo através do seu apelo como destino. - Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "02/01/2027",
+        "url": "https://www.vietnam.vn/pt/nam-du-lich-quoc-gia-2027-quang-tri-nang-gia-tri-du-lich-tu-suc-hut-diem-den",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "O turismo em Quang Tri valoriza-se através do seu apelo como destino. - Vietnam.vn",
+        "fonte": "Vietnam.vn",
+        "data": "02/01/2027",
+        "url": "https://www.vietnam.vn/pt/du-lich-quang-tri-nang-tam-gia-tri-tu-suc-hut-diem-den",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Turismo"
+      },
+      {
+        "titulo": "Férias em São Paulo: veja opções de parques, praias, museus e passeios para crianças de todas as idades - agenciasp.sp.gov.br",
+        "fonte": "agenciasp.sp.gov.br",
         "data": "01/01/2027",
-        "url": "https://imprensa24h.com.br/turismo-sergipe-hotel-90-por-cento-reveillon-janeiro-2027/",
+        "url": "https://www.agenciasp.sp.gov.br/turismo/ferias-sao-paulo-todas-as-idades/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Contexto"
+      },
+      {
+        "titulo": "Brasil é o 5º destino turístico mais lembrado no mundo e lidera na América do Sul - Jornal Turismo & Eventos",
+        "fonte": "Jornal Turismo & Eventos",
+        "data": "01/01/2027",
+        "url": "https://jornalturismoeeventos.com.br/brasil-quinto-destino-turistico-mais-lembrado-mundo/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
@@ -30,33 +57,6 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Turismo"
-      },
-      {
-        "titulo": "Quang Tri dá início ao Ano Nacional do Turismo recebendo seu primeiro voo. - Vietnam.vn",
-        "fonte": "Vietnam.vn",
-        "data": "01/01/2027",
-        "url": "https://www.vietnam.vn/pt/quang-tri-mo-dau-nam-du-lich-quoc-gia-khi-don-chuyen-bay-dau-tien",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
-      },
-      {
-        "titulo": "Prefeitura de Penedo informa ocupação de 98% da rede hoteleira no Réveillon - Tribuna do Sertão",
-        "fonte": "Tribuna do Sertão",
-        "data": "31/12/2026",
-        "url": "https://www.tribunadosertao.com.br/economia/2026/12/31/1057382-prefeitura-de-penedo-informa-ocupacao-de-98-da-rede-hoteleira-no-reveillon",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
-      },
-      {
-        "titulo": "Bahia consolida protagonismo no turismo nacional com 52 meses consecutivos de crescimento - ba.gov.br",
-        "fonte": "ba.gov.br",
-        "data": "31/12/2026",
-        "url": "https://www.ba.gov.br/turismo/noticias/2026-12/6093/bahia-consolida-protagonismo-no-turismo-nacional-com-52-meses-consecutivos-de",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Turismo"
       }
     ],
     "vale_ribeira": [
@@ -68,6 +68,15 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
+      },
+      {
+        "titulo": "CadMinério supera 550 certificados e amplia adesão de empresas - Semil",
+        "fonte": "Semil",
+        "data": "29/12/2026",
+        "url": "https://semil.sp.gov.br/2026/12/cadminerio-supera-550-certificados-e-amplia-adesao-de-empresas-a-regulacao-da-mineracao-paulista/",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Mercado"
       },
       {
         "titulo": "Vinte anos de restauração: o desafio agora é transformar experiências em mudanças duradouras - Envolverde",
@@ -97,22 +106,13 @@
         "impacto": "Contexto"
       },
       {
-        "titulo": "Marcus Pingo & Banda leva samba e pagode ao Sesc Registro em apresentação gratuita neste domingo - Portalribeira",
-        "fonte": "Portalribeira",
+        "titulo": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação - O Repórter Regional",
+        "fonte": "O Repórter Regional",
         "data": "22/12/2026",
-        "url": "https://portalribeira.com.br/noticia/61979/marcus-pingo-a-banda-leva-samba-e-pagode-ao-sesc-registro-em-apresentacao-gratuita-neste-domingo",
+        "url": "https://www.oreporterregional.com.br/noticia/141647/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
         "categoria": "Notícia",
         "url_tipo": "original",
-        "impacto": "Contexto"
-      },
-      {
-        "titulo": "Casos de Covid-19 triplicam em um mês e Prefeitura reforça alerta sobre prevenção durante as festas de fim de ano - Portalribeira",
-        "fonte": "Portalribeira",
-        "data": "22/12/2026",
-        "url": "https://portalribeira.com.br/noticia/61975/casos-de-covid-19-triplicam-em-um-mes-e-prefeitura-reforca-alerta-sobre-prevencao-durante-as-festas-de-fim-de-ano",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Contexto"
+        "impacto": "Regulatório"
       }
     ],
     "mata": [
@@ -121,6 +121,15 @@
         "fonte": "aRede",
         "data": "30/12/2026",
         "url": "https://arede.info/cotidiano/702211/antas-percorrem-15-mil-quilometros-do-pr-ao-rio-para-repovoar-a-mata-atlantica-apos-100-anos",
+        "categoria": "Notícia",
+        "url_tipo": "original",
+        "impacto": "Ambiental"
+      },
+      {
+        "titulo": "Organização ambiental criada em 1986 no Brasil mobiliza voluntários e já ajudou a plantar milhões de árvores na Mata Atlântica - Midiamax",
+        "fonte": "Midiamax",
+        "data": "30/12/2026",
+        "url": "https://midiamax.com.br/trends/2026/12/30/organizacao-ambiental-criada-em-1986-no-brasil-mobiliza-voluntarios-e-ja-ajudou-a-plantar-milhoes-de-arvores-na-mata-atlantica/",
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Ambiental"
@@ -160,15 +169,6 @@
         "categoria": "Notícia",
         "url_tipo": "original",
         "impacto": "Contexto"
-      },
-      {
-        "titulo": "Monitoramento de 40 anos aponta efeitos do clima em árvores da Mata Atlântica - Agência Sertão",
-        "fonte": "Agência Sertão",
-        "data": "28/12/2026",
-        "url": "https://agenciasertao.com/educacao/noticias/monitoramento-de-40-anos-aponta-efeitos-do-clima-em-arvores-da-mata-atlantica/",
-        "categoria": "Notícia",
-        "url_tipo": "original",
-        "impacto": "Ambiental"
       }
     ],
     "carbono": [
@@ -273,10 +273,10 @@
             "impacto": "Mercado"
           },
           {
-            "titulo": "A CSN chegou a um acordo para antecipar os recebíveis da venda da CSN Cimentos à Huaxin, livrando-se do risco de recuperação extrajudicial por ora. Bancos e a própria compradora chinesa vão antecipar à companhia um total de R$ 6,66 bilhões, que en - Instagram",
-            "fonte": "Instagram",
-            "data": "30/12/2026",
-            "url": "https://www.instagram.com/p/Dhko88YBezz/",
+            "titulo": "Superintendência do Cade aprova, sem restrições, venda da CSN Cimentos - Brasil Mineral",
+            "fonte": "Brasil Mineral",
+            "data": "10/12/2026",
+            "url": "https://brasilmineral.com.br/noticias/superintendencia-do-cade-aprova-sem-restricoes-venda-da-csn-cimentos",
             "categoria": "Votorantim Cimentos",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -287,19 +287,19 @@
         "empresa": "Banco BV / Banco Votorantim",
         "noticias": [
           {
-            "titulo": "Qual o melhor banco para abrir conta em 2027? Lista Completa - Mobills",
-            "fonte": "Mobills",
-            "data": "21/12/2026",
-            "url": "https://www.mobills.com.br/blog/bancos/melhores-bancos-para-abrir-conta/",
+            "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência da instituição - Jovem Pan",
+            "fonte": "Jovem Pan",
+            "data": "29/12/2026",
+            "url": "https://jovempan.com.br/economia/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-a-presidencia-da-instituicao/",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "TST reconhece PLR do Banco Votorantim como indenizatória - feebpr.org.br",
-            "fonte": "feebpr.org.br",
-            "data": "15/12/2026",
-            "url": "https://feebpr.org.br/noticias/tst-reconhece-plr-do-banco-votorantim-como-indenizatoria",
+            "titulo": "TST reconhece PLR do Banco Votorantim como indenizatória - Correio Braziliense",
+            "fonte": "Correio Braziliense",
+            "data": "14/12/2026",
+            "url": "https://www.correiobraziliense.com.br/economia/2026/12/7554145-tst-reconhece-plr-do-banco-votorantim-como-indenizatoria.html",
             "categoria": "Banco BV / Banco Votorantim",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -333,19 +333,19 @@
         "empresa": "Auren Energia",
         "noticias": [
           {
-            "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões - ativovirtual.com.br",
+            "titulo": "Raízen Energia (RESA) corta dívida a R$ 13,4 bi e obtém nota B3 da Moody's - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
             "data": "30/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-resa-corta-divida-a-r-134-bi-e-obtem-nota-b3-da-moodys",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "ISA Energia (ISAE4) ou Axia Energia (AXIA3): qual pagou mais dividendos em 12 meses? - ativovirtual.com.br",
+            "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões - ativovirtual.com.br",
             "fonte": "ativovirtual.com.br",
             "data": "30/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/axia-energia-axia3-ou-isa-energia-isae4-dividendos-12-meses",
+            "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
             "categoria": "Auren Energia",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -356,19 +356,19 @@
         "empresa": "Motiva",
         "noticias": [
           {
-            "titulo": "Motiva Sorocabana prevê tráfego intenso nas rodovias no Ano Novo - Portal Sorocaba.com",
-            "fonte": "Portal Sorocaba.com",
-            "data": "31/12/2026",
-            "url": "https://sorocaba.com.br/sorocaba-hoje/motiva-sorocabana-preve-trafego-intenso-nas-rodovias-no-ano-novo",
+            "titulo": "Motiva Paraná reforça recuperação do pavimento neste sábado (2) na BR-376 - Motiva Rodovias",
+            "fonte": "Motiva Rodovias",
+            "data": "01/01/2027",
+            "url": "https://rodovias.motiva.com.br/parana/noticias/2026/dezembro/motiva-parana-reforca-recuperacao-do-pavimento-neste-sabado--2--/",
             "categoria": "Motiva",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Fato relevante Motiva (MOTV3): aditivo amplia BR-101 e adiciona praça de pedágio - ativovirtual.com.br",
-            "fonte": "ativovirtual.com.br",
-            "data": "30/12/2026",
-            "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-motiva-motv3-aditivo-amplia-br-101-e-adiciona-praca-de-pedagio",
+            "titulo": "Motiva Paraná atua na recuperação do pavimento em trechos da BR-376 nesta quinta-feira (31) - Motiva Rodovias",
+            "fonte": "Motiva Rodovias",
+            "data": "31/12/2026",
+            "url": "https://rodovias.motiva.com.br/parana/noticias/2026/dezembro/motiva-parana-atua-na-recuperacao-do-pavimento-em-trechos-da-br-/",
             "categoria": "Motiva",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -379,10 +379,10 @@
         "empresa": "Hypera Pharma / Hypera S.A.",
         "noticias": [
           {
-            "titulo": "Hypera (HYPE3) aprova R$ 185,2 milhões em JCP e prepara pagamento de R$ 740 milhões - Gazeta Mercantil",
-            "fonte": "Gazeta Mercantil",
-            "data": "29/12/2026",
-            "url": "https://gazetamercantil.com/hypera-hype3-jcp-proventos-dezembro-2026",
+            "titulo": "Hypera Pharma (HYPE3) - TradeMap",
+            "fonte": "TradeMap",
+            "data": "30/12/2026",
+            "url": "https://trademap.com.br/ativos/HYPE3",
             "categoria": "Hypera Pharma / Hypera S.A.",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -402,10 +402,19 @@
         "empresa": "CBA / Companhia Brasileira de Alumínio",
         "noticias": [
           {
-            "titulo": "Ações da CBA podem valer pouco mais de R$ 1 se negócio com gigantes da mineração falhar, diz Genial - Estadão",
-            "fonte": "Estadão",
-            "data": "22/12/2026",
-            "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/acoes-da-cba-podem-valer-pouco-mais-de-r-1-se-negocio-com-gigantes-da-mineracao-falhar-diz-genial/",
+            "titulo": "Radares com IA na Raposo Tavares: câmeras devem multar celular e cinto em São Roque, Alumínio e Sorocaba - Correio do Interior",
+            "fonte": "Correio do Interior",
+            "data": "01/01/2027",
+            "url": "https://correiodointerior.com.br/radares-ia-raposo-tavares/",
+            "categoria": "CBA / Companhia Brasileira de Alumínio",
+            "url_tipo": "original",
+            "impacto": "Contexto"
+          },
+          {
+            "titulo": "IPTU de Alumínio: prefeitura atualiza em 4,7% a base de cálculo e fixa UFIRMA de 2027 em R$ 5,47 - Correio do Interior",
+            "fonte": "Correio do Interior",
+            "data": "01/01/2027",
+            "url": "https://correiodointerior.com.br/iptu-aluminio-2027/",
             "categoria": "CBA / Companhia Brasileira de Alumínio",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -444,19 +453,19 @@
         "empresa": "Juntos Somos Mais",
         "noticias": [
           {
-            "titulo": "C.Vale registra mais de 41 mil participações em atividades de educação e desenvolvimento em 2026 - Portal Palotina",
-            "fonte": "Portal Palotina",
-            "data": "30/12/2026",
-            "url": "https://portalpalotina.com.br/noticias/agricultura-e-pecuaria/c-vale-registra-mais-de-41-mil-participacoes-em-atividades-de-educacao-e-desenvolvimento-em-2026/",
+            "titulo": "O Dragão entrou em 2027 com mais de 27 mil adeptos nas bancadas para o primeiro treino do ano - Tribuna Expresso",
+            "fonte": "Tribuna Expresso",
+            "data": "01/01/2027",
+            "url": "https://tribuna.expresso.pt/porto/2027-01-01-o-dragao-entrou-em-2027-com-mais-de-27-mil-adeptos-nas-bancadas-para-o-primeiro-treino-do-ano-b3f69500",
             "categoria": "Juntos Somos Mais",
             "url_tipo": "original",
             "impacto": "Contexto"
           },
           {
-            "titulo": "Programação cultural e artística reúne comunidade no “Somos Todos Ilópolis” - Eco Regional",
-            "fonte": "Eco Regional",
-            "data": "22/12/2026",
-            "url": "https://ecoregional.com.br/municipios/ilopolis/programacao-cultural-e-artistica-reune-comunidade-no-somos-todos-ilopolis",
+            "titulo": "Mais de 27 mil adeptos no primeiro treino do ano do FC Porto. Veja as imagens - Diário de Notícias",
+            "fonte": "Diário de Notícias",
+            "data": "01/01/2027",
+            "url": "https://www.dn.pt/desporto/mais-de-27-mil-adeptos-no-primeiro-treino-do-ano-do-fc-porto-veja-as-imagens",
             "categoria": "Juntos Somos Mais",
             "url_tipo": "original",
             "impacto": "Contexto"
@@ -500,17 +509,28 @@
     "eventos"
   ],
   "section_generated_at": {
-    "turismo": "2027-01-01T09:53:40-03:00",
-    "vale_ribeira": "2027-01-01T09:53:40-03:00",
-    "mata": "2027-01-01T09:53:40-03:00",
-    "carbono": "2027-01-01T09:53:40-03:00",
+    "turismo": "2027-01-02T08:32:44-03:00",
+    "vale_ribeira": "2027-01-02T08:32:44-03:00",
+    "mata": "2027-01-02T08:32:44-03:00",
+    "carbono": "2027-01-02T08:32:44-03:00",
     "eventos": "2026-12-31T09:24:28-03:00",
-    "votorantim": "2027-01-01T09:53:40-03:00"
+    "votorantim": "2027-01-02T08:32:44-03:00"
   },
   "collection_stats": {
     "queries_total": 87,
-    "queries_ok": 87,
-    "queries_failed": 0,
-    "failed_queries": []
+    "queries_ok": 77,
+    "queries_failed": 10,
+    "failed_queries": [
+      "vale_ribeira: Pariquera-Açu Jacupiranga Cajati Juquiá Miracatu Sete Barras notícias",
+      "vale_ribeira: Vale do Ribeira agricultura familiar comunidades tradicionais quilombolas notícias",
+      "mata: site:sosma.org.br Mata Atlântica desmatamento restauração",
+      "carbono: mercado de carbono Brasil créditos carbono SBCE regulamentação 2026",
+      "eventos: calendário 2028 eventos turismo sustentável ecoturismo Brasil congresso encontro",
+      "votorantim: \"Banco BV\"",
+      "votorantim: \"Nexa Recursos Minerais\"",
+      "votorantim: \"Altre Real Estate Investments\"",
+      "votorantim: \"Votorantim Cimentos EA Inversiones\"",
+      "votorantim: \"GPIF 2100 McKinney\""
+    ]
   }
 }
